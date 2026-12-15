@@ -28,7 +28,9 @@
       "crc": "PASS",
       "entries": 5,
       "reportBytes": 104934,
-      "verifiedProtectedRecords": 90
+      "verifiedProtectedRecords": 90,
+      "independentLocalRGBPairs": 20,
+      "independentProtectedRGBPairs": 18
     },
     {
       "id": 16862079756,
@@ -37,11 +39,25 @@
       "entries": 1,
       "reportBytes": 6199,
       "rows": 40
+    },
+    {
+      "id": 16862194918,
+      "sha256": "a83d990a3dc76438c867ef3a1e7b4ed911dd8f172e2f7f2da1ccbf72b4a7725a",
+      "crc": "PASS_ALL_ENTRIES",
+      "entries": 13,
+      "reportBytes": 521634,
+      "independentRGBPairs": 6,
+      "allMatch": true
     }
   ],
   "mobileArtifact": {
     "id": 16863443626,
-    "status": "AVAILABLE_NOT_YET_INDEPENDENTLY_OPENED"
+    "sha256": "3991858415c3b9b556d9f7725ea617d3d33de520ba5b5ffe98c3b95a5728f5b5",
+    "crc": "PASS_ALL_ENTRIES",
+    "entries": 25,
+    "reportBytes": 624586,
+    "loads": 20,
+    "samples": 120
   },
   "rasterLimitation": "Both DPR contexts produced 1440x976 PNG via CDP clip scale=1. Not physical DPR2 proof. Diagnostic interventions applied to BOTH pages; no production patch inferred."
 }

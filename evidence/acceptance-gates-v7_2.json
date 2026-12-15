@@ -3,9 +3,9 @@
   "historicalIntake": "PASS",
   "tablet": "ACCEPTED_SAMPLED_OPT_IN_768x1024_DPR1_160_OF_160",
   "fallback": "PASS_SAMPLED_35_CONTEXTS_5_RESIZE_VIEWPORT_RGB_DOM_GEOMETRY",
-  "raster": "PASS_DIAGNOSTIC_120_RECORDS_CSS_SIZED_CAPTURE",
-  "mobileStates": "PASS_OBSERVED_20_LOADS_120_SAMPLES",
-  "desktop32": "HOLD_PRODUCTION_FIX_NOT_VERIFIED",
+  "raster": "PASS_DIAGNOSTIC_180_RECORDS_ROUNDED_BOUNDARY_AND_COMPOSITING_DEPENDENCE",
+  "mobileStates": "PASS_OBSERVED_20_LOADS_120_SAMPLES_WORKSPACE_CONVERGENCE_RETAINED_TRIAL1",
+  "desktop32": "HOLD_SINGLE_SIDED_PRODUCTION_FIX_NOT_VERIFIED",
   "originalMotion": "HOLD",
   "default": "UNCHANGED",
   "deployment": "NOT_RUN",
@@ -43,6 +43,34 @@
       "conclusion": "success"
     }
   ],
-  "physicalDPR2": "HOLD_PENDING_DEVICE_SCALE_CONTROL",
-  "mobileReconstruction": "HOLD_NO_NEW_CANDIDATE"
+  "physicalDPR2": "PASS_DIAGNOSTIC_60_STABLE_GEOMETRY_RECORDS_2880x1952",
+  "mobileReconstruction": "HOLD_NO_NEW_CANDIDATE_EXAMPLES_NOT_CONVERGED",
+  "physicalRun": {
+    "runId": 49510339708,
+    "codeCommit": "62176054d4c3ba48c2d9870c45682257f7688824",
+    "jobs": [
+      {
+        "name": "build",
+        "id": 152423134599,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v72-raster-device",
+        "id": 152423135127,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 16862194918,
+        "name": "v72-raster-device",
+        "bytes": 1423987,
+        "expired": false
+      }
+    ]
+  },
+  "independentVerification": "PASS_38_RETAINED_LOCAL_RGB_COMPARISONS_12_MOBILE_CROSS_MODE_MEASUREMENTS",
+  "finalStatus": "COMPLETE_SAMPLED_TABLET_OPT_IN_ACCEPTED_DESKTOP_AND_MOBILE_HOLD"
 }

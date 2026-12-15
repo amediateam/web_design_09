@@ -1,0 +1,13 @@
+dpr,mode,kind,n,exact_rgb,pixelmatch,max_channel,stable_geometry,physical_width,physical_height,baseline_y,candidate_y
+2,reduce,baseline,5,10335,1991,233,5,2880,1952,5618.53125,5093.75
+2,reduce,phase-aligned,5,56,0,2,5,2880,1952,5618.53125,5094.53125
+2,reduce,square,5,0,0,0,5,2880,1952,5618.53125,5094.53125
+2,reduce,composite,5,0,0,0,5,2880,1952,5618.53125,5094.53125
+2,reduce,section-composite,5,0,0,0,5,2880,1952,5618.53125,5094.53125
+2,reduce,repeat-control,5,56,0,2,5,2880,1952,5618.53125,5094.53125
+2,no-preference,baseline,5,10335,1991,233,5,2880,1952,5618.53125,5093.75
+2,no-preference,phase-aligned,5,56,0,2,5,2880,1952,5618.53125,5094.53125
+2,no-preference,square,5,0,0,0,5,2880,1952,5618.53125,5094.53125
+2,no-preference,composite,5,0,0,0,5,2880,1952,5618.53125,5094.53125
+2,no-preference,section-composite,5,0,0,0,5,2880,1952,5618.53125,5094.53125
+2,no-preference,repeat-control,5,56,0,2,5,2880,1952,5618.53125,5094.53125

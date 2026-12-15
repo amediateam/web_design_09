@@ -1,0 +1,58 @@
+{
+  "localComparisons": {
+    "tablet": {
+      "artifact": 16863652699,
+      "records": 20,
+      "protectedExact": 18,
+      "workspaceCounts": [
+        259422,
+        259422
+      ],
+      "allMatch": true
+    },
+    "cssRaster": {
+      "artifact": 16863997815,
+      "records": 12,
+      "allMatch": true
+    },
+    "physicalRaster": {
+      "artifact": 16862194918,
+      "records": 6,
+      "allMatch": true
+    }
+  },
+  "mobile": {
+    "artifact": 16863443626,
+    "crossModeRecords": 12,
+    "scope": "Retained first-trial viewport PNGs, not all 5 trials. Independent contexts; scroll offsets and capture timing can differ.",
+    "workspaceAt2000ms": {
+      "320": 0,
+      "390": 7
+    },
+    "examplesAt2000ms": {
+      "320": 48373,
+      "390": 58074
+    },
+    "trackCounts": [
+      {
+        "duration": 200,
+        "easing": "cubic-bezier(0.33, 1, 0.68, 1)",
+        "workspaceInside": 272,
+        "examplesOutside": 159
+      },
+      {
+        "duration": 800,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "workspaceInside": 40,
+        "examplesInside": 40
+      },
+      {
+        "duration": 1850,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "workspaceInside": 20
+      }
+    ],
+    "scrollLimitation": "320 Workspace trial1 enter scrollY=5163 vs later 5178, reduced and normal. Not all changes attributable to animation. Animation records are repeated observations."
+  },
+  "totalLocalComparisons": 38
+}

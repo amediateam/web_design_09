@@ -1,0 +1,320 @@
+{
+  "runId": 49510339708,
+  "codeCommit": "62176054d4c3ba48c2d9870c45682257f7688824",
+  "jobs": [
+    {
+      "name": "build",
+      "id": 152423134599,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-raster-device",
+      "id": 152423135127,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16862194918,
+      "name": "v72-raster-device",
+      "bytes": 1423987,
+      "expired": false
+    }
+  ],
+  "summary": {
+    "rows": 60,
+    "groups": [
+      {
+        "dpr": 2,
+        "mode": "reduce",
+        "kind": "baseline",
+        "n": 5,
+        "rgb": [
+          10335
+        ],
+        "pixelmatch": [
+          1991
+        ],
+        "max": [
+          233
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5093.75
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "reduce",
+        "kind": "phase-aligned",
+        "n": 5,
+        "rgb": [
+          56
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          2
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "reduce",
+        "kind": "square",
+        "n": 5,
+        "rgb": [
+          0
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          0
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "reduce",
+        "kind": "composite",
+        "n": 5,
+        "rgb": [
+          0
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          0
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "reduce",
+        "kind": "section-composite",
+        "n": 5,
+        "rgb": [
+          0
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          0
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "reduce",
+        "kind": "repeat-control",
+        "n": 5,
+        "rgb": [
+          56
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          2
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "no-preference",
+        "kind": "baseline",
+        "n": 5,
+        "rgb": [
+          10335
+        ],
+        "pixelmatch": [
+          1991
+        ],
+        "max": [
+          233
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5093.75
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "no-preference",
+        "kind": "phase-aligned",
+        "n": 5,
+        "rgb": [
+          56
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          2
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "no-preference",
+        "kind": "square",
+        "n": 5,
+        "rgb": [
+          0
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          0
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "no-preference",
+        "kind": "composite",
+        "n": 5,
+        "rgb": [
+          0
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          0
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "no-preference",
+        "kind": "section-composite",
+        "n": 5,
+        "rgb": [
+          0
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          0
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      },
+      {
+        "dpr": 2,
+        "mode": "no-preference",
+        "kind": "repeat-control",
+        "n": 5,
+        "rgb": [
+          56
+        ],
+        "pixelmatch": [
+          0
+        ],
+        "max": [
+          2
+        ],
+        "stable": 5,
+        "size": [
+          2880,
+          1952
+        ],
+        "y": [
+          5618.53125,
+          5094.53125
+        ]
+      }
+    ],
+    "errors": []
+  }
+}
