@@ -15,12 +15,33 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs
       - run: npm test
       - run: npm run build
-  v7-closing:
+  v71-footer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/footer-v71.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v71-footer
+          path: .audit/v71-footer/
+  v71-variants:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [v71-workspace, v71-mobile-workspace, v71-mobile-examples]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,9 +56,9 @@ jobs:
           run-id: 49503281816
           github-token: ${{ github.token }}
           path: .audit/v7-reference
-      - run: node scripts/browser-v7-closing.mjs
+      - run: node scripts/browser-v71.mjs ${{ matrix.variant }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v7-closing
-          path: .audit/v7-closing/
+          name: ${{ matrix.variant }}
+          path: .audit/${{ matrix.variant }}/

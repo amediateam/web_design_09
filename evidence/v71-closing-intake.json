@@ -1,0 +1,60 @@
+{
+  "artifact": 16862310499,
+  "run": 49505092067,
+  "bytes": 10942283,
+  "sha256": "644435b75f7cb6ec6d99d289bd806fb7938f0ff499b45336f09ac87951d031fb",
+  "crc": "PASS",
+  "entries": 17,
+  "reportBytes": 173532,
+  "checks": 520,
+  "passed": 480,
+  "failed": 40,
+  "allFailures": "full-page no regression",
+  "pairs": 40,
+  "regions": 400,
+  "independentFullPagePNG": 16,
+  "exactChangedRowsRestrictedToClosing": 8,
+  "retained": [
+    {
+      "w": 320,
+      "yOriginal": 6789.390625,
+      "yLocal": 7789.75,
+      "changedRows": [
+        7790,
+        8331
+      ],
+      "changedRGB": 172266
+    },
+    {
+      "w": 390,
+      "yOriginal": 6465.125,
+      "yLocal": 7495.8125,
+      "changedRows": [
+        7496,
+        8010
+      ],
+      "changedRGB": 199194
+    },
+    {
+      "w": 768,
+      "yOriginal": 6929.78125,
+      "yLocal": 7254.203125,
+      "changedRows": [
+        7254,
+        7978
+      ],
+      "changedRGB": 552373
+    },
+    {
+      "w": 1440,
+      "yOriginal": 6231.75,
+      "yLocal": 6594.53125,
+      "changedRows": [
+        6595,
+        7336
+      ],
+      "changedRGB": 1059829
+    }
+  ],
+  "scope": "Eight retained original/local groups, two full-page independent pixelmatch-equivalent Python recounts per group. All match CI. Both local backgrounds RGB 255 at x0,y1200. Changed rows only Closing; original/local vertical offset is observed, not isolated causal proof."
+}

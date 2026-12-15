@@ -1,0 +1,1052 @@
+{
+  "checks": 520,
+  "passed": 480,
+  "failed": [
+    {
+      "name": "320/reduce/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/reduce/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/reduce/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/reduce/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/reduce/5 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/no-preference/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/no-preference/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/no-preference/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/no-preference/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "320/no-preference/5 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/reduce/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/reduce/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/reduce/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/reduce/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/reduce/5 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/no-preference/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/no-preference/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/no-preference/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/no-preference/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "390/no-preference/5 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/reduce/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/reduce/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/reduce/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/reduce/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/reduce/5 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/no-preference/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/no-preference/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/no-preference/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/no-preference/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "768/no-preference/5 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/reduce/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/reduce/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/reduce/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/reduce/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/reduce/5 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/no-preference/1 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/no-preference/2 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/no-preference/3 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/no-preference/4 full-page no regression",
+      "status": "FAIL"
+    },
+    {
+      "name": "1440/no-preference/5 full-page no regression",
+      "status": "FAIL"
+    }
+  ],
+  "pairs": [
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 1,
+      "v6": 0.21732128540887227,
+      "closing": 0.22810028059861037,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 2,
+      "v6": 0.21732128540887227,
+      "closing": 0.22810028059861037,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 3,
+      "v6": 0.21732128540887227,
+      "closing": 0.22810028059861037,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 4,
+      "v6": 0.21732128540887227,
+      "closing": 0.22810028059861037,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 5,
+      "v6": 0.21732128540887227,
+      "closing": 0.22810028059861037,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 1,
+      "v6": 0.2107599545697488,
+      "closing": 0.2215389497594869,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 2,
+      "v6": 0.2107599545697488,
+      "closing": 0.2215389497594869,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 3,
+      "v6": 0.2107599545697488,
+      "closing": 0.2215389497594869,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 4,
+      "v6": 0.2107599545697488,
+      "closing": 0.2215389497594869,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 5,
+      "v6": 0.2107599545697488,
+      "closing": 0.2215389497594869,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 1,
+      "v6": 0.21708985428268138,
+      "closing": 0.2264930774339674,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 2,
+      "v6": 0.21708985428268138,
+      "closing": 0.2264930774339674,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 3,
+      "v6": 0.21708985428268138,
+      "closing": 0.2264930774339674,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 4,
+      "v6": 0.21708985428268138,
+      "closing": 0.2264930774339674,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 5,
+      "v6": 0.21708985428268138,
+      "closing": 0.2264930774339674,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 1,
+      "v6": 0.22160044958362426,
+      "closing": 0.2310036727349103,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 2,
+      "v6": 0.22160044958362426,
+      "closing": 0.2310036727349103,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 3,
+      "v6": 0.22160044958362426,
+      "closing": 0.2310036727349103,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 4,
+      "v6": 0.22160044958362426,
+      "closing": 0.2310036727349103,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 5,
+      "v6": 0.22160044958362426,
+      "closing": 0.2310036727349103,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 1,
+      "v6": 0.117741365625121,
+      "closing": 0.12874577719053704,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 2,
+      "v6": 0.117741365625121,
+      "closing": 0.12874577719053704,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 3,
+      "v6": 0.117741365625121,
+      "closing": 0.12874577719053704,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 4,
+      "v6": 0.117741365625121,
+      "closing": 0.12874577719053704,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 5,
+      "v6": 0.117741365625121,
+      "closing": 0.12874577719053704,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 1,
+      "v6": 0.1254461779339451,
+      "closing": 0.13471881412862508,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 2,
+      "v6": 0.1254461779339451,
+      "closing": 0.13471881412862508,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 3,
+      "v6": 0.1254461779339451,
+      "closing": 0.13471881412862508,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 4,
+      "v6": 0.1254461779339451,
+      "closing": 0.13471881412862508,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 5,
+      "v6": 0.1254461779339451,
+      "closing": 0.13471881412862508,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 1,
+      "v6": 0.18433089090730695,
+      "closing": 0.19642370309630938,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 2,
+      "v6": 0.18433089090730695,
+      "closing": 0.19642370309630938,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 3,
+      "v6": 0.18433089090730695,
+      "closing": 0.19642370309630938,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 4,
+      "v6": 0.18433089090730695,
+      "closing": 0.19642370309630938,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 5,
+      "v6": 0.18433089090730695,
+      "closing": 0.19642370309630938,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 1,
+      "v6": 0.1847999278135206,
+      "closing": 0.19632979058912578,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 2,
+      "v6": 0.1847999278135206,
+      "closing": 0.19632979058912578,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 3,
+      "v6": 0.1847999278135206,
+      "closing": 0.19632979058912578,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 4,
+      "v6": 0.1847999278135206,
+      "closing": 0.19632979058912578,
+      "reference": "retained trial 1"
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 5,
+      "v6": 0.1847999278135206,
+      "closing": 0.19632979058912578,
+      "reference": "retained trial 1"
+    }
+  ],
+  "regions": 400,
+  "closing": [
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 64818,
+      "v7Pixels": 39181,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 64818,
+      "v7Pixels": 39181,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 64818,
+      "v7Pixels": 39181,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 64818,
+      "v7Pixels": 39181,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 64818,
+      "v7Pixels": 39181,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 47530,
+      "v7Pixels": 20606,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 47530,
+      "v7Pixels": 20606,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 47530,
+      "v7Pixels": 20606,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 47530,
+      "v7Pixels": 20606,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 541,
+      "total": 173120,
+      "coverage": 0.9979823600622586,
+      "v6Pixels": 47530,
+      "v7Pixels": 20606,
+      "localPixels": 47563,
+      "localExactRGB": 171946
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 69724,
+      "v7Pixels": 42754,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 69724,
+      "v7Pixels": 42754,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 69724,
+      "v7Pixels": 42754,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 69724,
+      "v7Pixels": 42754,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 69724,
+      "v7Pixels": 42754,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 52803,
+      "v7Pixels": 20585,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 52803,
+      "v7Pixels": 20585,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 52803,
+      "v7Pixels": 20585,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 52803,
+      "v7Pixels": 20585,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 514,
+      "total": 200460,
+      "coverage": 0.9978766001334709,
+      "v6Pixels": 52803,
+      "v7Pixels": 20585,
+      "localPixels": 50372,
+      "localExactRGB": 198804
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 169067,
+      "v7Pixels": 49240,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 169067,
+      "v7Pixels": 49240,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 169067,
+      "v7Pixels": 49240,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 169067,
+      "v7Pixels": 49240,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "reduce",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 169067,
+      "v7Pixels": 49240,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 151629,
+      "v7Pixels": 21210,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 151629,
+      "v7Pixels": 21210,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 151629,
+      "v7Pixels": 21210,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 151629,
+      "v7Pixels": 21210,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 768,
+      "mode": "no-preference",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 724,
+      "total": 556032,
+      "coverage": 0.9992667673064481,
+      "v6Pixels": 151629,
+      "v7Pixels": 21210,
+      "localPixels": 99035,
+      "localExactRGB": 551605
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 301266,
+      "v7Pixels": 53765,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 301266,
+      "v7Pixels": 53765,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 301266,
+      "v7Pixels": 53765,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 301266,
+      "v7Pixels": 53765,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 301266,
+      "v7Pixels": 53765,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 1,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 279709,
+      "v7Pixels": 26951,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 2,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 279709,
+      "v7Pixels": 26951,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 3,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 279709,
+      "v7Pixels": 26951,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 4,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 279709,
+      "v7Pixels": 26951,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "trial": 5,
+      "region": "Closing",
+      "status": "MEASURED",
+      "h": 741,
+      "total": 1067040,
+      "coverage": 0.9989047097480832,
+      "v6Pixels": 279709,
+      "v7Pixels": 26951,
+      "localPixels": 171664,
+      "localExactRGB": 1058389
+    }
+  ],
+  "errors": []
+}

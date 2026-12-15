@@ -16,3 +16,5 @@ The raw equal-crop result overwrote viewport w with crop width; raw pair names a
 
 ## Isolated Closing correction, second attempt
 Run 49504424354 completed FAILURE, 400/520 checks, 40/40 pairs, 400 region rows. All 40 Closing crop comparisons passed, but 40 full-page, 40 Platform and 40 Examples checks failed. Artifact 16861198222 downloaded, CRC PASS all 17 entries, SHA-256 f5f6d89cc9a9387cd98898cb15ea2eda96571af77915100b512a28c958b5389c. All eight retained V6/isolated pairs have white vs #FAFAF8 background at x=0,y=1200; CSS inspection confirms v7-closing route omitted the white body selector. Extend the same selector to isolated mode; no other UI modifications, no relaxed acceptance checks. Full-page regression cause may include Closing's changed content at misaligned global coordinates; must remeasure. Compound candidate remains rejected. No deployment.
+
+Closing retest 49505092067 complete: 480/520; protected RGB passed, all 40 full-page gates failed. Rejected. V7.1 laboratory and full artifact intake documented in RECOVERY_V7_1.md.

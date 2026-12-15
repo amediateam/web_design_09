@@ -1,0 +1,13 @@
+{
+  "baseline": "3749f6865b7e0d2d8b3a6e2bb4762c202536010f",
+  "closing": "REJECTED_FULL_PAGE_40_OF_40",
+  "history": "PASS_INTAKE",
+  "footerPhase": "HOLD_PENDING_CONTROL",
+  "desktopWorkspace": "HOLD_PENDING_CI",
+  "mobileWorkspace": "HOLD_PENDING_CI",
+  "mobileExamples": "HOLD_PENDING_CI",
+  "candidateDefault": "NOT_APPROVED",
+  "originalMotion": "HOLD",
+  "rendererAttribution": "HOLD",
+  "deployment": "NOT_RUN"
+}
