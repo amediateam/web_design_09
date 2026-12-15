@@ -4,3 +4,6 @@ html:is([data-geometry="v76-mobile"],[data-geometry="v76-reveal"]) body{backgrou
 /* Scoped preview only; interactive demo and headings never hidden. */
 .v76-stage .v75-side b>span,.v76-stage .v75-side small>span{padding:0;border:0;border-radius:0;background:transparent}
 @media(prefers-reduced-motion:no-preference){.v76-stage[data-state=armed] .v75-rear,.v76-stage[data-state=armed] .v75-forward{opacity:0}.v76-stage[data-state=running] [data-v76-track=clipPath]{display:inline-block}}
+
+/* The original header's b text is dark; new nested reveal span must inherit it. */
+.v76-stage .v75-chatbar b>span{color:inherit}
