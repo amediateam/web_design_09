@@ -5,13 +5,15 @@
       "id": 16856277579,
       "sha256": "dc93e9fb6b7e9a25a9def6d3ec5e36e4e1a621e4588b919d54f13967398ebab9",
       "entries": 13,
-      "jsonBytes": 5068412
+      "jsonBytes": 5068412,
+      "crc": "PASS_ALL_ENTRIES"
     },
     {
       "id": 16855518225,
       "sha256": "98c158952b5011e64b1b8f8e572c78584e816e6cfdead732c656e5de2fa67ace",
       "entries": 1,
-      "jsonBytes": 1061890
+      "jsonBytes": 1061890,
+      "crc": "PASS_ALL_ENTRIES"
     }
   ],
   "browser": {
@@ -98,5 +100,127 @@
   "limitations": [
     "Full archives opened and JSON parsed; screenshots visually inspected at 390 and 1440. No original media committed.",
     "No internal hero state in V4 records; no claim that dominant 800ms timing belongs to a specific hero element."
-  ]
+  ],
+  "static": {
+    "records": 40,
+    "resourceEdges": 33,
+    "jsProfiles": 35,
+    "cssProfiles": 5,
+    "runtimeSemanticRecords": 8,
+    "duplicateIds": 6,
+    "modules": 770,
+    "graphEdges": 3391
+  },
+  "motionTargets": {
+    "DIV": 416,
+    "LI": 96,
+    "UL": 32,
+    "P": 32,
+    "SPAN": 24,
+    "H1": 16,
+    "BUTTON": 2
+  },
+  "geometryMedianHeights": {
+    "320": {
+      "original": [
+        257.75,
+        1676.1406,
+        1131.5469,
+        1634.8281,
+        879.8438,
+        732.0312,
+        542.0938
+      ],
+      "baseline": [
+        660.0625,
+        788.0938,
+        722.3438,
+        724.7344,
+        351.3906,
+        1226.9688,
+        1367.7812,
+        283.3906
+      ],
+      "footer": [
+        1023,
+        118
+      ]
+    },
+    "390": {
+      "original": [
+        394.9688,
+        1494.3594,
+        1022.6094,
+        1607.8281,
+        818.2969,
+        678.0312,
+        515.0938
+      ],
+      "baseline": [
+        616.9375,
+        755.7031,
+        664.3594,
+        724.7344,
+        283.3906,
+        1142.4844,
+        1335.3906,
+        227.3906
+      ],
+      "footer": [
+        1023,
+        103
+      ]
+    },
+    "768": {
+      "original": [
+        341.0312,
+        1671.5938,
+        1143.9844,
+        1693.5,
+        883.2344,
+        801.4688,
+        724.5312
+      ],
+      "baseline": [
+        729.8125,
+        516.3281,
+        407.9531,
+        393.9531,
+        272.1719,
+        1300.7656,
+        544.1719,
+        284.1719
+      ],
+      "footer": [
+        630,
+        64
+      ]
+    },
+    "1440": {
+      "original": [
+        436.4531,
+        1106.2812,
+        792.6875,
+        1482.9688,
+        778,
+        976.8125,
+        741.8125
+      ],
+      "baseline": [
+        807.9688,
+        542.5469,
+        408.5781,
+        420.1719,
+        298.3906,
+        1030.3594,
+        524.3906,
+        310.3906
+      ],
+      "footer": [
+        590,
+        64
+      ]
+    }
+  },
+  "geometryMedianNote": "Five original and five baseline profiles per viewport. Raw section ordinals, not semantic pairs. Original first section is the hero visualization; local first section is entire hero. Footer separate."
 }

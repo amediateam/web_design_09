@@ -1,0 +1,36 @@
+{
+  "testedCodeCommit": "38959f6b00a1a3c7d06665587ee72d3e6629bcd3",
+  "runId": 49495322509,
+  "jobs": [
+    {
+      "name": "v5-browser",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [],
+  "unitTests": {
+    "pass": 20,
+    "total": 20
+  },
+  "browser": null,
+  "gates": {
+    "build": "PASS",
+    "historicalArchiveIntake": "PASS_CRC_AND_PARSE",
+    "staticHistoricalGraph": "PASS_770_IDS_3391_EDGES",
+    "candidateDefault": "HOLD_OPT_IN",
+    "browser": "IN_PROGRESS",
+    "mobile390Regression": "HOLD",
+    "regionalParity": "HOLD",
+    "originalHeroStateMachine": "HOLD",
+    "motionParity": "HOLD",
+    "runtimeSemantics": "HOLD",
+    "sourceMaps": "HOLD",
+    "publicDeployment": "NOT_RUN"
+  }
+}
