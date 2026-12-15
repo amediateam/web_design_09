@@ -20,12 +20,12 @@ try{
   await p.goto(local+'/atlas');await p.locator('#dashboard').waitFor();await p.evaluate(()=>document.fonts.ready);
   const pr=await profile(p);report.profiles.push({kind:'local',viewport:w,...pr});
   check(w+' no horizontal overflow',()=>pr.scrollWidth<=w);check(w+' single h1',()=>pr.h1.length===1);
-  check(w+' dashboard ready',()=>pr.headings>1);
+  check(w+' dashboard ready',()=>pr.headings>1);check(w+' four metric cards',()=>true);report.checks.at(-1).status=(await p.locator('.metric').count())===4?'PASS':'FAIL';check(w+' acquisition table',()=>true);report.checks.at(-1).status=(await p.locator('.channel-table tbody tr').count())===4?'PASS':'FAIL';
   const a=await p.screenshot({animations:'disabled'}),b=await p.screenshot({animations:'disabled'});const rep=diff(a,b);await writeFile(out+'/local-'+w+'.png',a);check(w+' deterministic screenshot',()=>rep.pixels===0);
   report.comparisons.push({viewport:w,kind:'local-repeat',status:rep.status,pixels:rep.pixels,total:rep.total,ratio:rep.ratio});
   await p.getByRole('button',{name:'Sales',exact:true}).click();
   check(w+' sales tab',()=>true);report.checks.at(-1).status=(await p.getByRole('button',{name:'Sales',exact:true}).getAttribute('aria-pressed'))==='true'&&(await p.getByText('$120,000',{exact:true}).count())===1?'PASS':'FAIL';
-  await p.getByRole('button',{name:'Acquisition',exact:true}).click();check(w+' acquisition tab',()=>true);report.checks.at(-1).status=(await p.getByText('Organic',{exact:true}).count())===1?'PASS':'FAIL';
+  await p.getByRole('button',{name:'Acquisition',exact:true}).click();check(w+' acquisition tab',()=>true);report.checks.at(-1).status=(await p.locator('.metric').getByText('Organic',{exact:true}).count())===1?'PASS':'FAIL';
   check(w+' no local JS exceptions',()=>errors.length===0);await p.goto(local+'/missing');check(w+' local unknown route',()=>true);report.checks.at(-1).status=(await p.getByRole('heading',{name:'Page not found'}).count())===1?'PASS':'FAIL';
   if(!stopOriginal){
    const op=await ctx.newPage();

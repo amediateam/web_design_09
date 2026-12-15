@@ -1,0 +1,6 @@
+id,observed_role,local_file,classification
+UI06A,Four overview metrics,src/features/dashboard/fixtures.ts,OBSERVED_ROLE_INDEPENDENT_DATA
+UI06B,Revenue chart,src/features/dashboard/RevenueChart.tsx,OBSERVED_ROLE_INFERRED_GEOMETRY
+UI06C,Sales funnel,src/features/dashboard/SalesFunnel.tsx,OBSERVED_ROLE_INDEPENDENT_DATA
+UI06D,Acquisition channels,src/features/dashboard/AcquisitionTable.tsx,OBSERVED_ROLE_INDEPENDENT_DATA
+UI06E,Dashboard tabs,src/features/Dashboard.tsx,OBSERVED_LABELS_INFERRED_BEHAVIOR

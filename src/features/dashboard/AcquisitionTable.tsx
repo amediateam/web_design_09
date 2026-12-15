@@ -1,0 +1,2 @@
+import {channels} from './fixtures';
+export function AcquisitionTable(){return <article className="dashboard-card"><h4>Acquisition sources</h4><table className="channel-table"><caption className="chart-note">Synthetic channel totals</caption><thead><tr><th scope="col">Source</th><th scope="col">Leads</th><th scope="col">Won</th></tr></thead><tbody>{channels.map(([name,leads,won])=><tr key={name}><th scope="row">{name}</th><td>{leads}</td><td>{won}</td></tr>)}</tbody></table></article>}
