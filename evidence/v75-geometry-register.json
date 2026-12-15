@@ -1,0 +1,63 @@
+{
+  "runId": 49522694845,
+  "artifact": 16869622262,
+  "sha256": "4c9ebdb1510e67cce393e905789cb2f83b521cb52b79d888ab677cfc77d35c6f",
+  "crc": "PASS",
+  "entries": 21,
+  "reportBytes": 7624638,
+  "loads": 20,
+  "terminal": 20,
+  "polls": 265,
+  "nodes": 5560,
+  "common": {
+    "dashboard": {
+      "x": 102.69107818603516,
+      "w": 635.1780395507812,
+      "h": 529.36572265625
+    },
+    "conversation": {
+      "x": 28,
+      "w": 294.09613037109375,
+      "h": 394.53521728515625
+    },
+    "scale": 0.778032,
+    "stageHeight": 515.203125,
+    "conversationOffset": 171.39801025390625,
+    "heading": {
+      "fontSize": 32,
+      "lineHeight": 34.56,
+      "weight": 500,
+      "letterSpacing": -1.6
+    },
+    "paragraph": {
+      "fontSize": 18,
+      "lineHeight": 27,
+      "letterSpacing": -0.18
+    },
+    "gradient": "linear-gradient(rgb(255, 255, 255), rgb(247, 246, 245) 20%, rgb(239, 241, 244) 40%, rgb(224, 229, 243) 60%, rgb(193, 207, 239))"
+  },
+  "widths": [
+    {
+      "w": 320,
+      "sectionHeight": 879.84375,
+      "dashboardY": 363.640625,
+      "conversationY": 535.0386352539062,
+      "headingHeight": 103.640625,
+      "pHeight": 162
+    },
+    {
+      "w": 390,
+      "sectionHeight": 818.296875,
+      "dashboardY": 302.09375,
+      "conversationY": 473.49176025390625,
+      "headingHeight": 69.09375,
+      "pHeight": 135
+    }
+  ],
+  "tablet": {
+    "artifact": 16869872428,
+    "sha256": "232069ce479777395b15cead48876c615710852a220297be000348cba215f629",
+    "crc": "PASS",
+    "byteIdenticalToV74": 5
+  }
+}

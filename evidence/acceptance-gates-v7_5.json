@@ -1,12 +1,21 @@
 {
   "baseline": "d82bb8d72373f62fea0a1607580af20abe71a66e",
   "history": "PASS_4_ARCHIVES_CRC_SHA",
-  "geometry": "HOLD_PENDING_CI",
-  "terminal": "HOLD_PENDING_CI",
-  "settled": "HOLD_PENDING_GEOMETRY",
+  "geometry": "PASS_20_TERMINAL_GEOMETRY_PROFILES_5560_NODES",
+  "terminal": "PASS_20_OF_20_265_POLLS",
+  "settled": "HOLD_PENDING_NEW_CI",
   "reveal": "HOLD_UNTIL_SETTLED_ACCEPTED",
-  "tablet": "PRESERVED_RETEST_PENDING",
+  "tablet": "PASS_160_OF_160_5_FILES_BYTE_IDENTICAL",
   "desktop": "HOLD_NO_NEW_EVIDENCE",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "firstRun": {
+    "id": 49522694845,
+    "codeCommit": "1a2cd4a05a81a4e6fce5c221c4957723711931aa",
+    "artifacts": [
+      16869622262,
+      16869872428
+    ]
+  },
+  "scope": "Original terminal evidence is sampled; two stable consecutive computed states, not exact internal trigger."
 }
