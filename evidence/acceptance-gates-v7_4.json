@@ -1,0 +1,12 @@
+{
+  "baseline": "1c6dd25ad3111c25b593a837dae412b4b2a06c55",
+  "history": "PASS_CRC_SHA_3_ARCHIVES",
+  "tablet": "PRESERVED_RETEST_PENDING",
+  "settled": "HOLD_PENDING_CI",
+  "animationIntegration": "HOLD_UNTIL_SETTLED_ACCEPTED",
+  "tracks": "HOLD_PENDING_OBSERVATION",
+  "desktop": "HOLD_PENDING_BOUNDARY_TEST",
+  "originalMotion": "HOLD",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}

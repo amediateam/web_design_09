@@ -1,0 +1,13 @@
+html[data-geometry="v74-settled"] body{background:#fff}
+.v74-workspace{background:linear-gradient(180deg,#fdfdfd,#f4f4f6 26%,#dce2f1 63%,#becae7);overflow:visible;padding:28px 0;align-items:start}
+.v74-workspace .v6-wrap{width:calc(100% - 56px)}
+.v74-workspace .v6-heading{text-align:left;margin:0 0 18px}.v74-workspace .v6-heading h2{font-size:30px;font-weight:600;line-height:1.14}.v74-workspace .v6-heading p{font-size:17px;line-height:1.55;margin:22px 0 0}
+.v74-switch{display:flex;gap:6px;margin:0 0 14px}.v74-switch button{background:white;border:1px solid #ddd;border-radius:6px;padding:6px 8px;font-size:12px}.v74-switch button[aria-pressed=true]{background:#222;color:white}
+.v74-stack{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;isolation:isolate;padding-bottom:12px}
+.v74-back,.v74-front{grid-area:1/1;min-width:0;position:relative}
+.v74-back{width:86%;margin-left:auto;z-index:1}
+.v74-front{width:87%;margin-top:160px;margin-right:auto;z-index:2}
+.v74-stack[data-front=dashboard] .v74-back{z-index:3}.v74-stack[data-front=dashboard] .v74-front{z-index:1}
+.v74-stack article{border-radius:12px;box-shadow:0 8px 26px #52658725}
+.v74-stack .v7-tab-row button{font-size:11px;padding:5px 6px}.v74-stack .v7-metrics .metric{padding:6px}.v74-stack .v7-metrics .metric strong{font-size:14px}
+.v74-stack .v7-conversation h3,.v74-stack .v7-dashboard h3{font-size:16px}
