@@ -1,0 +1,113 @@
+{
+  "archives": [
+    {
+      "id": 16888662292,
+      "sha256": "1a45e90b0f03ae4c4b73138459df75aa7a54a2ccbd8d18054b3360aa03f69bc8",
+      "entries": 21,
+      "crc": "PASS"
+    },
+    {
+      "id": 16891235706,
+      "sha256": "374cdf115fabaf5b5c8ca3f9317783afc1b287a1274fa14e1f10f397d7d6123c",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16888992191,
+      "sha256": "b0d4c80d3cfef936580fab6986476a99dd62defedef2ec2e9924e6fb4d3c6801",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16890825026,
+      "sha256": "b55121a91f60053f1c218278ebf7aae81116449efdf965ef266a9916527f495f",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16891130848,
+      "sha256": "9232b5a8440d8c0b733b05d50d7f08f958ab7d3929f860413818538c8f92ca02",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16888612479,
+      "sha256": "31a67640a82ab2b6a60649be389d3fb2f45642d2f4ab8c07bebaab50c48a0625",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16888757370,
+      "sha256": "bb834011d25eaaf613cc6ca494c31e91f8b2291a9318e9d66179b8caf41c4525",
+      "entries": 5,
+      "crc": "PASS"
+    },
+    {
+      "id": 16891396328,
+      "sha256": "bf3a626665ad601f6499ab138e22a5bcf5920741309554abc7919561f427f485",
+      "entries": 28,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "terminalTriples": 12,
+    "fullOverlap": 12,
+    "localRGB": 8,
+    "rasterPairs": 10,
+    "preEntryTriples": 3,
+    "totalCI": 45,
+    "crossTerminal": 4,
+    "total": 49,
+    "modelSamples": 256,
+    "sharedIntervals": 64,
+    "callbackGrouping": 12649,
+    "tabletIdentical": 5
+  },
+  "allCIRecountsMatch": true,
+  "crossTerminalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "preEntry": [
+    {
+      "cohort": "calibration",
+      "full": [
+        175186,
+        32994
+      ],
+      "roi": [
+        2772,
+        0
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "full": [
+        175186,
+        33053
+      ],
+      "roi": [
+        2772,
+        0
+      ]
+    },
+    {
+      "cohort": "reduced",
+      "full": [
+        152248,
+        0
+      ],
+      "roi": [
+        2772,
+        0
+      ]
+    }
+  ],
+  "sharedWidth": [
+    0.08024691358024691,
+    0.47297297297297297
+  ],
+  "scope": "Independent retained trial1 PNG YIQ/AA threshold .1 and signed RGB; exact rational joint intervals; callback grouping all raw records. Not all-trial independent PNG verification."
+}

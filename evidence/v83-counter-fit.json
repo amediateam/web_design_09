@@ -1,0 +1,84 @@
+{
+  "clock": "timeline",
+  "family": "free_bezier",
+  "parameters": [
+    214.28516835233023,
+    100.01749406910041,
+    1639.9725032776655,
+    0.22839815467017308,
+    0.9731692753422225,
+    0.3759106738399537,
+    0.9981141247240937
+  ],
+  "quantizer": "nearest",
+  "calibration": {
+    "n": 2829,
+    "exact": 1050,
+    "normalizedMAE": 0.003473923249450828,
+    "maxNormalizedError": 0.02469875475210387
+  },
+  "holdout": {
+    "n": 2701,
+    "exact": 882,
+    "normalizedMAE": 0.005578779870794763,
+    "maxNormalizedError": 0.6933333333333334,
+    "perTarget": [
+      {
+        "i": 0,
+        "n": 365,
+        "exact": 100,
+        "maeValue": 6.535057938333516
+      },
+      {
+        "i": 1,
+        "n": 165,
+        "exact": 116,
+        "maeValue": 0.5379758176944124
+      },
+      {
+        "i": 2,
+        "n": 156,
+        "exact": 119,
+        "maeValue": 0.044644465506676716
+      },
+      {
+        "i": 3,
+        "n": 408,
+        "exact": 109,
+        "maeValue": 8.121462242110582
+      },
+      {
+        "i": 4,
+        "n": 495,
+        "exact": 6,
+        "maeValue": 289.76448697373553
+      },
+      {
+        "i": 5,
+        "n": 388,
+        "exact": 111,
+        "maeValue": 4.738498096874793
+      },
+      {
+        "i": 6,
+        "n": 316,
+        "exact": 110,
+        "maeValue": 1.7550617257254508
+      },
+      {
+        "i": 7,
+        "n": 240,
+        "exact": 105,
+        "maeValue": 0.796263071712596
+      },
+      {
+        "i": 8,
+        "n": 168,
+        "exact": 106,
+        "maeValue": 0.47829727727282934
+      }
+    ]
+  },
+  "selection": "minimum calibration normalized MAE; quantizer chosen on calibration exact count; no holdout fitting; callback delivery not write timestamp; observed rAF and timeline identical; retained holdout frame gap not excluded",
+  "decision": "NOT_IMPLEMENTED_ACTIVE_EXACT_PARITY_HOLD"
+}

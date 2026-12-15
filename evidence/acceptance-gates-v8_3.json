@@ -1,13 +1,121 @@
 {
   "baseline": "cd1221386e14def3eb3e5bcc35e85ef2e8e2a5fa",
-  "history": "PASS_HEAD_RUN_THREE_PRIMARY_ARCHIVES",
-  "counter": "HOLD_PENDING_CI",
-  "entry": "HOLD",
-  "easing": "HOLD_PENDING_CI",
-  "integer": "HOLD_PENDING_CI",
-  "candidate": "NOT_IMPLEMENTED",
-  "container": "NOT_PROMOTED",
+  "testedCommit": "a209f47ec652bb68cc77b839b6c93d5602123b29",
+  "runId": 49560741688,
+  "attempt1": "8/9; v83-counters failed during Playwright dependency installation: packages.microsoft.com HTTP403, no original browser observation",
+  "attempt2": "9/9 success after rerun job",
+  "jobs": [
+    {
+      "id": 152602359790,
+      "name": "v83-counters",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602361817,
+      "name": "v83-container",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602362386,
+      "name": "v83-integer",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602449285,
+      "name": "v83-static",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602459115,
+      "name": "v83-container-local",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602467099,
+      "name": "v83-closing",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602467884,
+      "name": "v83-tablet",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602475398,
+      "name": "v83-reveal",
+      "conclusion": "success"
+    },
+    {
+      "id": 152602476563,
+      "name": "build",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16891396328,
+      "name": "v83-counters",
+      "bytes": 4801623
+    },
+    {
+      "id": 16891235706,
+      "name": "v83-closing",
+      "bytes": 4463878
+    },
+    {
+      "id": 16891130848,
+      "name": "v83-container-local",
+      "bytes": 2688689
+    },
+    {
+      "id": 16890825026,
+      "name": "v83-static",
+      "bytes": 4462478
+    },
+    {
+      "id": 16888992191,
+      "name": "v83-reveal",
+      "bytes": 2688700
+    },
+    {
+      "id": 16888757370,
+      "name": "v83-tablet",
+      "bytes": 2564399
+    },
+    {
+      "id": 16888662292,
+      "name": "v83-integer",
+      "bytes": 125597
+    },
+    {
+      "id": 16888612479,
+      "name": "v83-container",
+      "bytes": 4462845
+    }
+  ],
+  "unitTests": "70/70",
+  "acceptedStatic": "190/190",
+  "acceptedReveal": "155/155",
+  "acceptedOriginalClosing": "200/200",
+  "tablet": "160/160_5_IDENTICAL_FILES",
+  "containerLocal": "155/155",
+  "containerOriginal": "200/200",
+  "eventMapping": "PASS_15_CONTEXTS_9_TARGETS",
+  "eventRecount": "12649_OF_12649",
+  "callbackClock": "PASS_OBSERVED_1646_CALLBACKS_12739_WRITES_90_AMBIGUOUS_TARGET_CALLBACKS",
+  "rafTimeline": "PASS_OBSERVED_12649_OF_12649_EQUAL_OBSERVED_TIMESTAMPS_NOT_INTERNAL_CLOCK_PROOF",
+  "counterEasing": "HOLD_SELECTED_ACTIVE_HOLDOUT_882_OF_2701",
+  "counterDuration": "HOLD_ESTIMATED_ONLY",
+  "exactTrigger": "HOLD",
+  "counterCandidate": "NOT_IMPLEMENTED",
+  "entry": "HOLD_FULL_0_OF_15_ROI_1_OF_15",
+  "integer": "FLOOR255_480_OF_960",
+  "sharedCoverage": "PASS_SAMPLED_960_OF_960_JOINT_320_OF_320_SHARED_INTERSECTIONS_NOT_UNIQUE",
   "mobile390": "HOLD",
   "desktop": "HOLD",
-  "deployment": "NOT_RUN"
+  "container": "NOT_PROMOTED",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN",
+  "independent": "45_MATCHED_CI_IMAGE_RECORDS_4_CROSS_TERMINAL_ZERO_256_MODEL_SAMPLES_64_SHARED_INTERVALS_5_TABLET_FILES",
+  "finalStatus": "LABORATORY_COMPLETE_EVENT_LEVEL_OBSERVED_EXACT_COUNTER_AND_RASTER_HOLD"
 }

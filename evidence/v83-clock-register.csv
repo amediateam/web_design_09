@@ -1,0 +1,4 @@
+cohort,contexts,callbacks,raw_records,collapsed_states,ambiguous,raf_frames,pre_entry_states,unchanged_states,distinct_post_entry,active_fit_states,timeline_raf_pairs,timeline_raf_equal,delivery_lag_median_ms,delivery_lag_p95_ms,delivery_lag_max_ms,raf_gap_max_ms,max_waapi,capture_brackets,max_bracket_ms,full_stable,header_stable
+calibration,5,840,6525,6480,45,1508,45,3561,2874,2829,6480,6480,1.1,1.6,7.2,116.7,45,30,67.3,0,0
+holdout,5,806,6214,6169,45,1464,45,3378,2746,2701,6169,6169,1.1,2,443.5,433.3,45,30,68.2,0,1
+reduced,5,0,0,0,0,1509,0,0,0,0,0,0,,,,83.3,0,30,53.7,0,0
