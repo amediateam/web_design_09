@@ -1,4 +1,4 @@
-html[data-geometry="v75-geometry"] body{background:#fff}
+html[data-geometry="v75-geometry"] body,html[data-geometry="v75-phase"] body{background:#fff}
 /* Measured visual boxes, independent synthetic preview; only decorative layer is clipped. */
 .v75-workspace{display:block;position:relative;overflow:visible;min-height:0;padding:28px 0 0;border-bottom:1px solid #e8e8eb;background:linear-gradient(#fff,#f7f6f5 20%,#eff1f4 40%,#e0e5f3 60%,#c1cfef)}
 .v75-copy{margin:0 28px}
@@ -17,3 +17,7 @@ html[data-geometry="v75-geometry"] body{background:#fff}
 .v75-chatline{padding:0 14px;display:grid;grid-template-columns:24px minmax(0,1fr);gap:8px;margin:0 0 14px;font-size:10px;line-height:1.45}.v75-chatline b{font-size:10px}.v75-avatar{width:24px;height:24px;border-radius:50%;background:#dbe2ec;display:grid;place-items:center;font-size:11px;color:#46546b}.v75-avatar.assistant{background:#eee5f6;color:#79609b;border-radius:6px}.v75-chatline p{margin:6px 0}.v75-bubble{padding:10px 8px;background:#fafafb;border:1px solid #ededf1;border-radius:5px;min-height:80px}.v75-chatline small{font-size:9px;color:#777781}
 .v75-dialog{border:1px solid #ddd;border-radius:14px;width:min(95vw,640px);max-height:85vh;padding:12px;margin:auto;overflow:auto;background:#fff}.v75-dialog::backdrop{background:#0007}.v75-dialog article{margin-top:12px}.v75-close{position:sticky;top:0;z-index:3}
 @media(width:320px){.v75-copy h2{min-height:103.640625px}.v75-copy>p{min-height:162px}}
+
+/* Sampled downstream phase experiment. Only the new opt-in route changes; no V6 or Tablet styles. */
+@media(width:320px) and (height:720px) and (resolution:1dppx){html[data-geometry="v75-phase"] .v75-workspace{padding-bottom:.484375px}}
+@media(width:390px) and (height:844px) and (resolution:1dppx){html[data-geometry="v75-phase"] .v75-workspace{padding-bottom:.546875px}}

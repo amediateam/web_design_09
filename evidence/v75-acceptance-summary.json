@@ -1,0 +1,686 @@
+{
+  "loads": 20,
+  "phases": 40,
+  "matched": 40,
+  "targets": 0,
+  "terminal": 40,
+  "terminalPassed": 40,
+  "tracks": {},
+  "groups": [
+    {
+      "w": 320,
+      "mode": "reduce",
+      "region": "Workspace",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 5,
+      "worse": 0,
+      "v6": 0.14444878472222222,
+      "candidate": 0.10456163194444443,
+      "coverage": 0.8183271177410761
+    },
+    {
+      "w": 320,
+      "mode": "reduce",
+      "region": "Examples",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 5,
+      "worse": 0,
+      "v6": 0.0816559457579972,
+      "candidate": 0.08148209318497915,
+      "coverage": 0.9821985058697973
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "region": "Workspace",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 5,
+      "worse": 0,
+      "v6": 0.14444878472222222,
+      "candidate": 0.10456163194444443,
+      "coverage": 0.8183271177410761
+    },
+    {
+      "w": 320,
+      "mode": "no-preference",
+      "region": "Examples",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 5,
+      "worse": 0,
+      "v6": 0.08050851877607787,
+      "candidate": 0.08033466620305982,
+      "coverage": 0.9821985058697973
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "region": "Workspace",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 5,
+      "worse": 0,
+      "v6": 0.13840825026644096,
+      "candidate": 0.09061814306313083,
+      "coverage": 0.999637203795994
+    },
+    {
+      "w": 390,
+      "mode": "reduce",
+      "region": "Examples",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 0,
+      "worse": 5,
+      "v6": 0.08270423815475514,
+      "candidate": 0.08351475211150249,
+      "coverage": 0.9984790524035582
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "region": "Workspace",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 5,
+      "worse": 0,
+      "v6": 0.13840825026644096,
+      "candidate": 0.09061814306313083,
+      "coverage": 0.999637203795994
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "region": "Examples",
+      "phase": 0,
+      "n": 5,
+      "measured": 5,
+      "better": 0,
+      "worse": 5,
+      "v6": 0.08171722910275347,
+      "candidate": 0.08258531227512025,
+      "coverage": 0.9984790524035582
+    }
+  ],
+  "full": [
+    {
+      "viewport": 320,
+      "mode": "reduce",
+      "trial": 1,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 333034,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.21825026723677177,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 301038,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.1361854754136565,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "reduce",
+      "trial": 2,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 333034,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.21825026723677177,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 301038,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.1361854754136565,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "reduce",
+      "trial": 3,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 333034,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.21825026723677177,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 301038,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.1361854754136565,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "reduce",
+      "trial": 4,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 333034,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.21825026723677177,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 301038,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.1361854754136565,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "reduce",
+      "trial": 5,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 333034,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.21825026723677177,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 301038,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.1361854754136565,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "no-preference",
+      "trial": 1,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 259454,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.19367116515232496,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 230262,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.11041351083663482,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "no-preference",
+      "trial": 2,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 258033,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.1931964858364511,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 229098,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.10998965858774179,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "no-preference",
+      "trial": 3,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 258543,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.1933668492784607,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 229636,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.11018556280587276,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "no-preference",
+      "trial": 4,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 258351,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.19330271245323358,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 229173,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.11001696865532509,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 320,
+      "mode": "no-preference",
+      "trial": 5,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 258059,
+        "extraPixels": 320320,
+        "total": 2993600,
+        "ratio": 0.19320517103153395,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8929983965793693
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 229163,
+        "extraPixels": 72960,
+        "total": 2746240,
+        "ratio": 0.11001332731298066,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9734327662549522
+      },
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "reduce",
+      "trial": 1,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 365342,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.21781872470382543,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 346881,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.14025120395678772,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "reduce",
+      "trial": 2,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 365342,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.21781872470382543,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 346881,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.14025120395678772,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "reduce",
+      "trial": 3,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 365342,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.21781872470382543,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 346881,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.14025120395678772,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "reduce",
+      "trial": 4,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 365342,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.21781872470382543,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 346881,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.14025120395678772,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "reduce",
+      "trial": 5,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 365342,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.21781872470382543,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 346881,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.14025120395678772,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "no-preference",
+      "trial": 1,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 310984,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.20239039980018506,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 291783,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.1231764005875681,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "no-preference",
+      "trial": 2,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 310987,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.2023912512843219,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 291709,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.12315346807732594,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "no-preference",
+      "trial": 3,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 311238,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.20246249212377174,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 291949,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.12322784378621943,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "no-preference",
+      "trial": 4,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 311003,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.2023957925330518,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 291732,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.12316059574942824,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "viewport": 390,
+      "mode": "no-preference",
+      "trial": 5,
+      "v6": {
+        "status": "MEASURED",
+        "overlapPixels": 311058,
+        "extraPixels": 402090,
+        "total": 3523260,
+        "ratio": 0.20241140307556071,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.8858755811379234
+      },
+      "candidate": {
+        "status": "MEASURED",
+        "overlapPixels": 291784,
+        "extraPixels": 105690,
+        "total": 3226860,
+        "ratio": 0.12317671048635516,
+        "coverageOriginal": 1,
+        "coverageLocal": 0.9672467971960358
+      },
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    }
+  ],
+  "protected": 200,
+  "checks": 360,
+  "passed": 330,
+  "failures": {
+    "Examples": 20,
+    "Closing": 10
+  },
+  "holds": [],
+  "errors": []
+}

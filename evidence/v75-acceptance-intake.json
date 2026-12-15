@@ -1,0 +1,49 @@
+{
+  "runId": 49523629805,
+  "codeCommit": "c2f74d80ef8cd3c1132706b36565e477e31453c8",
+  "artifact": 16869444692,
+  "sha256": "131a71094bbb9eeb3162d25a5f273da254d198226ec82883f6e0666231b14a8b",
+  "crc": "PASS",
+  "entries": 37,
+  "reportBytes": 250534,
+  "terminal": 40,
+  "phaseMatches": 40,
+  "fullPagePairs": 20,
+  "protectedRows": 200,
+  "checks": 360,
+  "pass": 330,
+  "failures": {
+    "Examples": 20,
+    "Closing": 10
+  },
+  "independentLocalRGBRetained": 8,
+  "independentMatches": 8,
+  "scope": "Retained first-trial viewport common crops; no independent full-page Pixelmatch recount.",
+  "tablet": {
+    "artifact": 16870786034,
+    "sha256": "fc9481c4e400423e8ecedc4cc0840be33cbea3b4f6f84ea0f6b13533488e4eeb",
+    "crc": "PASS",
+    "entries": 5,
+    "byteIdenticalToV74": 5
+  },
+  "phase": {
+    "320": {
+      "v6ExamplesY": 6815.375,
+      "candidateExamplesY": 6042.890625,
+      "delta": -772.484375,
+      "offset": 0.484375,
+      "examplesRGB": 2277,
+      "closingRGB": 0,
+      "footerRGB": 0
+    },
+    "390": {
+      "v6ExamplesY": 6588.625,
+      "candidateExamplesY": 5829.078125,
+      "delta": -759.546875,
+      "offset": 0.546875,
+      "examplesRGB": 21407,
+      "closingRGB": 9169,
+      "footerRGB": 0
+    }
+  }
+}

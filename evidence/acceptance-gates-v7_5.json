@@ -3,9 +3,9 @@
   "history": "PASS_4_ARCHIVES_CRC_SHA",
   "geometry": "PASS_20_TERMINAL_GEOMETRY_PROFILES_5560_NODES",
   "terminal": "PASS_20_OF_20_265_POLLS",
-  "settled": "HOLD_PENDING_NEW_CI",
-  "reveal": "HOLD_UNTIL_SETTLED_ACCEPTED",
-  "tablet": "PASS_160_OF_160_5_FILES_BYTE_IDENTICAL",
+  "settled": "REJECTED_330_OF_360_PROTECTED_REGRESSIONS",
+  "reveal": "HOLD_UNTIL_ALL_SETTLED_GATES_PASS",
+  "tablet": "PASS_160_OF_160_5_FILES_BYTE_IDENTICAL_REPEATED",
   "desktop": "HOLD_NO_NEW_EVIDENCE",
   "default": "UNCHANGED",
   "deployment": "NOT_RUN",
@@ -17,5 +17,12 @@
       16869872428
     ]
   },
-  "scope": "Original terminal evidence is sampled; two stable consecutive computed states, not exact internal trigger."
+  "scope": "Original terminal evidence is sampled; two stable consecutive computed states, not exact internal trigger.",
+  "settledWorkspace": "PASS_SAMPLED_20_OF_20_VIEWPORT_AND_FULL_REGION_IMPROVEMENT",
+  "acceptanceRun": {
+    "id": 49523629805,
+    "artifact": 16869444692,
+    "codeCommit": "c2f74d80ef8cd3c1132706b36565e477e31453c8"
+  },
+  "phaseCorrection": "HOLD_PENDING_CI"
 }
