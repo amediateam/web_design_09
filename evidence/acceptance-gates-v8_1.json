@@ -1,11 +1,27 @@
 {
   "baseline": "e2f7a92ddb0695ea2cf701e49dd69a59c6043bd9",
   "history": "PASS_HEAD_RUNS_FOUR_ARCHIVES",
-  "stability": "HOLD_PENDING_CI",
-  "entry": "HOLD_PENDING_CI",
-  "integer": "HOLD_PENDING_CI",
+  "stability": "PASS_DWELL_10_OF_10_RETEST_FULL_VISIBILITY",
+  "entry": "HOLD_BOUNDED_NATURAL_SETTLE_RETEST",
+  "integer": "PASS_SAMPLED_FLOOR255_840_OF_960_NEW_HOLDOUT",
   "candidate": "NOT_PROMOTED",
   "mobile390": "HOLD",
   "desktop": "HOLD",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "firstRun": {
+    "id": 49554486448,
+    "jobs": "10/10",
+    "units": "60/60",
+    "static": "190/190",
+    "reveal": "155/155",
+    "closing": "200/200",
+    "container": "200/200",
+    "containerLocal": "155/155",
+    "tablet": "160/160",
+    "originalImmediate": "1/10 stable",
+    "originalDwell": "10/10 stable",
+    "originalVisibility": "45/50 measured; 5 early holds",
+    "entry": "5/5 pre-entry HOLD",
+    "integer": "floor255 840/960 new holdouts"
+  }
 }
