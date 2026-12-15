@@ -5,3 +5,5 @@ import './styles/tokens.css';
 import './styles/global.css';
 import './styles/dashboard.css';
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
+
+import './styles/hero-measured.css';

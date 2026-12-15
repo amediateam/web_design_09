@@ -1,0 +1,425 @@
+{
+  "checks": [
+    {
+      "name": "1440 no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 dashboard ready",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 four metric cards",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 acquisition table",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 deterministic screenshot",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 sales tab",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 acquisition tab",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 no local JS exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 local unknown route",
+      "status": "PASS"
+    },
+    {
+      "name": "768 no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "768 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "768 dashboard ready",
+      "status": "PASS"
+    },
+    {
+      "name": "768 four metric cards",
+      "status": "PASS"
+    },
+    {
+      "name": "768 acquisition table",
+      "status": "PASS"
+    },
+    {
+      "name": "768 deterministic screenshot",
+      "status": "PASS"
+    },
+    {
+      "name": "768 sales tab",
+      "status": "PASS"
+    },
+    {
+      "name": "768 acquisition tab",
+      "status": "PASS"
+    },
+    {
+      "name": "768 no local JS exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "768 local unknown route",
+      "status": "PASS"
+    },
+    {
+      "name": "390 no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "390 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "390 dashboard ready",
+      "status": "PASS"
+    },
+    {
+      "name": "390 four metric cards",
+      "status": "PASS"
+    },
+    {
+      "name": "390 acquisition table",
+      "status": "PASS"
+    },
+    {
+      "name": "390 deterministic screenshot",
+      "status": "PASS"
+    },
+    {
+      "name": "390 sales tab",
+      "status": "PASS"
+    },
+    {
+      "name": "390 acquisition tab",
+      "status": "PASS"
+    },
+    {
+      "name": "390 no local JS exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "390 local unknown route",
+      "status": "PASS"
+    },
+    {
+      "name": "320 no horizontal overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "320 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "320 dashboard ready",
+      "status": "PASS"
+    },
+    {
+      "name": "320 four metric cards",
+      "status": "PASS"
+    },
+    {
+      "name": "320 acquisition table",
+      "status": "PASS"
+    },
+    {
+      "name": "320 deterministic screenshot",
+      "status": "PASS"
+    },
+    {
+      "name": "320 sales tab",
+      "status": "PASS"
+    },
+    {
+      "name": "320 acquisition tab",
+      "status": "PASS"
+    },
+    {
+      "name": "320 no local JS exceptions",
+      "status": "PASS"
+    },
+    {
+      "name": "320 local unknown route",
+      "status": "PASS"
+    }
+  ],
+  "comparisons": [
+    {
+      "viewport": 1440,
+      "kind": "local-repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 1296000,
+      "ratio": 0
+    },
+    {
+      "viewport": 1440,
+      "kind": "original-local",
+      "status": "MEASURED",
+      "pixels": 448041,
+      "total": 1296000,
+      "ratio": 0.34571064814814817
+    },
+    {
+      "viewport": 768,
+      "kind": "local-repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 786432,
+      "ratio": 0
+    },
+    {
+      "viewport": 768,
+      "kind": "original-local",
+      "status": "MEASURED",
+      "pixels": 212024,
+      "total": 786432,
+      "ratio": 0.2696024576822917
+    },
+    {
+      "viewport": 390,
+      "kind": "local-repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 329160,
+      "ratio": 0
+    },
+    {
+      "viewport": 390,
+      "kind": "original-local",
+      "status": "MEASURED",
+      "pixels": 140435,
+      "total": 329160,
+      "ratio": 0.42664661562765827
+    },
+    {
+      "viewport": 320,
+      "kind": "local-repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 230400,
+      "ratio": 0
+    },
+    {
+      "viewport": 320,
+      "kind": "original-local",
+      "status": "MEASURED",
+      "pixels": 107212,
+      "total": 230400,
+      "ratio": 0.46532986111111113
+    }
+  ],
+  "profiles": [
+    {
+      "kind": "local",
+      "viewport": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 4578,
+      "headings": 25,
+      "svg": 1,
+      "animations": [],
+      "h1": [
+        {
+          "width": 1160,
+          "height": 196,
+          "x": 140,
+          "y": 196,
+          "fontSize": "100px",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "lineHeight": "98px",
+          "weight": "700",
+          "color": "rgb(29, 32, 37)"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "viewport": 1440,
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 7564,
+      "headings": 16,
+      "svg": 56,
+      "animations": [],
+      "h1": [
+        {
+          "width": 514.515625,
+          "height": 114.75,
+          "x": 462.734375,
+          "y": 187.625,
+          "fontSize": "57.375px",
+          "fontFamily": "untitledSans, \"untitledSans Fallback\", Arial, Helvetica, sans-serif",
+          "lineHeight": "57.375px",
+          "weight": "500",
+          "color": "rgb(1, 1, 1)"
+        }
+      ]
+    },
+    {
+      "kind": "local",
+      "viewport": 768,
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "scrollHeight": 4688,
+      "headings": 25,
+      "svg": 1,
+      "animations": [],
+      "h1": [
+        {
+          "width": 720,
+          "height": 120.40625,
+          "x": 24,
+          "y": 196,
+          "fontSize": "61.44px",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "lineHeight": "60.2112px",
+          "weight": "700",
+          "color": "rgb(29, 32, 37)"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "viewport": 768,
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "scrollHeight": 8284,
+      "headings": 16,
+      "svg": 66,
+      "animations": [],
+      "h1": [
+        {
+          "width": 342.28125,
+          "height": 75.21875,
+          "x": 212.859375,
+          "y": 149.46875,
+          "fontSize": "37.6107px",
+          "fontFamily": "untitledSans, \"untitledSans Fallback\", Arial, Helvetica, sans-serif",
+          "lineHeight": "37.6107px",
+          "weight": "500",
+          "color": "rgb(1, 1, 1)"
+        }
+      ]
+    },
+    {
+      "kind": "local",
+      "viewport": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 6032,
+      "headings": 25,
+      "svg": 1,
+      "animations": [],
+      "h1": [
+        {
+          "width": 358,
+          "height": 94.0625,
+          "x": 16,
+          "y": 188,
+          "fontSize": "48px",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "lineHeight": "47.04px",
+          "weight": "700",
+          "color": "rgb(29, 32, 37)"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "viewport": 390,
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 8003,
+      "headings": 16,
+      "svg": 57,
+      "animations": [],
+      "h1": [
+        {
+          "width": 322.921875,
+          "height": 71.75,
+          "x": 33.53125,
+          "y": 142,
+          "fontSize": "35.88px",
+          "fontFamily": "untitledSans, \"untitledSans Fallback\", Arial, Helvetica, sans-serif",
+          "lineHeight": "35.88px",
+          "weight": "500",
+          "color": "rgb(1, 1, 1)"
+        }
+      ]
+    },
+    {
+      "kind": "local",
+      "viewport": 320,
+      "width": 320,
+      "height": 720,
+      "scrollWidth": 320,
+      "scrollHeight": 6481,
+      "headings": 25,
+      "svg": 1,
+      "animations": [],
+      "h1": [
+        {
+          "width": 288,
+          "height": 141.09375,
+          "x": 16,
+          "y": 188,
+          "fontSize": "48px",
+          "fontFamily": "Arial, Helvetica, sans-serif",
+          "lineHeight": "47.04px",
+          "weight": "700",
+          "color": "rgb(29, 32, 37)"
+        }
+      ]
+    },
+    {
+      "kind": "original",
+      "viewport": 320,
+      "width": 320,
+      "height": 720,
+      "scrollWidth": 320,
+      "scrollHeight": 8354,
+      "headings": 16,
+      "svg": 56,
+      "animations": [],
+      "h1": [
+        {
+          "width": 258.046875,
+          "height": 58.875,
+          "x": 30.96875,
+          "y": 142,
+          "fontSize": "29.44px",
+          "fontFamily": "untitledSans, \"untitledSans Fallback\", Arial, Helvetica, sans-serif",
+          "lineHeight": "29.44px",
+          "weight": "500",
+          "color": "rgb(1, 1, 1)"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

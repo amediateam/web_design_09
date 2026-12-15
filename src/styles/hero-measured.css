@@ -1,0 +1,7 @@
+/* Independent approximation of V2 measured h1 typography at 320/390/768/1440.
+   Interpolation between samples is inferred; font assets are not copied. */
+.hero h1{font-size:clamp(29.44px,9.2vw,35.88px);font-weight:500;line-height:1;color:#010101;letter-spacing:-.045em}
+.hero{padding-top:18px}
+@media(min-width:390px){.hero h1{font-size:clamp(35.88px,calc(34.0943px + .457857vw),37.6107px)}}
+@media(min-width:768px){.hero h1{font-size:clamp(37.6107px,calc(15.0229px + 2.941116vw),57.375px)}.hero{padding-top:53px}}
+@media(min-width:1000px){.hero{padding-top:91.625px}}

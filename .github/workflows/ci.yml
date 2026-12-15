@@ -16,61 +16,39 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm test
       - run: npm run build
-  evidence:
+  v3-static:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm run audit
-      - uses: actions/upload-artifact@v4
-        with:
-          name: production-evidence-v1
-          path: .audit/production.json
-  modules:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node scripts/run-module-graph.mjs
+      - run: npm run audit:v3
       - uses: actions/upload-artifact@v4
         with:
-          name: module-graph-v1
-          path: .audit/module-graph.json
-  v2-static:
+          name: v3-static
+          path: .audit/v3-static.json
+  v3-browser:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
         with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npm run audit:v2
-      - uses: actions/upload-artifact@v4
-        with:
-          name: v2-static
-          path: .audit/v2-static.json
-  v2-browser:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 12
-    steps:
-      - uses: actions/checkout@v4
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: npm run test:browser
+      - run: git worktree add --detach /tmp/atlas-v2 49045293878dcb483819378a2c5fafe0adaf9b0e
+      - run: npm install --no-audit --no-fund && npm run build
+        working-directory: /tmp/atlas-v2
+      - run: npm run test:browser:v3
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v2-browser
-          path: .audit/browser-v2/
+          name: v3-browser
+          path: .audit/browser-v3/
