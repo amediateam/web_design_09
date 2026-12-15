@@ -1,0 +1,5 @@
+kind,delay_ms,target,path,x,y,w,h
+original,0,heading,DIV:1/DIV:0/DIV:0,28,28,264,287.640625
+original,80,whole_visual_composition,DIV:1/DIV:0/DIV:1,28,363.640625,680,515.203125
+local,0,rear_panel,DIV:1/DIV:0,102.6875,363.6875,635.171875,529.359375
+local,80,front_panel,DIV:1/DIV:1,28,535.078125,294.09375,394.53125

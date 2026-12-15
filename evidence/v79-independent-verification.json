@@ -1,0 +1,136 @@
+{
+  "archives": [
+    {
+      "id": 16883610323,
+      "sha256": "3fa70167b560f09ba774197066908195d0f9cf1e70be10c3ef72aabcf7acdb9d",
+      "entries": 9,
+      "reportBytes": 139102,
+      "crc": "PASS"
+    },
+    {
+      "id": 16883505514,
+      "sha256": "6430608b446ef8919a0d50ba1e31dbdd5c753552cde86b3c2b84ae7ca5834b04",
+      "entries": 19,
+      "reportBytes": 128263,
+      "crc": "PASS"
+    },
+    {
+      "id": 16882828664,
+      "sha256": "f3a4bd27ee9fee16a3944b1fcfad209a16dfcbe394621561335c6cce22e8b2cc",
+      "entries": 9,
+      "reportBytes": 139108,
+      "crc": "PASS"
+    },
+    {
+      "id": 16882653192,
+      "sha256": "86e693d0fe44816124f7a150e23c682605d90a8793756d7d8cf5844fa1ec2bc4",
+      "entries": 9,
+      "reportBytes": 31329,
+      "crc": "PASS"
+    },
+    {
+      "id": 16882613512,
+      "sha256": "c90320183ab3056de5ed119772a19ee641d3b16887b60b4d86bf2b7b63d0844e",
+      "entries": 19,
+      "reportBytes": 128258,
+      "crc": "PASS"
+    },
+    {
+      "id": 16882503602,
+      "sha256": "97b4397f257f415f2b85741a56915bb1aed3c2b4e2f8429e149320b1a0a5c4b6",
+      "entries": 19,
+      "reportBytes": 125789,
+      "crc": "PASS"
+    },
+    {
+      "id": 16881924252,
+      "sha256": "3dfb3eb48045a9ed8427f9caf86fcc6884b44dee652d1133b1545d0b1732ef68",
+      "entries": 5,
+      "reportBytes": 104934,
+      "crc": "PASS"
+    },
+    {
+      "id": 16881674617,
+      "sha256": "3ed052c33029e5d5b1ee5ae89dbb6c6b98a4edabbb44ce78215c610c5eaee970",
+      "entries": 16,
+      "reportBytes": 4500549,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "frozenTriples": 5,
+    "terminalTriples": 12,
+    "fullPageOverlap": 12,
+    "localRGB": 8,
+    "coverageRGB": 4,
+    "totalCIRecounts": 41,
+    "crossTerminalRGB": 4,
+    "totalIndependentImageRecords": 45,
+    "tabletByteIdentical": 5
+  },
+  "allCIRecountsMatch": true,
+  "crossTerminalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "frozenFirstTrial": [
+    {
+      "phase": 0,
+      "counters": [
+        12354,
+        12354,
+        0,
+        0
+      ]
+    },
+    {
+      "phase": 500,
+      "counters": [
+        20037,
+        20122,
+        106,
+        588
+      ]
+    },
+    {
+      "phase": 1000,
+      "counters": [
+        21382,
+        21441,
+        59,
+        111
+      ]
+    },
+    {
+      "phase": 1850,
+      "counters": [
+        21779,
+        21779,
+        0,
+        8
+      ]
+    },
+    {
+      "phase": 2750,
+      "counters": [
+        23300,
+        23300,
+        0,
+        0
+      ]
+    }
+  ],
+  "coverage": {
+    "original": [
+      4,
+      4
+    ],
+    "mask": [
+      16,
+      16
+    ]
+  },
+  "scope": "Independent Python YIQ threshold .1 with antialias exclusion and signed RGB; retained first-trial images only. Four extra terminal cross-artifact RGB pairs exact zero. Tablet extracted bytes compared against V7.8."
+}

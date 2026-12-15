@@ -1,0 +1,3284 @@
+{
+  "runId": 49547720239,
+  "codeCommit": "d58d0b76bd45df9cde9de7e832e5707ab10057d5",
+  "jobs": [
+    {
+      "id": 152553323781,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324234,
+      "name": "v77-local",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324271,
+      "name": "v79-acceptance",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324319,
+      "name": "v79-coverage",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324331,
+      "name": "v79-frames",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324367,
+      "name": "v77-tablet",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324391,
+      "name": "v79-local",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324530,
+      "name": "v78-static",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324577,
+      "name": "v77-closing",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16883610323,
+      "name": "v77-local",
+      "bytes": 2688673,
+      "expired": false
+    },
+    {
+      "id": 16883505514,
+      "name": "v77-closing",
+      "bytes": 4462816,
+      "expired": false
+    },
+    {
+      "id": 16882828664,
+      "name": "v79-local",
+      "bytes": 2688690,
+      "expired": false
+    },
+    {
+      "id": 16882653192,
+      "name": "v79-coverage",
+      "bytes": 14179,
+      "expired": false
+    },
+    {
+      "id": 16882613512,
+      "name": "v79-acceptance",
+      "bytes": 4462937,
+      "expired": false
+    },
+    {
+      "id": 16882503602,
+      "name": "v78-static",
+      "bytes": 4463034,
+      "expired": false
+    },
+    {
+      "id": 16881924252,
+      "name": "v77-tablet",
+      "bytes": 2564399,
+      "expired": false
+    },
+    {
+      "id": 16881674617,
+      "name": "v79-frames",
+      "bytes": 1473783,
+      "expired": false
+    }
+  ],
+  "summaries": {
+    "v77-local": {
+      "rows": 10,
+      "checks": 155,
+      "passed": 155,
+      "failed": [],
+      "groups": [
+        {
+          "mode": "reduce",
+          "trial": 1,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 2,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 3,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 4,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 5,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "no-preference",
+          "trial": 1,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 2,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 3,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 4,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 5,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        }
+      ],
+      "errors": []
+    },
+    "v79-acceptance": {
+      "loads": 10,
+      "phases": 20,
+      "matched": 20,
+      "targets": 0,
+      "terminal": 20,
+      "terminalPassed": 20,
+      "tracks": {},
+      "groups": [
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.0816559457579972,
+          "candidate": 0.0816559457579972,
+          "coverage": 0.9821985058697973
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.08066585535465924,
+          "candidate": 0.08066585535465924,
+          "coverage": 0.9821985058697973
+        }
+      ],
+      "full": [
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258340,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.1932990379476216,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229068,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008243038564604,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258073,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.1932098476750401,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229111,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11009808633344985,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258133,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19322989043292357,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229137,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.110107552720494,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258366,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19330772314270445,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229105,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.1100959017825935,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 257993,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.1931831239978621,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229063,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008060992659909,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        }
+      ],
+      "protected": 100,
+      "checks": 200,
+      "passed": 200,
+      "failures": {},
+      "holds": [],
+      "errors": []
+    },
+    "v79-coverage": {
+      "rows": 10,
+      "groups": [
+        {
+          "mode": "reduce",
+          "trial": 1,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "reduce",
+          "trial": 2,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "reduce",
+          "trial": 3,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "reduce",
+          "trial": 4,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "reduce",
+          "trial": 5,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "trial": 1,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "trial": 2,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "trial": 3,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "trial": 4,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "trial": 5,
+          "counts": {
+            "original": 4,
+            "mask": 16
+          },
+          "samples": [
+            {
+              "x": 20,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 21,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            },
+            {
+              "x": 201,
+              "y": 525,
+              "ref": [
+                234,
+                237,
+                240
+              ],
+              "candidate": [
+                234,
+                236,
+                240
+              ],
+              "maskRef": [
+                72,
+                72,
+                72
+              ],
+              "maskCandidate": [
+                71,
+                71,
+                71
+              ],
+              "refInterval": {
+                "lo": 0.7321428571428571,
+                "hi": 0.74,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.74,
+                "hi": 0.7678571428571429,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                -1,
+                0
+              ]
+            },
+            {
+              "x": 202,
+              "y": 525,
+              "ref": [
+                247,
+                247,
+                249
+              ],
+              "candidate": [
+                247,
+                248,
+                249
+              ],
+              "maskRef": [
+                183,
+                183,
+                183
+              ],
+              "maskCandidate": [
+                184,
+                184,
+                184
+              ],
+              "refInterval": {
+                "lo": 0.3,
+                "hi": 0.30357142857142855,
+                "feasible": true
+              },
+              "candidateInterval": {
+                "lo": 0.275,
+                "hi": 0.3,
+                "feasible": true
+              },
+              "delta": [
+                0,
+                1,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "errors": []
+    },
+    "v79-frames": {
+      "rows": 25,
+      "matched": 25,
+      "groups": [
+        {
+          "phase": 0,
+          "n": 5,
+          "matched": 5,
+          "better": 0,
+          "equal": 5,
+          "accepted": 0.05384461805555556,
+          "candidate": 0.05384461805555556
+        },
+        {
+          "phase": 500,
+          "n": 5,
+          "matched": 5,
+          "better": 0,
+          "equal": 0,
+          "accepted": 0.08810503472222223,
+          "candidate": 0.08847395833333334
+        },
+        {
+          "phase": 1000,
+          "n": 5,
+          "matched": 5,
+          "better": 0,
+          "equal": 0,
+          "accepted": 0.09360329861111112,
+          "candidate": 0.093859375
+        },
+        {
+          "phase": 1850,
+          "n": 5,
+          "matched": 5,
+          "better": 0,
+          "equal": 5,
+          "accepted": 0.09505989583333332,
+          "candidate": 0.09505989583333332
+        },
+        {
+          "phase": 2750,
+          "n": 5,
+          "matched": 5,
+          "better": 0,
+          "equal": 5,
+          "accepted": 0.10006250000000001,
+          "candidate": 0.10006250000000001
+        }
+      ],
+      "holds": [],
+      "errors": []
+    },
+    "v77-tablet": {
+      "variant": "v72-tablet",
+      "checks": 160,
+      "passed": 160,
+      "failed": [],
+      "pairs": 10,
+      "regions": 100,
+      "measured": 100,
+      "groups": [
+        {
+          "viewport": 768,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.11774136562512098,
+          "fullCandidate": 0.08379168298586005,
+          "fullBetter": 5,
+          "regionV6": 0.10886863425925926,
+          "regionCandidate": 0.09470810893801965,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        },
+        {
+          "viewport": 768,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.1254461779339451,
+          "fullCandidate": 0.09335347498393187,
+          "fullBetter": 5,
+          "regionV6": 0.365858843537415,
+          "regionCandidate": 0.35820873488284205,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        }
+      ],
+      "errors": []
+    },
+    "v79-local": {
+      "rows": 10,
+      "checks": 155,
+      "passed": 155,
+      "failed": [],
+      "groups": [
+        {
+          "mode": "reduce",
+          "trial": 1,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 2,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 3,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 4,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "reduce",
+          "trial": 5,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 0,
+          "polls": 2
+        },
+        {
+          "mode": "no-preference",
+          "trial": 1,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 2,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 3,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 4,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        },
+        {
+          "mode": "no-preference",
+          "trial": 5,
+          "terminal": true,
+          "viewportRGB": 0,
+          "fullRGB": 0,
+          "tracks": 45,
+          "polls": 29
+        }
+      ],
+      "errors": []
+    },
+    "v78-static": {
+      "loads": 10,
+      "phases": 20,
+      "matched": 20,
+      "targets": 0,
+      "terminal": 20,
+      "terminalPassed": 20,
+      "tracks": {},
+      "groups": [
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.08165594575799721,
+          "candidate": 0.08165594575799721,
+          "coverage": 0.9821985058697973
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.0807058414464534,
+          "candidate": 0.0807058414464534,
+          "coverage": 0.9821985058697973
+        }
+      ],
+      "full": [
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258051,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19320249866381614,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229077,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008570721193056,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258049,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.1932018305718867,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229117,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11010027088430618,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258006,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19318746659540353,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229077,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008570721193056,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258059,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19320517103153395,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229117,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11010027088430618,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258319,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19329202298236237,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229082,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008752767097751,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        }
+      ],
+      "protected": 100,
+      "checks": 190,
+      "passed": 190,
+      "failures": {},
+      "holds": [],
+      "errors": []
+    },
+    "v77-closing": {
+      "loads": 10,
+      "phases": 20,
+      "matched": 20,
+      "targets": 0,
+      "terminal": 20,
+      "terminalPassed": 20,
+      "tracks": {},
+      "groups": [
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.08165942280945758,
+          "candidate": 0.08165942280945758,
+          "coverage": 0.9821985058697973
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.08061891515994436,
+          "candidate": 0.08061891515994436,
+          "coverage": 0.9821985058697973
+        }
+      ],
+      "full": [
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "reduced",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "reduced",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258355,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19330404863709247,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229068,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008243038564604,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 259681,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19374699358631747,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 230725,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11068573051380635,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258020,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19319214323890968,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229088,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008971222183386,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258041,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19319915820416889,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229091,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11009080449726202,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258024,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19319347942276857,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229092,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11009116858907142,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ],
+          "revealBefore": {
+            "state": "settled",
+            "active": 0
+          },
+          "revealAfter": {
+            "state": "settled",
+            "active": 0
+          }
+        }
+      ],
+      "protected": 100,
+      "checks": 200,
+      "passed": 200,
+      "failures": {},
+      "holds": [],
+      "errors": []
+    }
+  }
+}

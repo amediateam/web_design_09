@@ -1,12 +1,135 @@
 {
   "baseline": "08a058f1fbc7fad505f751e788cd36ec53373431",
-  "history": "PASS_SIX_ARCHIVES",
-  "frozen": "HOLD_PENDING_CI",
-  "natural": "HOLD_PENDING_CI",
-  "graphical": "HOLD_PENDING_CI",
-  "coverage": "HOLD_PENDING_CI",
-  "mobile390": "HOLD",
+  "testedCommit": "d58d0b76bd45df9cde9de7e832e5707ab10057d5",
+  "runId": 49547720239,
+  "jobs": [
+    {
+      "id": 152553323781,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324234,
+      "name": "v77-local",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324271,
+      "name": "v79-acceptance",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324319,
+      "name": "v79-coverage",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324331,
+      "name": "v79-frames",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324367,
+      "name": "v77-tablet",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324391,
+      "name": "v79-local",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324530,
+      "name": "v78-static",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152553324577,
+      "name": "v77-closing",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16883610323,
+      "name": "v77-local",
+      "bytes": 2688673,
+      "expired": false
+    },
+    {
+      "id": 16883505514,
+      "name": "v77-closing",
+      "bytes": 4462816,
+      "expired": false
+    },
+    {
+      "id": 16882828664,
+      "name": "v79-local",
+      "bytes": 2688690,
+      "expired": false
+    },
+    {
+      "id": 16882653192,
+      "name": "v79-coverage",
+      "bytes": 14179,
+      "expired": false
+    },
+    {
+      "id": 16882613512,
+      "name": "v79-acceptance",
+      "bytes": 4462937,
+      "expired": false
+    },
+    {
+      "id": 16882503602,
+      "name": "v78-static",
+      "bytes": 4463034,
+      "expired": false
+    },
+    {
+      "id": 16881924252,
+      "name": "v77-tablet",
+      "bytes": 2564399,
+      "expired": false
+    },
+    {
+      "id": 16881674617,
+      "name": "v79-frames",
+      "bytes": 1473783,
+      "expired": false
+    }
+  ],
+  "history": "PASS_SIX_ARCHIVES_CRC_SHA",
+  "unitTests": "PASS_52_OF_52",
+  "acceptedStatic": "PASS_190_OF_190",
+  "acceptedReveal": "PASS_155_OF_155",
+  "acceptedOriginalClosing": "PASS_200_OF_200",
+  "tablet": "PASS_160_OF_160_5_IDENTICAL_FILES",
+  "frozen": "PASS_25_OF_25_CONTROLLED_PAUSED_STATES",
+  "natural": "PASS_TERMINAL_ONLY_NEW_CANDIDATE_INTERMEDIATE_NATURAL_NOT_REMEASURED",
+  "graphicalLocal": "PASS_155_OF_155_STATIC_TERMINAL_RGB",
+  "graphicalOriginal": "PASS_200_OF_200_V6_CONTROL",
+  "graphical": "EXPERIMENTAL_NOT_PROMOTED_10_OF_25_FROZEN_PHASE_REGRESSIONS",
+  "graphicalGeometry": "PASS_MEASURED_APPROXIMATE_BOXES_NOT_VISIBLE_PIXEL_PARITY",
+  "graphicalOcclusion": "HOLD_TERMINAL_GRAPHICS_HIDDEN_BY_FOREGROUND_OR_OUTSIDE_VIEWPORT",
+  "originalDivSemantics": "PASS_OBSERVED_HEADING_AND_WHOLE_COMPOSITION_NOT_TWO_PANELS",
+  "motionParity": "HOLD",
+  "exactTrigger": "HOLD",
+  "coverage": "PASS_ISOLATED_FIXTURE_REPRODUCES_FOUR_RGB_PIXELS_10_OF_10",
+  "quantization": "HOLD_EXACT_CHROMIUM_INTERNAL_ALGORITHM",
+  "mobile390": "HOLD_NO_PRODUCTION_CORRECTION",
   "desktop": "HOLD",
+  "independentVerification": "PASS_41_RETAINED_CI_RECOUNTS_PLUS_4_CROSS_TERMINAL_RGB_5_TABLET_FILES",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "finalStatus": "LABORATORY_COMPLETE_ACCEPTED_ROUTES_PRESERVED_GRAPHICAL_CANDIDATE_NOT_PROMOTED"
 }
