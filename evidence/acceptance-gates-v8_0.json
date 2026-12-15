@@ -1,0 +1,13 @@
+{
+  "baseline": "c15d2d1bc7d49dc64b79d70169a3da8a371fa4c6",
+  "history": "PASS_FOUR_PRIMARY_ARCHIVES",
+  "container": "HOLD_PENDING_CI",
+  "frozen": "HOLD_PENDING_CI",
+  "natural": "HOLD_PENDING_CI",
+  "visibility": "HOLD_PENDING_CI",
+  "quantization": "HOLD_PENDING_CI",
+  "mobile390": "HOLD",
+  "desktop": "HOLD",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}

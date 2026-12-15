@@ -1,0 +1,5 @@
+html:is([data-geometry="v80-container"],[data-geometry="v80-static"]) body{background:#fff}
+@media(width:320px) and (height:720px) and (resolution:1dppx){html:is([data-geometry="v80-container"],[data-geometry="v80-static"]) .v75-workspace{padding-bottom:.484375px}}
+.v80-copy-content>p{font-size:18px;line-height:27px;letter-spacing:-.18px;color:#626268;margin:22px 0 0;min-height:135px}
+@media(width:320px){.v80-copy-content>p{min-height:162px}}
+@media(prefers-reduced-motion:no-preference){.v80-stage[data-state=armed] .v75-rear,.v80-stage[data-state=armed] .v75-forward{opacity:1}.v80-stage[data-state=armed],.v75-workspace:has(.v80-stage[data-state=armed]) .v80-copy-content{opacity:0}}
