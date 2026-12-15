@@ -1,13 +1,120 @@
 {
   "baseline": "10d9d22694e49608d1d5b55a97a312aaea06c8bf",
-  "history": "PASS_HEAD_RUN_SEVEN_ARCHIVES",
-  "counter": "HOLD_PENDING_CI",
-  "alignment": "HOLD_PENDING_CI",
-  "integer": "HOLD_PENDING_CI",
-  "candidate": "NOT_IMPLEMENTED",
-  "entry": "HOLD",
-  "container": "NOT_PROMOTED",
+  "testedCommit": "79b70e8d442951c5668e50f847e7aee832e7d263",
+  "runId": 49567699552,
+  "jobs": [
+    {
+      "id": 152624377394,
+      "name": "v84-tablet",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377418,
+      "name": "v84-reveal",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377437,
+      "name": "v84-counters",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377511,
+      "name": "v84-integer",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377557,
+      "name": "v84-static",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377594,
+      "name": "v84-container-local",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377636,
+      "name": "v84-container",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377936,
+      "name": "build",
+      "conclusion": "success"
+    },
+    {
+      "id": 152624377993,
+      "name": "v84-closing",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16895710057,
+      "name": "v84-integer",
+      "bytes": 130376
+    },
+    {
+      "id": 16895190583,
+      "name": "v84-reveal",
+      "bytes": 2688789
+    },
+    {
+      "id": 16894851227,
+      "name": "v84-container",
+      "bytes": 4462315
+    },
+    {
+      "id": 16894626148,
+      "name": "v84-container-local",
+      "bytes": 2688715
+    },
+    {
+      "id": 16894605732,
+      "name": "v84-static",
+      "bytes": 4462214
+    },
+    {
+      "id": 16894360832,
+      "name": "v84-counters",
+      "bytes": 3471281
+    },
+    {
+      "id": 16894360656,
+      "name": "v84-closing",
+      "bytes": 4462142
+    },
+    {
+      "id": 16893965950,
+      "name": "v84-tablet",
+      "bytes": 2564399
+    }
+  ],
+  "unitTests": "76/76",
+  "acceptedStatic": "190/190",
+  "acceptedReveal": "155/155",
+  "acceptedOriginalClosing": "200/200",
+  "tablet": "160/160_5_IDENTICAL_FILES",
+  "containerLocal": "155/155",
+  "containerOriginal": "200/200",
+  "clockOffset": "PASS_15_FEASIBLE_INTERVALS_135_ROUND_TRIPS",
+  "observedWAAPIAnchor": "PASS_10_NORMAL_CONTEXTS_NOT_COUNTER_TRIGGER_PROOF",
+  "historicalLag": "PASS_DECOMPOSED_442.7_FRAME_DELIVERY_0.8_CALLBACK_CAUSE_HOLD",
+  "events": "12879_COLLAPSED_12969_RECORDS_1671_CALLBACKS_4434_RAF",
+  "counterQuantization": "PASS_DIAGNOSTIC_81_FITS_1657_OF_2820_NEW_ACTIVE_HOLDOUT",
+  "revenue": "HOLD_19_OF_505_EXACT",
+  "counterDurationEasing": "HOLD_ESTIMATED",
+  "exactTrigger": "HOLD",
+  "counterCandidate": "NOT_IMPLEMENTED",
+  "entry": "HOLD_NORMAL_0_OF_10_FULL_PRECONTROL_REDUCED_5_OF_5_HEADER_15_OF_15_NO_PHASE0_COMPARISON",
+  "latentCoverage": "PASS_SAMPLED_960_OF_960_NEW_POINT_PREDICTIONS_LOCKED_HISTORICAL_FIXTURE",
+  "productionRaster": "HOLD_NO_ZERO_RGB_CORRECTION",
   "mobile390": "HOLD",
   "desktop": "HOLD",
-  "deployment": "NOT_RUN"
+  "container": "NOT_PROMOTED",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN",
+  "independent": "45_CI_IMAGE_RECORDS_4_CROSS_TERMINAL_ZERO_256_BASE_MODEL_192_LOCKED_PNG_SAMPLES_960_REPORT_PREDICTIONS_12879_GROUPINGS_15_OFFSETS",
+  "finalStatus": "LABORATORY_COMPLETE_LATENT_COVERAGE_ACCEPTED_SAMPLED_COUNTER_HOLD"
 }

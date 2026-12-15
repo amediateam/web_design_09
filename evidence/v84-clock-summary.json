@@ -1,0 +1,63 @@
+{
+  "historicalLag": {
+    "cohort": "holdout",
+    "trial": 1,
+    "raf": 134.5,
+    "rafDelivered": 577.2,
+    "mutationCallback": 578,
+    "frameDelivery": 442.7,
+    "callbackAfterFrame": 0.8,
+    "total": 443.5,
+    "nextRafStamp": 567.8,
+    "cause": "HOLD"
+  },
+  "groups": [
+    {
+      "cohort": "calibration",
+      "contexts": 5,
+      "callbacks": 835,
+      "rawRecords": 6480,
+      "collapsed": 6435,
+      "ambiguous": 45,
+      "frames": 1483,
+      "preEntryStates": 0,
+      "distinctUnambiguousPostEntry": 2873,
+      "timelineRafEqual": 45,
+      "fullStable": 0,
+      "headerStable": 5,
+      "longTasks": 8,
+      "maxLongTask": 109,
+      "maxLag": 20.1
+    },
+    {
+      "cohort": "holdout",
+      "contexts": 5,
+      "callbacks": 836,
+      "rawRecords": 6489,
+      "collapsed": 6444,
+      "ambiguous": 45,
+      "frames": 1482,
+      "preEntryStates": 9,
+      "distinctUnambiguousPostEntry": 2865,
+      "timelineRafEqual": 1323,
+      "fullStable": 0,
+      "headerStable": 5,
+      "longTasks": 6,
+      "maxLongTask": 75,
+      "maxLag": 21.1
+    },
+    {
+      "cohort": "reduced",
+      "contexts": 5,
+      "callbacks": 0,
+      "rawRecords": 0,
+      "collapsed": 0,
+      "ambiguous": 0,
+      "frames": 1469,
+      "fullStable": 5,
+      "headerStable": 5,
+      "longTasks": 8,
+      "maxLongTask": 69
+    }
+  ]
+}

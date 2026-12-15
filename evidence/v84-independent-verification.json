@@ -1,0 +1,148 @@
+{
+  "historicalArchives": [
+    {
+      "id": 16891396328,
+      "sha256": "bf3a626665ad601f6499ab138e22a5bcf5920741309554abc7919561f427f485",
+      "crc": "PASS"
+    },
+    {
+      "id": 16888662292,
+      "sha256": "1a45e90b0f03ae4c4b73138459df75aa7a54a2ccbd8d18054b3360aa03f69bc8",
+      "crc": "PASS"
+    },
+    {
+      "id": 16888757370,
+      "sha256": "bb834011d25eaaf613cc6ca494c31e91f8b2291a9318e9d66179b8caf41c4525",
+      "crc": "PASS"
+    },
+    {
+      "id": 16884591631,
+      "sha256": "c0d75f8745f91844f365f36eaf0126499ebc67dfb78044fa651d49525dbb8b82",
+      "crc": "PASS"
+    },
+    {
+      "id": 16884283641,
+      "sha256": "1517df7f0320334d5e84824072aab844e477993ba2054c2ec76bdaaeadfce9ea",
+      "crc": "PASS"
+    },
+    {
+      "id": 16887490345,
+      "sha256": "bfcddf4780763e1b5b488093b7c773b59c45d2da04f87d48683c900263c6dab7",
+      "crc": "PASS"
+    },
+    {
+      "id": 16886983128,
+      "sha256": "c09b159235d7611f8a1e2ce9264cd34809a5b8fb553f64a15d9337aa711fd9a3",
+      "crc": "PASS"
+    }
+  ],
+  "archives": [
+    {
+      "id": 16895710057,
+      "sha256": "490dda4a7506e38ec4896ec0cd3853afe5776dbcee16d9591b501c580154e5ce",
+      "entries": 21,
+      "crc": "PASS"
+    },
+    {
+      "id": 16894360656,
+      "sha256": "3e6f91bca554510cb8050402cab243fc9887948ddacd8c155b946dcbe83fd0d8",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16895190583,
+      "sha256": "3f52631f3a43bb8fa8ba20c5b2a4450eff0b32fae94e073286d8caeee69d5790",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16894605732,
+      "sha256": "d761725051a8ced5eeb5934d593f0a31464833ed48ade2d694dd0b94b0a72dff",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16894626148,
+      "sha256": "8fe5d914d8cfab5ed53a6ac912c932f7fae88bb58cc465dd98f6e0eafabb04ff",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16894851227,
+      "sha256": "44af6e05c14cfe09e9643c215cc75dae6357b1b53349bf8653bd4e2b920a5068",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16893965950,
+      "sha256": "f275eec062ae85e1c56e0f5d43919d9a017cac3188a5c8f8fa8523eedec60cdc",
+      "entries": 5,
+      "crc": "PASS"
+    },
+    {
+      "id": 16894360832,
+      "sha256": "fcb8053e4d62abffb9e3edcac7a549da906786ca812fb41db7233c0ad53543f9",
+      "entries": 13,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "terminalTriples": 12,
+    "fullOverlap": 12,
+    "localRGB": 8,
+    "rasterPairs": 10,
+    "preEntryTriples": 3,
+    "totalCI": 45,
+    "crossTerminal": 4,
+    "total": 49,
+    "baseModelSamples": 256,
+    "lockedHoldoutPNGs": 192,
+    "lockedHoldoutReport": 960,
+    "callbackGrouping": 12879,
+    "clockOffsetIntervals": 15,
+    "tabletIdentical": 5
+  },
+  "allCIRecountsMatch": true,
+  "crossTerminalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "preEntry": [
+    {
+      "cohort": "calibration",
+      "full": [
+        38418,
+        21707
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "full": [
+        36900,
+        29950
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "reduced",
+      "full": [
+        0,
+        0
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Retained trial1 PNG YIQ/AA threshold .1 and signed RGB; all grouped records/offset bounds from raw reports, not all-trial PNG claim. Historical SHA values match previously recorded evidence."
+}

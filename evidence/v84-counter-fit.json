@@ -1,0 +1,282 @@
+{
+  "modelCount": 81,
+  "clocks": [
+    "scroll",
+    "waapi",
+    "io"
+  ],
+  "families": [
+    "expo",
+    "bezier",
+    "cubic_out"
+  ],
+  "quantizers": [
+    "nearest",
+    "floor",
+    "ceil"
+  ],
+  "method": "Each target independently fitted with least squares normalized by endpoint on five calibration contexts; quantizer selected by calibration exact count; candidate selected by calibration normalized MAE then exact count. Five separate holdout contexts not fitted. Active distinct unambiguous callback values only, not exact write timestamps.",
+  "selected": [
+    {
+      "i": 0,
+      "label": "New leads",
+      "clock": "scroll",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        213.8726514673694,
+        1497.849323937795,
+        0.2373659036030751,
+        0.926261304492827,
+        0.39749290296998036,
+        0.9919448818680442
+      ],
+      "calibration": {
+        "n": 398,
+        "exact": 226,
+        "maeValue": 0.8067492658059228
+      },
+      "holdout": {
+        "n": 395,
+        "exact": 219,
+        "maeValue": 0.8764247813757899,
+        "maxError": 8.991327226818896
+      }
+    },
+    {
+      "i": 1,
+      "label": "Deals won",
+      "clock": "waapi",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        275.3975636133876,
+        1280.1886694418345,
+        0.2410694711324793,
+        0.8059827913984033,
+        0.41837960976085947,
+        0.9995423437297404
+      ],
+      "calibration": {
+        "n": 180,
+        "exact": 169,
+        "maeValue": 0.18057578083552125
+      },
+      "holdout": {
+        "n": 180,
+        "exact": 168,
+        "maeValue": 0.18422409650284163,
+        "maxError": 0.9567494112265393
+      }
+    },
+    {
+      "i": 2,
+      "label": "Lead conversion",
+      "clock": "scroll",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        412.69801425710324,
+        1216.7749587632961,
+        0.2318225005078735,
+        0.7154666948866502,
+        0.39319647094801913,
+        0.9999875558835672
+      ],
+      "calibration": {
+        "n": 165,
+        "exact": 162,
+        "maeValue": 0.017198311054060073
+      },
+      "holdout": {
+        "n": 165,
+        "exact": 159,
+        "maeValue": 0.017491157765832023,
+        "maxError": 0.05740160905618685
+      }
+    },
+    {
+      "i": 3,
+      "label": "Avg. deal value",
+      "clock": "scroll",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        513.377496053826,
+        1641.0069276381196,
+        0.22689855625949423,
+        0.9642019420256179,
+        0.37171961365598866,
+        0.999216986930221
+      ],
+      "calibration": {
+        "n": 420,
+        "exact": 204,
+        "maeValue": 1.1643340878458452
+      },
+      "holdout": {
+        "n": 420,
+        "exact": 227,
+        "maeValue": 1.2891823151135546,
+        "maxError": 12.19118455684523
+      }
+    },
+    {
+      "i": 4,
+      "label": "Revenue",
+      "clock": "scroll",
+      "family": "bezier",
+      "quantizer": "floor",
+      "parameters": [
+        613.3306171186787,
+        1664.026649518054,
+        0.22553213309424072,
+        0.9705554099224609,
+        0.3676127310258767,
+        0.9996684276097949
+      ],
+      "calibration": {
+        "n": 505,
+        "exact": 11,
+        "maeValue": 44.627375505348084
+      },
+      "holdout": {
+        "n": 505,
+        "exact": 19,
+        "maeValue": 50.259986536798905,
+        "maxError": 597.298458543637
+      }
+    },
+    {
+      "i": 5,
+      "label": "Leads",
+      "clock": "scroll",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        713.5410065592927,
+        1633.0309732952232,
+        0.2266361214129057,
+        0.959232454236147,
+        0.37135159808685525,
+        0.9995916582335579
+      ],
+      "calibration": {
+        "n": 398,
+        "exact": 225,
+        "maeValue": 0.7893005226254604
+      },
+      "holdout": {
+        "n": 395,
+        "exact": 226,
+        "maeValue": 0.9073326643406333,
+        "maxError": 8.337658870069319
+      }
+    },
+    {
+      "i": 6,
+      "label": "Qualified",
+      "clock": "scroll",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        813.7304060934518,
+        1566.4495875912219,
+        0.2288696716728571,
+        0.9327228357670375,
+        0.37987172373013084,
+        0.9997087943723335
+      ],
+      "calibration": {
+        "n": 330,
+        "exact": 243,
+        "maeValue": 0.36827873769294944
+      },
+      "holdout": {
+        "n": 330,
+        "exact": 256,
+        "maeValue": 0.40734810686426653,
+        "maxError": 2.989167964052939
+      }
+    },
+    {
+      "i": 7,
+      "label": "Demos",
+      "clock": "scroll",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        914.0398773996193,
+        1429.1436438700528,
+        0.23421104109866928,
+        0.8777055324885699,
+        0.403594507837126,
+        0.9999995271393927
+      ],
+      "calibration": {
+        "n": 252,
+        "exact": 221,
+        "maeValue": 0.2604586779062924
+      },
+      "holdout": {
+        "n": 250,
+        "exact": 218,
+        "maeValue": 0.27546243965024453,
+        "maxError": 1.3174822640271238
+      }
+    },
+    {
+      "i": 8,
+      "label": "Won",
+      "clock": "waapi",
+      "family": "bezier",
+      "quantizer": "nearest",
+      "parameters": [
+        975.3659407689777,
+        1283.8206471559442,
+        0.24099803580552215,
+        0.8081129858222001,
+        0.41819083329798595,
+        0.9999998752564906
+      ],
+      "calibration": {
+        "n": 180,
+        "exact": 169,
+        "maeValue": 0.18080205623267614
+      },
+      "holdout": {
+        "n": 180,
+        "exact": 165,
+        "maeValue": 0.204637871757978,
+        "maxError": 1.0157918974330409
+      }
+    }
+  ],
+  "summary": {
+    "calibration": {
+      "n": 2828,
+      "exact": 1630,
+      "normalizedMAE": 0.0013994959504889546
+    },
+    "holdout": {
+      "n": 2820,
+      "exact": 1657,
+      "normalizedMAE": 0.001506842341234877
+    }
+  },
+  "byClock": {
+    "scroll": {
+      "calibration": 1633,
+      "holdout": 1663
+    },
+    "waapi": {
+      "calibration": 1369,
+      "holdout": 1306
+    },
+    "io": {
+      "calibration": 1613,
+      "holdout": 1664
+    }
+  },
+  "decision": "NOT_IMPLEMENTED_ACTIVE_EXACT_PARITY_HOLD"
+}

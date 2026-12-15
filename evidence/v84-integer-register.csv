@@ -1,0 +1,5 @@
+palette,rgb,n,floor255,fixed256,premulRound255,premulFloor256,maskLower,maskUpper,joint,locked_midpoint_exact,locked_compatible,paired_rgb_diff
+calibration,227|230|235,320,320,300,20,80,300,300,320,,,4
+holdoutO,19|87|207,320,220,160,60,120,140,140,320,320,320,16
+holdoutP,173|239|41,320,280,180,60,140,160,160,320,320,320,16
+holdoutQ,249|133|65,320,260,180,40,100,140,140,320,320,320,16

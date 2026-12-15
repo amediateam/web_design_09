@@ -1,0 +1,16 @@
+cohort,trial,offset_interval_width_ms,earliest_800ms_waapi_start_relative_ms,io_entry_relative_ms,io_delivery_ms,max_raf_gap_ms,long_tasks,max_long_task_ms
+calibration,1,3.397,37.163,12.5,1.2,100,2,109
+calibration,2,2.095,38.896,9.6,2.1,50,1,61
+calibration,3,2.48,38.788,9.4,2.4,50.1,2,68
+calibration,4,1.613,41.669,12.1,1.4,50.1,1,60
+calibration,5,4.616,41.192,11,1,50,2,67
+holdout,1,4.889,41.711,11.7,1,50,1,60
+holdout,2,1.632,42.189,12.1,1,66.7,1,75
+holdout,3,3.547,39.25,9.4,1.1,66.7,1,73
+holdout,4,4.89,40.228,10.7,1.1,49.9,2,62
+holdout,5,0.816,41.75,12.3,2.1,50,1,66
+reduced,1,4.365,,12.2,1.7,33.3,1,59
+reduced,2,3.899,,16.5,1.6,50,1,64
+reduced,3,0.359,,4.4,1.9,66.7,1,61
+reduced,4,4.952,,11.9,1.5,50,3,69
+reduced,5,5.043,,11,1.7,50,2,69
