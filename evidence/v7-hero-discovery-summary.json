@@ -1,0 +1,350 @@
+{
+  "runId": 49502955227,
+  "artifactId": 16861072629,
+  "sha256": "985e866315b83ba4cd3dc8d0007776836f949cfc795165c82929c185787ef1c7",
+  "crc": "PASS_ALL_ENTRIES",
+  "entries": 13,
+  "reportBytes": 4199800,
+  "summary": {
+    "loads": 20,
+    "samples": 120,
+    "groups": [
+      {
+        "w": 390,
+        "mode": "reduce",
+        "samples": 30,
+        "totals": {
+          "svg": [
+            0,
+            5
+          ],
+          "canvas": [
+            0
+          ],
+          "img": [
+            0,
+            7
+          ],
+          "video": [
+            0
+          ],
+          "iframe": [
+            0
+          ],
+          "background": [
+            2,
+            9
+          ],
+          "mask": [
+            0,
+            3
+          ],
+          "pseudo": [
+            0
+          ],
+          "visibleNodes": [
+            11,
+            103
+          ]
+        },
+        "outsideSection": 585,
+        "tracks": 0,
+        "contextTypes": [
+          "canvas:2d:true",
+          "canvas:webgl:true"
+        ],
+        "paths": [
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+          "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+          "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV"
+        ]
+      },
+      {
+        "w": 390,
+        "mode": "no-preference",
+        "samples": 30,
+        "totals": {
+          "svg": [
+            1,
+            4,
+            2
+          ],
+          "canvas": [
+            0
+          ],
+          "img": [
+            0,
+            5,
+            2
+          ],
+          "video": [
+            0
+          ],
+          "iframe": [
+            0
+          ],
+          "background": [
+            2,
+            9,
+            10,
+            4
+          ],
+          "mask": [
+            0,
+            3
+          ],
+          "pseudo": [
+            0
+          ],
+          "visibleNodes": [
+            15,
+            62,
+            60,
+            66,
+            71,
+            70,
+            42,
+            59,
+            61,
+            72
+          ]
+        },
+        "outsideSection": 486,
+        "tracks": 10,
+        "contextTypes": [
+          "canvas:2d:true",
+          "canvas:webgl:true"
+        ],
+        "paths": [
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/BUTTON/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+          "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV"
+        ]
+      },
+      {
+        "w": 1440,
+        "mode": "reduce",
+        "samples": 30,
+        "totals": {
+          "svg": [
+            0,
+            9
+          ],
+          "canvas": [
+            0
+          ],
+          "img": [
+            0,
+            41
+          ],
+          "video": [
+            0
+          ],
+          "iframe": [
+            0
+          ],
+          "background": [
+            2,
+            42
+          ],
+          "mask": [
+            0,
+            3
+          ],
+          "pseudo": [
+            0
+          ],
+          "visibleNodes": [
+            11,
+            302
+          ]
+        },
+        "outsideSection": 2360,
+        "tracks": 0,
+        "contextTypes": [
+          "canvas:2d:true",
+          "canvas:webgl:true"
+        ],
+        "paths": [
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+          "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+          "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV"
+        ]
+      },
+      {
+        "w": 1440,
+        "mode": "no-preference",
+        "samples": 30,
+        "totals": {
+          "svg": [
+            1,
+            7,
+            6
+          ],
+          "canvas": [
+            0
+          ],
+          "img": [
+            0,
+            35,
+            32,
+            30
+          ],
+          "video": [
+            0
+          ],
+          "iframe": [
+            0
+          ],
+          "background": [
+            2,
+            42,
+            39,
+            37,
+            43,
+            36
+          ],
+          "mask": [
+            0,
+            3
+          ],
+          "pseudo": [
+            0
+          ],
+          "visibleNodes": [
+            18,
+            185,
+            168,
+            174,
+            215,
+            180,
+            160,
+            216
+          ]
+        },
+        "outsideSection": 2061,
+        "tracks": 10,
+        "contextTypes": [
+          "canvas:2d:true",
+          "canvas:webgl:true"
+        ],
+        "paths": [
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/BUTTON/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+          "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+          "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV"
+        ]
+      }
+    ],
+    "holds": [],
+    "errors": [],
+    "failedRequests": 159
+  },
+  "canvasContextObservationsAtReturn": [
+    {
+      "surface": "canvas",
+      "kind": "2d",
+      "width": 1,
+      "height": 1,
+      "count": 20,
+      "success": true
+    },
+    {
+      "surface": "canvas",
+      "kind": "webgl",
+      "width": 300,
+      "height": 150,
+      "count": 20,
+      "success": true
+    }
+  ],
+  "trackObservations": {
+    "count": 20,
+    "duration": 800,
+    "easing": "linear",
+    "outsideFirstSection": true,
+    "uniqueTracksNotEstablished": true
+  },
+  "failureOrigins": [
+    [
+      "https://www.google.com",
+      "/ccm/collect",
+      39
+    ],
+    [
+      "https://ad.doubleclick.net",
+      "/ccm/s",
+      20
+    ],
+    [
+      "https://analytics.google.com",
+      "/g/collect",
+      20
+    ],
+    [
+      "https://alb.reddit.com",
+      "/rp",
+      20
+    ],
+    [
+      "https://www.google.com",
+      "/rmkt/collect",
+      20
+    ],
+    [
+      "https://px.ads.linkedin.com",
+      "/wa/",
+      20
+    ],
+    [
+      "https://api.unifyintent.com",
+      "/analytics/v1",
+      20
+    ]
+  ],
+  "failureType": "fetch/net::ERR_ABORTED",
+  "limitations": [
+    "Overlap candidates are geometric and style-filtered, not proven visible pixels; repeated and nested nodes are counted separately.",
+    "Canvas context calls are page-level observations from instrumented main realm, not attributed to Hero; no extra getContext calls, workers and closed shadow roots not instrumented.",
+    "Phase labels are delays after DOMContentLoaded, not exact navigation timestamps.",
+    "No causal claim about historical blank capture."
+  ]
+}

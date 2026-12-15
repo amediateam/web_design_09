@@ -1,0 +1,58 @@
+{
+  "testedCodeCommit": "6e078f5646f76d528c15a6e5953ca50a921298ad",
+  "initialRun": 49502955227,
+  "repeatRun": 49503281816,
+  "firstRun": {
+    "build": "PASS_30_OF_30",
+    "hero": "PASS_120_SAMPLES",
+    "browser": "FAIL_SYNTAX_BEFORE_EXECUTION"
+  },
+  "repeat": {
+    "jobs": [
+      {
+        "name": "v7-hero",
+        "id": 152398887321,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "v7-browser",
+        "id": 152398887788,
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "name": "build",
+        "id": 152398887965,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "artifacts": [],
+    "unitTests": {
+      "pass": 30,
+      "total": 30
+    },
+    "browser": null,
+    "hero": null
+  },
+  "gates": {
+    "history": "PASS_ARCHIVE_RECHECK",
+    "build": "PASS_30_OF_30_AND_SYNTAX",
+    "heroScope": "PASS_OBSERVED_OUTSIDE_SECTION",
+    "svgImgCss": "PASS_OBSERVED",
+    "canvasContext": "OBSERVED_PAGE_LEVEL",
+    "heroRendererIdentity": "HOLD_CONTEXT_ATTRIBUTION",
+    "heroHistoricalBlankCause": "HOLD",
+    "originalMotionParity": "HOLD",
+    "originalDashboardConversationMapping": "HOLD_OVERLAP_UNRESOLVED",
+    "workspace": "HOLD_PENDING_DIFFERENTIAL",
+    "examples": "HOLD_PENDING_DIFFERENTIAL",
+    "closing": "HOLD_PENDING_DIFFERENTIAL",
+    "protectedComponents": "HOLD_PENDING_RGB_CHECKS",
+    "fullPage": "HOLD_PENDING_DIFFERENTIAL",
+    "browser": "IN_PROGRESS",
+    "candidateDefault": "HOLD_OPT_IN",
+    "publicDeployment": "NOT_RUN"
+  }
+}
