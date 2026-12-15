@@ -1,0 +1,272 @@
+{
+  "loads": 20,
+  "samples": 120,
+  "groups": [
+    {
+      "w": 390,
+      "mode": "reduce",
+      "samples": 30,
+      "totals": {
+        "svg": [
+          0,
+          5
+        ],
+        "canvas": [
+          0
+        ],
+        "img": [
+          0,
+          7
+        ],
+        "video": [
+          0
+        ],
+        "iframe": [
+          0
+        ],
+        "background": [
+          2,
+          9
+        ],
+        "mask": [
+          0,
+          3
+        ],
+        "pseudo": [
+          0
+        ],
+        "visibleNodes": [
+          11,
+          103
+        ]
+      },
+      "outsideSection": 585,
+      "tracks": 0,
+      "contextTypes": [
+        "canvas:2d:true",
+        "canvas:webgl:true"
+      ],
+      "paths": [
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+        "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+        "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV"
+      ]
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "samples": 30,
+      "totals": {
+        "svg": [
+          1,
+          4,
+          2
+        ],
+        "canvas": [
+          0
+        ],
+        "img": [
+          0,
+          4,
+          5,
+          2
+        ],
+        "video": [
+          0
+        ],
+        "iframe": [
+          0
+        ],
+        "background": [
+          2,
+          9,
+          10,
+          4
+        ],
+        "mask": [
+          0,
+          3
+        ],
+        "pseudo": [
+          0
+        ],
+        "visibleNodes": [
+          15,
+          61,
+          59,
+          66,
+          71,
+          70,
+          42,
+          72
+        ]
+      },
+      "outsideSection": 485,
+      "tracks": 10,
+      "contextTypes": [
+        "canvas:2d:true",
+        "canvas:webgl:true"
+      ],
+      "paths": [
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/BUTTON/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+        "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV"
+      ]
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "samples": 30,
+      "totals": {
+        "svg": [
+          0,
+          9
+        ],
+        "canvas": [
+          0
+        ],
+        "img": [
+          0,
+          41
+        ],
+        "video": [
+          0
+        ],
+        "iframe": [
+          0
+        ],
+        "background": [
+          2,
+          42
+        ],
+        "mask": [
+          0,
+          3
+        ],
+        "pseudo": [
+          0
+        ],
+        "visibleNodes": [
+          11,
+          302
+        ]
+      },
+      "outsideSection": 2360,
+      "tracks": 0,
+      "contextTypes": [
+        "canvas:2d:true",
+        "canvas:webgl:true"
+      ],
+      "paths": [
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+        "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+        "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV"
+      ]
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "samples": 30,
+      "totals": {
+        "svg": [
+          1,
+          7,
+          6
+        ],
+        "canvas": [
+          0
+        ],
+        "img": [
+          0,
+          35,
+          32,
+          30
+        ],
+        "video": [
+          0
+        ],
+        "iframe": [
+          0
+        ],
+        "background": [
+          2,
+          42,
+          38,
+          37,
+          43,
+          36
+        ],
+        "mask": [
+          0,
+          3
+        ],
+        "pseudo": [
+          0
+        ],
+        "visibleNodes": [
+          18,
+          185,
+          165,
+          174,
+          215,
+          217,
+          180,
+          160
+        ]
+      },
+      "outsideSection": 2060,
+      "tracks": 10,
+      "contextTypes": [
+        "canvas:2d:true",
+        "canvas:webgl:true"
+      ],
+      "paths": [
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/BUTTON/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/svg/g/g/g",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/IMG",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN",
+        "BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/SPAN/svg",
+        "HTML/BODY/DIV/MAIN/DIV/DIV/DIV/DIV/DIV/DIV/DIV"
+      ]
+    }
+  ],
+  "holds": [],
+  "errors": [],
+  "failedRequests": 161
+}

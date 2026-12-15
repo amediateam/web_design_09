@@ -5,7 +5,7 @@ import './styles/tokens.css';
 import './styles/global.css';
 import './styles/dashboard.css';
 const geometry=new URLSearchParams(location.search).get('geometry');
-if (geometry === 'v4' || geometry === 'v5' || geometry === 'v6' || geometry === 'v7') document.documentElement.dataset.geometry = geometry;
+if (geometry === 'v4' || geometry === 'v5' || geometry === 'v6' || geometry === 'v7' || geometry === 'v7-closing') document.documentElement.dataset.geometry = geometry;
 createRoot(document.getElementById('root')!).render(<StrictMode><App /></StrictMode>);
 
 import './styles/hero-measured.css';

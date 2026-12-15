@@ -1,0 +1,61 @@
+{
+  "browser": {
+    "id": 16861162307,
+    "sha256": "0ccb004d371527e0c9a3b23591a0b66dc2ebefbd11d7af50c24596f3cab7de3b",
+    "crc": "PASS",
+    "entries": 49,
+    "reportBytes": 1249976,
+    "unique": {
+      "pairs": 40,
+      "regions": 800,
+      "equal": 400,
+      "profiles": 120
+    },
+    "independent": {
+      "fullPage": 16,
+      "viewport": 16,
+      "region": 160,
+      "equalRecordsChecked": 72,
+      "heroExactRGB": 8
+    },
+    "scope": "Retained trial 1 PNGs; independent Python YIQ and anti-alias comparison; checked counts match. Other trials arithmetic only. No claim of unmeasured pixels."
+  },
+  "hero": {
+    "id": 16861856190,
+    "sha256": "9157d870412ebab0d337ec48054d851726f18caaf34d79013a696743dfa05550",
+    "crc": "PASS",
+    "entries": 13,
+    "reportBytes": 4199521,
+    "loads": 20,
+    "samples": 120,
+    "outsideSection": 5490,
+    "trackObservations": 20,
+    "contextCalls": [
+      {
+        "kind": "2d",
+        "width": 1,
+        "height": 1,
+        "count": 20
+      },
+      {
+        "kind": "webgl",
+        "width": 300,
+        "height": 150,
+        "count": 20
+      }
+    ],
+    "failedAnalytics": 161
+  },
+  "footer320": {
+    "v6Y": 8331.75,
+    "v7Y": 7317,
+    "height": 1023,
+    "localChangedRGB": 12272,
+    "originalDiffV6": 12740,
+    "originalDiffV7": 12756,
+    "cause": "Subpixel phase candidate, not established by controlled experiment; strict failure retained."
+  },
+  "notes": [
+    "Raw report pairs retain historical field aliases v5=V6 and v6=V7; CI summary normalized. No visual default promotion."
+  ]
+}
