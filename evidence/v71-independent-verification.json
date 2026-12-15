@@ -34,6 +34,17 @@
     "allMatch": true,
     "residual": 32,
     "maxChannelDelta": 3,
-    "scope": "Two retained 1440 mode pairs; no claim of complete new independent phase full-page verification until checked."
+    "scope": "Four retained first-trial width/mode groups; independent Python YIQ/anti-alias threshold .1 and exact RGB counters, all match CI. 200 logged regional records validated. Residual 32 exact RGB pixels independently inspected in both 1440 groups.",
+    "fullPage": 8,
+    "equalCropRecords": 40,
+    "validatedRegionalArithmetic": 200,
+    "uniqueRegionalKeys": 200
+  },
+  "totalIndependentRecords": {
+    "fullPage": 48,
+    "equalCrop": 240,
+    "footerExactRGB": 4,
+    "total": 292,
+    "note": "Residual RGB recounts already covered by equal-crop records, not double counted."
   }
 }
