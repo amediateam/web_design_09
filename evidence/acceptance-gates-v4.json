@@ -1,0 +1,73 @@
+{
+  "testedCodeCommit": "44b67b46c86a68387303893129771984cd9c83a4",
+  "runId": 49491547423,
+  "jobs": [
+    {
+      "name": "v4-browser",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v4-static",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16855518225,
+      "name": "v4-static",
+      "bytes": 49703,
+      "expired": false
+    }
+  ],
+  "unitTests": {
+    "pass": 18,
+    "total": 18
+  },
+  "static": {
+    "assets": 40,
+    "baselineMatches": 24,
+    "modules": 770,
+    "edges": 3391,
+    "duplicateIdentical": [
+      "42998",
+      "88759"
+    ],
+    "duplicateDistinct": [
+      "570606",
+      "367305",
+      "757519",
+      "52290"
+    ],
+    "runtimeCandidates": 8
+  },
+  "browser": null,
+  "gates": {
+    "build": "PASS",
+    "static": "PASS_BOUNDED",
+    "runtimeSemanticAnalysis": "PASS_STATIC_ONLY",
+    "runtimeBehavior": "HOLD",
+    "duplicateFactoryBytes": "PASS_CLASSIFIED",
+    "duplicateRuntimeSelection": "HOLD",
+    "browserMeasurement": "IN_PROGRESS",
+    "candidatePromotion": "HOLD_OPT_IN",
+    "mobile390Regression": "HOLD",
+    "originalStateMachine": "HOLD",
+    "motionParity": "HOLD",
+    "fullSectionParity": "HOLD",
+    "pixelParity": "HOLD",
+    "sourceMaps": "HOLD",
+    "publicDeployment": "NOT_RUN"
+  },
+  "limitations": [
+    "Candidate comparison against V3 default only, not contemporaneous V2. Even improvement vs V3 alone cannot close historical V2-relative regression.",
+    "Candidate includes inferred mobile illustration size, not measured original geometry; remains opt-in.",
+    "Artifact metadata and logs inspected; binary artifact contents not downloaded. Runtime semantic roles are hypotheses, not verified function equivalence."
+  ]
+}

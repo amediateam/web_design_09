@@ -1,0 +1,679 @@
+{
+  "baselineAssets": 24,
+  "baselineMatches": 24,
+  "seedReferences": 11,
+  "seedResolved": 11,
+  "newAssets": 16,
+  "attempts": 40,
+  "queueLength": 40,
+  "js": 35,
+  "css": 5,
+  "factories": 637,
+  "modules": 770,
+  "duplicates": 6,
+  "edges": 3391,
+  "unresolved": 0,
+  "astErrors": 0,
+  "resourceEdges": 33,
+  "runtimeBindings": [
+    {
+      "op": "s",
+      "offset": 1414,
+      "kind": "Identifier",
+      "initializerIdentifier": "d",
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "v",
+      "offset": 2625,
+      "kind": "Identifier",
+      "initializerIdentifier": "y",
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "i",
+      "offset": 3463,
+      "kind": "Identifier",
+      "initializerIdentifier": "w",
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "A",
+      "offset": 3469,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "r",
+      "offset": 3617,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "l",
+      "offset": 6111,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "L",
+      "offset": 6664,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "q",
+      "offset": 6940,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    }
+  ],
+  "signatures": {
+    "TURBOPACK": 68,
+    "IntersectionObserver": 16,
+    "animate": 75,
+    "getAnimations": 3,
+    "requestAnimationFrame": 19,
+    "ResizeObserver": 12,
+    "cancelAnimationFrame": 12,
+    "layoutId": 48,
+    "getVelocity": 10,
+    "getDefaultTransition": 9,
+    "measureViewportBox": 8,
+    "scheduleRender": 30,
+    "resolveTargetDelta": 6,
+    "calcProjection": 4
+  },
+  "stopped": false,
+  "holds": [],
+  "unvisited": [],
+  "depthLimit": 3,
+  "requestLimit": 56,
+  "transitiveClosure": "HOLD_DYNAMIC_REFERENCES_NOT_PROVEN",
+  "duplicateEvidence": [
+    {
+      "id": "570606",
+      "locations": [
+        {
+          "id": "570606",
+          "file": "/_next/static/chunks/03n35giw15v_l.js",
+          "offset": 119,
+          "length": 4375,
+          "sha256": "470e6740a901c447ad913635c2ac80cc68eb2b0865f64037b5c305760bcb5b4a"
+        },
+        {
+          "id": "570606",
+          "file": "/_next/static/chunks/0c_ffjcxsh2gu.js",
+          "offset": 119,
+          "length": 4375,
+          "sha256": "99ce763934dc7947daff1bdf0d22827d387ee4ef8b71580b3bbb6a2cbedcf3b3"
+        }
+      ],
+      "classification": "DISTINCT_FACTORY_BYTES_HOLD"
+    },
+    {
+      "id": "367305",
+      "locations": [
+        {
+          "id": "367305",
+          "file": "/_next/static/chunks/1di_497j01g5-.js",
+          "offset": 15661,
+          "length": 4543,
+          "sha256": "96d6cd9d6d4d5cc416246b144abdf4f7750bde7cced9a112d76167359073e45a"
+        },
+        {
+          "id": "367305",
+          "file": "/_next/static/chunks/0c_ffjcxsh2gu.js",
+          "offset": 15845,
+          "length": 4543,
+          "sha256": "c254c9d3fecc3ee0c2de755f545b7ce9057a6e3c4a9c0001c103d79d6c0adf82"
+        },
+        {
+          "id": "367305",
+          "file": "/_next/static/chunks/0k7b44xllfs_v.js",
+          "offset": 18304,
+          "length": 4543,
+          "sha256": "9d3dd4c0edacb15e9c16175d262b3113e879bba88221f5f2965ca7440990a828"
+        }
+      ],
+      "classification": "DISTINCT_FACTORY_BYTES_HOLD"
+    },
+    {
+      "id": "757519",
+      "locations": [
+        {
+          "id": "757519",
+          "file": "/_next/static/chunks/0-67_0btq6p6d.js",
+          "offset": 465,
+          "length": 1173,
+          "sha256": "3a1209bdec09eb4466bb0479a225d1df7b3d68ae4ffbfdeb2508996c054c497d"
+        },
+        {
+          "id": "757519",
+          "file": "/_next/static/chunks/0k7b44xllfs_v.js",
+          "offset": 17084,
+          "length": 1173,
+          "sha256": "92cfe31c52353e2c59882b230678b86deeef97c10c8a960000dcc3cc8c8af2bd"
+        }
+      ],
+      "classification": "DISTINCT_FACTORY_BYTES_HOLD"
+    },
+    {
+      "id": "52290",
+      "locations": [
+        {
+          "id": "52290",
+          "file": "/_next/static/chunks/0-67_0btq6p6d.js",
+          "offset": 1645,
+          "length": 3592,
+          "sha256": "57be74cb302de19cf8cd4fb64cc8c6fd3f0e29d6058c923e0b7b1cc561bc4d71"
+        },
+        {
+          "id": "52290",
+          "file": "/_next/static/chunks/0ube56s4n87_c.js",
+          "offset": 118,
+          "length": 3592,
+          "sha256": "e60b69a317dccafc162cbb89895e2ca69ee3c2a0df9c6fd3eb4dbcb8a47896a9"
+        }
+      ],
+      "classification": "DISTINCT_FACTORY_BYTES_HOLD"
+    },
+    {
+      "id": "42998",
+      "locations": [
+        {
+          "id": "42998",
+          "file": "/_next/static/chunks/0-67_0btq6p6d.js",
+          "offset": 5244,
+          "length": 95,
+          "sha256": "bbe86bd2b00297d621774695ee87a3d77b93e9f11c7259ef0d92c9a9ee9e7cd6"
+        },
+        {
+          "id": "42998",
+          "file": "/_next/static/chunks/2hzmunh5vkl3l.js",
+          "offset": 118,
+          "length": 95,
+          "sha256": "bbe86bd2b00297d621774695ee87a3d77b93e9f11c7259ef0d92c9a9ee9e7cd6"
+        }
+      ],
+      "classification": "BYTE_IDENTICAL_FACTORY"
+    },
+    {
+      "id": "88759",
+      "locations": [
+        {
+          "id": "88759",
+          "file": "/_next/static/chunks/0k7b44xllfs_v.js",
+          "offset": 18264,
+          "length": 32,
+          "sha256": "4a08106677db856514b9f02046f1e090f25c0d0abb0def5545375b2a5c336f20"
+        },
+        {
+          "id": "88759",
+          "file": "/_next/static/chunks/2hzmunh5vkl3l.js",
+          "offset": 2635,
+          "length": 32,
+          "sha256": "4a08106677db856514b9f02046f1e090f25c0d0abb0def5545375b2a5c336f20"
+        }
+      ],
+      "classification": "BYTE_IDENTICAL_FACTORY"
+    }
+  ],
+  "semanticCandidates": [
+    {
+      "op": "s",
+      "offset": 1414,
+      "resolvedOffset": 1077,
+      "kind": "FunctionDeclaration",
+      "parameters": 3,
+      "calls": [
+        "a",
+        "h"
+      ],
+      "properties": [
+        "exports",
+        "c",
+        "m",
+        "e",
+        "namespaceObject"
+      ],
+      "globals": [],
+      "returns": 0,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    },
+    {
+      "op": "v",
+      "offset": 2625,
+      "resolvedOffset": 1359,
+      "kind": "FunctionDeclaration",
+      "parameters": 2,
+      "calls": [
+        "a"
+      ],
+      "properties": [
+        "exports",
+        "c",
+        "m"
+      ],
+      "globals": [],
+      "returns": 0,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    },
+    {
+      "op": "i",
+      "offset": 3463,
+      "resolvedOffset": 3120,
+      "kind": "FunctionDeclaration",
+      "parameters": 1,
+      "calls": [
+        "F",
+        "O",
+        "apply",
+        "create"
+      ],
+      "properties": [
+        "m",
+        "namespaceObject",
+        "exports",
+        "apply",
+        "create",
+        "__esModule"
+      ],
+      "globals": [
+        "Object"
+      ],
+      "returns": 3,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    },
+    {
+      "op": "A",
+      "offset": 3469,
+      "resolvedOffset": 3473,
+      "kind": "FunctionExpression",
+      "parameters": 1,
+      "calls": [
+        "r",
+        "bind"
+      ],
+      "properties": [
+        "r",
+        "bind"
+      ],
+      "globals": [],
+      "returns": 1,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    },
+    {
+      "op": "r",
+      "offset": 3617,
+      "resolvedOffset": 3621,
+      "kind": "FunctionExpression",
+      "parameters": 1,
+      "calls": [
+        "F"
+      ],
+      "properties": [
+        "exports",
+        "m"
+      ],
+      "globals": [],
+      "returns": 1,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    },
+    {
+      "op": "l",
+      "offset": 6111,
+      "resolvedOffset": 6115,
+      "kind": "FunctionExpression",
+      "parameters": 1,
+      "calls": [
+        "T"
+      ],
+      "properties": [
+        "Parent",
+        "id",
+        "m"
+      ],
+      "globals": [],
+      "returns": 1,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    },
+    {
+      "op": "L",
+      "offset": 6664,
+      "resolvedOffset": 6668,
+      "kind": "FunctionExpression",
+      "parameters": 1,
+      "calls": [
+        "N"
+      ],
+      "properties": [
+        "Parent",
+        "id",
+        "m"
+      ],
+      "globals": [],
+      "returns": 1,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    },
+    {
+      "op": "q",
+      "offset": 6940,
+      "resolvedOffset": 6944,
+      "kind": "FunctionExpression",
+      "parameters": 2,
+      "calls": [
+        "call"
+      ],
+      "properties": [
+        "call"
+      ],
+      "globals": [],
+      "returns": 0,
+      "throws": 0,
+      "awaits": 0,
+      "hypothesis": "UNCLASSIFIED"
+    }
+  ],
+  "assetInventory": [
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p60-l0c4v6nf.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "d2aa48f132780d3fe0c62cbdadcd10ebe7db5d285448d91938b2c9e599b73939",
+      "bytes": 1433,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1dj790e10krlu.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "5da43d9c977c40c6d8b0b957bb409795e1595725e93bd734fd83aef4495424f0",
+      "bytes": 178735,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3ovf6emc4rhlk.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "9b6f1ca6569d1e82bb30d701914be24e88d4728b44b846c999094598a4d298cd",
+      "bytes": 27372,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/03ne3gyipnjqd.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "b72d762eb7e478d93394780c08e81d7554b4f5d1e7051288d4319e0372903f82",
+      "bytes": 2459,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1oiatoh-5-u7e.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "187dee7c52d60c19df5bdcc2592a1c7db9fe0faf2acf0df9f78cf222e3495dfd",
+      "bytes": 14643,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p84k9jqpxw2v.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "0aeb25d12440b57e884a2b6e9772029b21f6f1303b340718dbd04bab1887a65c",
+      "bytes": 31251,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ye4e467653t.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "8ea91b3675307e65f2f156638eed0bd091937c1d854717d4928895892bd5c0ba",
+      "bytes": 131767,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1bx88rgo28sjp.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "7f6aa564ece1b5690cb5f580e81fb2c50e2c30e5accd307038735f9b9f2a894a",
+      "bytes": 228210,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1ugs2b0_hd7r1.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "f7b20fbe106452a2fe5b56397f7254551ecd9b38934cb2b030cf622f68d15ece",
+      "bytes": 27934,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/turbopack-23usbtqsi35p8.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "b6ea916bc9db397e79448f4ddf5d03d9968d9da9915f969fe575ffc2cd560a9f",
+      "bytes": 11224,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3l_5fsp1syigt.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "88fe9b694bef79bfedab09c98ea559e3775b49ee41c7a77b79a6a56be997b129",
+      "bytes": 14056,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ikyd-gc1cvv.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "a15612338db8e0896a7dede6c4e08a8ce599eef8bc0e2d38f5956477cb06f0c1",
+      "bytes": 24438,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0gg7fnd_wzx7s.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "e16c56e09274bea70cd5155f70aaf3b6cd9248735f4971dc8a608ca8acafff4c",
+      "bytes": 26068,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3vazmhskver9m.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "c62b74e80c1a32baa3ea2cbbd3878ee855a138bddef516a63d1226ce752f811c",
+      "bytes": 50668,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1d4t77bgvgiwm.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "b71ff5287b04297b75d20131d3830396d91abf012792b10bdd98a91876022711",
+      "bytes": 14297,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3-fm5vyqzm4rk.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "1f1e466df1476c35475b39291f354e4a75e88f295c3d6b25aafea1e548278f9b",
+      "bytes": 26543,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0d373pxl3_v0u.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "6bf3d98327bb8f5a10148e1fe8ed2d88a47d2cc2d721424d37c3ddc5c3f2199b",
+      "bytes": 12071,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/03n35giw15v_l.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "d5c9057bd25e82b120f1f7735eed5a11607366b434986ba2bdbfc73908e04476",
+      "bytes": 24519,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1di_497j01g5-.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "1a21efebd6355b55f02b229d8d4df97ecce7acdbdcaef97ce46d00e64c8c0fc4",
+      "bytes": 20207,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2fige44byzvww.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "d3deb3b17ec6c94c46d06a86d1c9f5222200cd52e35fd5550832a1f474f198c6",
+      "bytes": 65959,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2o5u94vqqf97w.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "da596124f6bcdee894cd8ea26b310eeee61094f60f327f2da561a082f8d62cdc",
+      "bytes": 58941,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/05f53ymr-vguq.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "64da1de12d325a495d2ce4a409a377a7dd463952cad0d75d4ef69444b1ce9609",
+      "bytes": 124885,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/23bk3ihefdgwn.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "8a87a111c33b5ac8e1b61b2417ef8c25cc25e0d4936ce2472b03ad57c983cd2e",
+      "bytes": 26273,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0cz1d0mv5g_q7.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "HASH_MATCH",
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683",
+      "bytes": 112594,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0-67_0btq6p6d.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "5293b74648b47375775ed7ce4086e7172a0597832eb1eabc4df2ba4bbaeb6b11",
+      "bytes": 7076,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0c_ffjcxsh2gu.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "65b92df7f47b918b60a7a32374a170d094e10a30cff9b89505d8cb5e2027e967",
+      "bytes": 20391,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1bvoa2rs89wq2.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "025180a542d2397b37bf567f8db7ae95409b2942b5271b5e10f08117253b2ed2",
+      "bytes": 24395,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1wjn78t-l2gfr.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "17c979d39d1cde91c1914210fd616544762a0d5ef18063eb158c4db0b7cff342",
+      "bytes": 552392,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/40atyfzupjblm.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "69976befe119341f4b1952a21d2359d52e7691b912bab3809b57afa38b51832d",
+      "bytes": 26631,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0-qjf3jkqxs_c.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "1fd610b55581c6ac3be997a03c6333b8a47c7e835add8e623a7bdfc244711d4f",
+      "bytes": 7738,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3yvxredxf9xfx.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "299b5a35f35ed7d879b42a5387a8cb25a8d0a45528ea5a543ecefeada450cade",
+      "bytes": 418,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0k7b44xllfs_v.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "4d6de725004cdd8be88674086f7999bfff902fdc575dfaedc2a6f129ccd97cd0",
+      "bytes": 22856,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1hql-u_2ama76.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "78ca3561fd9ed2f7059893be95a9cc0d3e5ad7eeb42d69d0f8092cb379cb1bcb",
+      "bytes": 77290,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1e8if259ukxv2.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "24fc1a54edde60731ad88c982e2870768cfee376d5261d744607768cb3feb356",
+      "bytes": 1516,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1a7q7h_gst7-e.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "d444e00b3d49f3ccef63b37541fc222022ac4fc087921f2752eebae383ecfdaf",
+      "bytes": 290,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/03heik5kw4lhk.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "4384829d25db1aaad4badf848962e6596f9e3f88ecabaea2d6095fe2c5c5f664",
+      "bytes": 731,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1ghstnwnfhj36.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "8e3de5b4af692bdf3a85e50552dbff6edd3877dba968bddc1d0617a150c0dc06",
+      "bytes": 1694,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0ube56s4n87_c.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "7a76e2efe4dbf01bca8b16ca918f4fd130b66559028d061c3b535fa554465588",
+      "bytes": 3713,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/058iwum9s9toi.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "22cbad6120900e8c1fec176dd4266a9eb71fb1115ba85b0dda4a8280e1fc404d",
+      "bytes": 9297,
+      "http": 200
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2hzmunh5vkl3l.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": "NEW_OBSERVED",
+      "sha256": "1819e03e7faaa0a094f771d79c55deded6c34e3f722b826ddca7edf700d450ac",
+      "bytes": 2670,
+      "http": 200
+    }
+  ]
+}
