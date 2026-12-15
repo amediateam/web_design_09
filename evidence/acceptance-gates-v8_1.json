@@ -1,0 +1,11 @@
+{
+  "baseline": "e2f7a92ddb0695ea2cf701e49dd69a59c6043bd9",
+  "history": "PASS_HEAD_RUNS_FOUR_ARCHIVES",
+  "stability": "HOLD_PENDING_CI",
+  "entry": "HOLD_PENDING_CI",
+  "integer": "HOLD_PENDING_CI",
+  "candidate": "NOT_PROMOTED",
+  "mobile390": "HOLD",
+  "desktop": "HOLD",
+  "deployment": "NOT_RUN"
+}
