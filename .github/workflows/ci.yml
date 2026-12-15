@@ -14,6 +14,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs
       - run: npm test
       - run: npm run build
   v7-browser:
