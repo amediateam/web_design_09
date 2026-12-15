@@ -1,0 +1,74 @@
+{
+  "archives": [
+    {
+      "id": 16879751667,
+      "sha256": "1fdf2aa8ea78a9f969314da4ad07887cc34b4dd1190edc2324899513e710f80e",
+      "entries": 27,
+      "crc": "PASS"
+    },
+    {
+      "id": 16878918137,
+      "sha256": "db3a98047c45854374157bca5579f673ac634ae9641fc3a1d3dbbcf7b78ed783",
+      "entries": 61,
+      "crc": "PASS"
+    },
+    {
+      "id": 16879431684,
+      "sha256": "53ab3afbe13b20e32c3185b46b04e0be9cc2a35ef69185b4bd19c3e941d45ab9",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16878828327,
+      "sha256": "4abc83bd0248441864599665d23ae2d72d33a4c90ec2de69006de2a0d17a000a",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16879287016,
+      "sha256": "d8e4634a92b1c2bbf725758a80643287cd8eabfe00534ea687a5ee66485eab67",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16879506725,
+      "sha256": "3403f9376c4bde7fc5fa34cb9848aa7798d311764f222a3e8cfb6b96f9626908",
+      "entries": 5,
+      "crc": "PASS"
+    },
+    {
+      "id": 16880795317,
+      "sha256": "4a12bd10e9a94ba9b81301540b86841e8dae2b78bfc7f8276bc25878bcacc9e2",
+      "entries": 27,
+      "crc": "PASS"
+    },
+    {
+      "id": 16880750427,
+      "sha256": "23fc3b1269a8ffb3b517861daeb7c2713007afbebcf4726ce7dab992f61c597a",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16879688343,
+      "sha256": "121d493d786c36ce36abf2ac2c32f24b9f4a5656859633eadc040fad259ba349",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16880322773,
+      "sha256": "4b17edf224bf5f8ae939dcd48dfbe373abf681860e603353c07ff00a97493504",
+      "entries": 5,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "paintRGB": 48,
+    "phaseTriples": 32,
+    "fullPageOverlap": 12,
+    "localRGB": 8,
+    "total": 100,
+    "tabletByteIdenticalEntries": 10
+  },
+  "allMatches": true,
+  "scope": "Independent retained first-trial PNG signed RGB/YIQ threshold .1 and antialias exclusion. Initial negative shifts invalid despite accurate RGB recount."
+}

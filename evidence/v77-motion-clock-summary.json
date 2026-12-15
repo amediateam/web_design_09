@@ -1,0 +1,27 @@
+{
+  "artifact": 16878918137,
+  "rows": 100,
+  "maxOriginalRevealPositionSpan": 0.484375,
+  "maxOriginalRevealElapsedSpanMs": 61,
+  "maxNominalPhaseDriftMs": 396.7,
+  "maxCaptureBracketMs": 246.9,
+  "allThreeNominalWithin100": 75,
+  "clockPairs": 2025,
+  "finiteClockPairs": 1381,
+  "within100": 1116,
+  "median": 21.282,
+  "p95": 139.812,
+  "max": 156.412,
+  "finiteProgress": 1301,
+  "progressMax": 0.9687353,
+  "originalClipTextLength": [
+    0
+  ],
+  "localClipTextLengths": [
+    2,
+    4,
+    5,
+    17
+  ],
+  "limitations": "Timing-key pairing is not target identity; phase labels not exposure time. Raw path.reverse mutation alternates multi-property paths. No post-latch intermediate rerun."
+}
