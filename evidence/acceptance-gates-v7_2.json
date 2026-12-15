@@ -1,12 +1,48 @@
 {
   "baseline": "017afd5d9d09c46c47a993a1f28b072e685f924b",
   "historicalIntake": "PASS",
-  "tablet": "HOLD_PENDING_CI",
-  "fallback": "HOLD_PENDING_CI",
-  "raster": "HOLD_PENDING_CI",
-  "mobileStates": "HOLD_PENDING_CI",
-  "desktop32": "HOLD",
+  "tablet": "ACCEPTED_SAMPLED_OPT_IN_768x1024_DPR1_160_OF_160",
+  "fallback": "PASS_SAMPLED_35_CONTEXTS_5_RESIZE_VIEWPORT_RGB_DOM_GEOMETRY",
+  "raster": "PASS_DIAGNOSTIC_120_RECORDS_CSS_SIZED_CAPTURE",
+  "mobileStates": "PASS_OBSERVED_20_LOADS_120_SAMPLES",
+  "desktop32": "HOLD_PRODUCTION_FIX_NOT_VERIFIED",
   "originalMotion": "HOLD",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "codeCommit": "902e9ba541a90c32fc71df51411a2bb3f8cc7f6e",
+  "runId": 49509648622,
+  "jobs": [
+    {
+      "name": "build",
+      "id": 152420743334,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-fallback",
+      "id": 152420743724,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-tablet",
+      "id": 152420743753,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-mobile",
+      "id": 152420743930,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-raster",
+      "id": 152420744012,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "physicalDPR2": "HOLD_PENDING_DEVICE_SCALE_CONTROL",
+  "mobileReconstruction": "HOLD_NO_NEW_CANDIDATE"
 }

@@ -1,0 +1,47 @@
+{
+  "historical": {
+    "sixArchivesRechecked": true,
+    "sha256Match": 6,
+    "crcPassed": 6,
+    "ids": [
+      16862310499,
+      16863006559,
+      16862932049,
+      16861963265,
+      16861754943,
+      16863092302
+    ]
+  },
+  "new": [
+    {
+      "id": 16863997815,
+      "sha256": "3579add93a866a06395ce3dff5f57b0908e328313940b08dfd3a93e220f56527",
+      "crc": "PASS",
+      "entries": 25,
+      "reportBytes": 535634,
+      "independentRGBPairs": 12,
+      "allMatch": true
+    },
+    {
+      "id": 16863652699,
+      "sha256": "00f213308d74a4cb5d5ee5d7b276062524fd74a1fc1af69c3020b1d69318124a",
+      "crc": "PASS",
+      "entries": 5,
+      "reportBytes": 104934,
+      "verifiedProtectedRecords": 90
+    },
+    {
+      "id": 16862079756,
+      "sha256": "74bc034918dd9e05a6249172c9dc2a51cb520d2d8e539f668fe5c413111ba201",
+      "crc": "PASS",
+      "entries": 1,
+      "reportBytes": 6199,
+      "rows": 40
+    }
+  ],
+  "mobileArtifact": {
+    "id": 16863443626,
+    "status": "AVAILABLE_NOT_YET_INDEPENDENTLY_OPENED"
+  },
+  "rasterLimitation": "Both DPR contexts produced 1440x976 PNG via CDP clip scale=1. Not physical DPR2 proof. Diagnostic interventions applied to BOTH pages; no production patch inferred."
+}

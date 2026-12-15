@@ -1,0 +1,1094 @@
+{
+  "runId": 49509648622,
+  "codeCommit": "902e9ba541a90c32fc71df51411a2bb3f8cc7f6e",
+  "jobs": [
+    {
+      "name": "build",
+      "id": 152420743334,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-fallback",
+      "id": 152420743724,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-tablet",
+      "id": 152420743753,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-mobile",
+      "id": 152420743930,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v72-raster",
+      "id": 152420744012,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16863997815,
+      "name": "v72-raster",
+      "bytes": 1264705,
+      "expired": false
+    },
+    {
+      "id": 16863652699,
+      "name": "v72-tablet",
+      "bytes": 2564399,
+      "expired": false
+    },
+    {
+      "id": 16863443626,
+      "name": "v72-mobile",
+      "bytes": 1274387,
+      "expired": false
+    },
+    {
+      "id": 16862079756,
+      "name": "v72-fallback",
+      "bytes": 463,
+      "expired": false
+    }
+  ],
+  "summaries": {
+    "v72-fallback": {
+      "rows": 40,
+      "passed": 40,
+      "failed": [],
+      "errors": []
+    },
+    "v72-tablet": {
+      "variant": "v72-tablet",
+      "checks": 160,
+      "passed": 160,
+      "failed": [],
+      "pairs": 10,
+      "regions": 100,
+      "measured": 100,
+      "groups": [
+        {
+          "viewport": 768,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.11774136562512098,
+          "fullCandidate": 0.08379168298586005,
+          "fullBetter": 5,
+          "regionV6": 0.10886863425925926,
+          "regionCandidate": 0.09470810893801965,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        },
+        {
+          "viewport": 768,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.1254461779339451,
+          "fullCandidate": 0.09335347498393187,
+          "fullBetter": 5,
+          "regionV6": 0.365858843537415,
+          "regionCandidate": 0.35820873488284205,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        }
+      ],
+      "errors": []
+    },
+    "v72-mobile": {
+      "loads": 20,
+      "samples": 120,
+      "groups": [
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            879.84375
+          ],
+          "overlap": [
+            190
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            879.84375
+          ],
+          "overlap": [
+            190
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            879.84375
+          ],
+          "overlap": [
+            190
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            732.03125
+          ],
+          "overlap": [
+            80
+          ],
+          "graphics": [
+            6
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            732.03125
+          ],
+          "overlap": [
+            80
+          ],
+          "graphics": [
+            6
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            732.03125
+          ],
+          "overlap": [
+            80
+          ],
+          "graphics": [
+            6
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            879.84375
+          ],
+          "overlap": [
+            187
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            879.84375
+          ],
+          "overlap": [
+            169,
+            167,
+            166
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 149
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            879.84375
+          ],
+          "overlap": [
+            190
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 17
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            732.03125
+          ],
+          "overlap": [
+            71,
+            67
+          ],
+          "graphics": [
+            6
+          ],
+          "tracks": 54
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            732.03125
+          ],
+          "overlap": [
+            80,
+            77
+          ],
+          "graphics": [
+            6
+          ],
+          "tracks": 46
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            732.03125
+          ],
+          "overlap": [
+            78
+          ],
+          "graphics": [
+            6
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            818.296875
+          ],
+          "overlap": [
+            196
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            818.296875
+          ],
+          "overlap": [
+            196
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            818.296875
+          ],
+          "overlap": [
+            196
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            678.03125
+          ],
+          "overlap": [
+            103
+          ],
+          "graphics": [
+            10
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            678.03125
+          ],
+          "overlap": [
+            103
+          ],
+          "graphics": [
+            10
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            678.03125
+          ],
+          "overlap": [
+            103
+          ],
+          "graphics": [
+            10
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            818.296875
+          ],
+          "overlap": [
+            193
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 0
+        },
+        {
+          "w": 390,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            818.296875
+          ],
+          "overlap": [
+            175,
+            173
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 149
+        },
+        {
+          "w": 390,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            818.296875
+          ],
+          "overlap": [
+            196
+          ],
+          "graphics": [
+            16
+          ],
+          "tracks": 17
+        },
+        {
+          "w": 390,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": "enter",
+          "n": 5,
+          "heights": [
+            678.03125
+          ],
+          "overlap": [
+            94,
+            90,
+            91
+          ],
+          "graphics": [
+            10
+          ],
+          "tracks": 54
+        },
+        {
+          "w": 390,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": "500ms",
+          "n": 5,
+          "heights": [
+            678.03125
+          ],
+          "overlap": [
+            102,
+            99
+          ],
+          "graphics": [
+            10
+          ],
+          "tracks": 45
+        },
+        {
+          "w": 390,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": "2000ms",
+          "n": 5,
+          "heights": [
+            678.03125
+          ],
+          "overlap": [
+            116
+          ],
+          "graphics": [
+            12
+          ],
+          "tracks": 0
+        }
+      ],
+      "holds": [],
+      "errors": []
+    },
+    "v72-raster": {
+      "rows": 120,
+      "groups": [
+        {
+          "dpr": 1,
+          "mode": "reduce",
+          "kind": "baseline",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "reduce",
+          "kind": "phase-aligned",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "reduce",
+          "kind": "square",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "reduce",
+          "kind": "composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "reduce",
+          "kind": "section-composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "reduce",
+          "kind": "repeat-control",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "no-preference",
+          "kind": "baseline",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "no-preference",
+          "kind": "phase-aligned",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "no-preference",
+          "kind": "square",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "no-preference",
+          "kind": "composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "no-preference",
+          "kind": "section-composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 1,
+          "mode": "no-preference",
+          "kind": "repeat-control",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "reduce",
+          "kind": "baseline",
+          "n": 5,
+          "rgb": [
+            54951
+          ],
+          "pixelmatch": [
+            24521
+          ],
+          "max": [
+            233
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5618.53125,
+            5093.75
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "reduce",
+          "kind": "phase-aligned",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "reduce",
+          "kind": "square",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "reduce",
+          "kind": "composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "reduce",
+          "kind": "section-composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "reduce",
+          "kind": "repeat-control",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "no-preference",
+          "kind": "baseline",
+          "n": 5,
+          "rgb": [
+            54951
+          ],
+          "pixelmatch": [
+            24521
+          ],
+          "max": [
+            233
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5618.53125,
+            5093.75
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "no-preference",
+          "kind": "phase-aligned",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "no-preference",
+          "kind": "square",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "no-preference",
+          "kind": "composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "no-preference",
+          "kind": "section-composite",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        },
+        {
+          "dpr": 2,
+          "mode": "no-preference",
+          "kind": "repeat-control",
+          "n": 5,
+          "rgb": [
+            32
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "max": [
+            3
+          ],
+          "size": [
+            1440,
+            976
+          ],
+          "y": [
+            5617.53125,
+            5094.53125
+          ]
+        }
+      ],
+      "errors": []
+    }
+  }
+}
