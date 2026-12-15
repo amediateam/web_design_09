@@ -15,10 +15,10 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs && node --check scripts/v75-geometry.mjs && node --check scripts/v75-acceptance.mjs && node --check scripts/v75-phase.mjs && node --check scripts/v76-static.mjs && node --check scripts/v76-fallback.mjs && node --check scripts/v76-residual.mjs && node --check scripts/v76-reveal.mjs && node --check scripts/v76-reveal-acceptance.mjs && node --check scripts/v77-motion.mjs && node --check scripts/v77-paint.mjs && node --check scripts/v77-paint-corrected.mjs && node --check scripts/v77-closing.mjs && node --check scripts/v77-local.mjs && node --check scripts/v78-motion.mjs && node --check scripts/v78-residual.mjs && node --check scripts/v79-frames.mjs && node --check scripts/v79-local.mjs && node --check scripts/v79-acceptance.mjs && node --check scripts/v79-coverage.mjs && node --check scripts/v80-frames.mjs && node --check scripts/v80-natural.mjs && node --check scripts/v80-acceptance.mjs && node --check scripts/v80-local.mjs && node --check scripts/v80-coverage.mjs && node --check scripts/v80-visibility.mjs
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs && node --check scripts/v75-geometry.mjs && node --check scripts/v75-acceptance.mjs && node --check scripts/v75-phase.mjs && node --check scripts/v76-static.mjs && node --check scripts/v76-fallback.mjs && node --check scripts/v76-residual.mjs && node --check scripts/v76-reveal.mjs && node --check scripts/v76-reveal-acceptance.mjs && node --check scripts/v77-motion.mjs && node --check scripts/v77-paint.mjs && node --check scripts/v77-paint-corrected.mjs && node --check scripts/v77-closing.mjs && node --check scripts/v77-local.mjs && node --check scripts/v78-motion.mjs && node --check scripts/v78-residual.mjs && node --check scripts/v79-frames.mjs && node --check scripts/v79-local.mjs && node --check scripts/v79-acceptance.mjs && node --check scripts/v79-coverage.mjs && node --check scripts/v80-frames.mjs && node --check scripts/v80-natural.mjs && node --check scripts/v80-acceptance.mjs && node --check scripts/v80-local.mjs && node --check scripts/v80-coverage.mjs && node --check scripts/v80-visibility.mjs && node --check scripts/v80-natural-isolated.mjs && node --check scripts/v80-visibility-isolated.mjs && node --check scripts/v80-visible-fixture.mjs && node --check scripts/v80-model-holdout.mjs
       - run: npm test
       - run: npm run build
-  v77-closing:
+  v80-natural-isolated:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -29,13 +29,13 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: node scripts/v77-closing.mjs
+      - run: node scripts/v80-natural-isolated.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v77-closing
-          path: .audit/v77-closing/
-  v77-local:
+          name: v80-natural-isolated
+          path: .audit/v80-natural-isolated/
+  v80-visibility-isolated:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -46,13 +46,13 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: node scripts/v77-local.mjs
+      - run: node scripts/v80-visibility-isolated.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v77-local
-          path: .audit/v77-local/
-  v77-tablet:
+          name: v80-visibility-isolated
+          path: .audit/v80-visibility-isolated/
+  v80-visible-fixture:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -63,19 +63,13 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - uses: actions/download-artifact@v4
-        with:
-          name: v7-browser
-          run-id: 49503281816
-          github-token: ${{ github.token }}
-          path: .audit/v7-reference
-      - run: node scripts/browser-v72-tablet.mjs v72-tablet
+      - run: node scripts/v80-visible-fixture.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v77-tablet
-          path: .audit/v72-tablet/
-  v78-static:
+          name: v80-visible-fixture
+          path: .audit/v80-visible-fixture/
+  v80-model-holdout:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -86,111 +80,9 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: node scripts/v76-static.mjs
+      - run: node scripts/v80-model-holdout.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v78-static
-          path: .audit/v76-static/
-  v80-frames:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v80-frames.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v80-frames
-          path: .audit/v80-frames/
-  v80-natural:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v80-natural.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v80-natural
-          path: .audit/v80-natural/
-  v80-visibility:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v80-visibility.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v80-visibility
-          path: .audit/v80-visibility/
-  v80-coverage:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v80-coverage.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v80-coverage
-          path: .audit/v80-coverage/
-  v80-acceptance:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v80-acceptance.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v80-acceptance
-          path: .audit/v80-acceptance/
-  v80-local:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v80-local.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v80-local
-          path: .audit/v80-local/
+          name: v80-model-holdout
+          path: .audit/v80-model-holdout/

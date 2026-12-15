@@ -1,13 +1,28 @@
 {
   "baseline": "c15d2d1bc7d49dc64b79d70169a3da8a371fa4c6",
   "history": "PASS_FOUR_PRIMARY_ARCHIVES",
-  "container": "HOLD_PENDING_CI",
-  "frozen": "HOLD_PENDING_CI",
-  "natural": "HOLD_PENDING_CI",
-  "visibility": "HOLD_PENDING_CI",
-  "quantization": "HOLD_PENDING_CI",
+  "container": "HOLD_NATURAL_AND_VISIBILITY_RETEST",
+  "frozen": "PASS_25_OF_25_IMPROVED",
+  "natural": "HOLD_FRESH_PHASE_RETEST",
+  "visibility": "HOLD_ORIGINAL_NOOP_CONTROL_RETEST",
+  "quantization": "HOLD_FLOOR_NEW_PALETTES_RETEST",
   "mobile390": "HOLD",
   "desktop": "HOLD",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "firstRun": {
+    "id": 49550824760,
+    "codeCommit": "c725f2e6fda9d816a5be16e3b81fae79809d85b7",
+    "units": "56/56",
+    "jobs": "10/11",
+    "frozen": "25/25 improved",
+    "natural": "32/100 bounded, normal 0/50",
+    "visibility": "50/100 valid candidate only",
+    "coverage": "round calibration 20/320, holdout 100/960",
+    "local": "155/155",
+    "original": "200/200",
+    "acceptedStatic": "190/190",
+    "acceptedReveal": "155/155",
+    "tablet": "160/160"
+  }
 }
