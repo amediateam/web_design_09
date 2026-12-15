@@ -15,12 +15,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs && node --check scripts/v75-geometry.mjs
       - run: npm test
       - run: npm run build
-  v74-boundary:
+  v75-geometry:
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,48 +28,13 @@ jobs:
           node-version: '22'
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v74-boundary.mjs
+      - run: node scripts/v75-geometry.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v74-boundary
-          path: .audit/v74-boundary/
-  v74-settled:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v74-settled.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v74-settled
-          path: .audit/v74-settled/
-  v74-tracks:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 25
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npx playwright install --with-deps chromium
-      - run: npm run build
-      - run: node scripts/v74-tracks.mjs
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: v74-tracks
-          path: .audit/v74-tracks/
-  v74-tablet:
+          name: v75-geometry
+          path: .audit/v75-geometry/
+  v75-tablet:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -90,5 +55,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v74-tablet
+          name: v75-tablet
           path: .audit/v72-tablet/

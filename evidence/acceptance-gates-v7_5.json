@@ -1,0 +1,12 @@
+{
+  "baseline": "d82bb8d72373f62fea0a1607580af20abe71a66e",
+  "history": "PASS_4_ARCHIVES_CRC_SHA",
+  "geometry": "HOLD_PENDING_CI",
+  "terminal": "HOLD_PENDING_CI",
+  "settled": "HOLD_PENDING_GEOMETRY",
+  "reveal": "HOLD_UNTIL_SETTLED_ACCEPTED",
+  "tablet": "PRESERVED_RETEST_PENDING",
+  "desktop": "HOLD_NO_NEW_EVIDENCE",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}
