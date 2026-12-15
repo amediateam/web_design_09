@@ -1,0 +1,102 @@
+{
+  "run": 49491547423,
+  "archives": [
+    {
+      "id": 16856277579,
+      "sha256": "dc93e9fb6b7e9a25a9def6d3ec5e36e4e1a621e4588b919d54f13967398ebab9",
+      "entries": 13,
+      "jsonBytes": 5068412
+    },
+    {
+      "id": 16855518225,
+      "sha256": "98c158952b5011e64b1b8f8e572c78584e816e6cfdead732c656e5de2fa67ace",
+      "entries": 1,
+      "jsonBytes": 1061890
+    }
+  ],
+  "browser": {
+    "profiles": 60,
+    "original": 20,
+    "heroSamples": 32,
+    "emptyHeroSamples": 32,
+    "animationObservations": 618,
+    "keyframeObservations": 1236,
+    "timingCounts": [
+      {
+        "duration": 800,
+        "easing": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "count": 528
+      },
+      {
+        "duration": 800,
+        "easing": "linear",
+        "count": 64
+      },
+      {
+        "duration": 500,
+        "easing": "cubic-bezier(0.34, 1.56, 0.64, 1)",
+        "count": 16
+      },
+      {
+        "duration": 200,
+        "easing": "linear",
+        "count": 8
+      },
+      {
+        "duration": 150,
+        "easing": "cubic-bezier(0.4, 0, 0.2, 1)",
+        "count": 2
+      }
+    ]
+  },
+  "observedGeometry": [
+    {
+      "viewport": 390,
+      "nav": 70,
+      "art": [
+        20,
+        432.03125,
+        350,
+        394.96875
+      ],
+      "platformY": 844
+    },
+    {
+      "viewport": 320,
+      "nav": 70,
+      "art": [
+        20,
+        445.25,
+        280,
+        257.75
+      ],
+      "platformY": 720
+    },
+    {
+      "viewport": 768,
+      "nav": 70,
+      "art": [
+        20,
+        350.046875,
+        728,
+        341.03125
+      ],
+      "platformY": 708.078125
+    },
+    {
+      "viewport": 1440,
+      "nav": 84,
+      "art": [
+        20,
+        446.546875,
+        1400,
+        436.453125
+      ],
+      "platformY": 900
+    }
+  ],
+  "limitations": [
+    "Full archives opened and JSON parsed; screenshots visually inspected at 390 and 1440. No original media committed.",
+    "No internal hero state in V4 records; no claim that dominant 800ms timing belongs to a specific hero element."
+  ]
+}

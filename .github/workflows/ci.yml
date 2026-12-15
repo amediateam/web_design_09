@@ -16,34 +16,28 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm test
       - run: npm run build
-  v4-static:
+  v5-browser:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
         with:
-          node-version: '22'
-      - run: npm install --no-audit --no-fund
-      - run: npm run audit:v4
-      - uses: actions/upload-artifact@v4
-        with:
-          name: v4-static
-          path: .audit/v4-static.json
-  v4-browser:
-    runs-on: ubuntu-24.04
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v4
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: npm run test:browser:v4
+      - run: git worktree add --detach /tmp/atlas-v2 49045293878dcb483819378a2c5fafe0adaf9b0e
+      - run: git worktree add --detach /tmp/atlas-v3 3fa800fa220a6a62cba506a25ab6fc40b3dc5135
+      - run: npm install --no-audit --no-fund && npm run build
+        working-directory: /tmp/atlas-v2
+      - run: npm install --no-audit --no-fund && npm run build
+        working-directory: /tmp/atlas-v3
+      - run: npm run test:browser:v5
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v4-browser
-          path: .audit/browser-v4/
+          name: v5-browser
+          path: .audit/browser-v5/

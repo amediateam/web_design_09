@@ -1,0 +1,3 @@
+import { NetworkPreview } from './NetworkPreview';
+// Independent content and geometry reconstruction; no original artwork or brand.
+export function HeroV5(){return <section className="hero-v5" id="hero"><div className="hero-v5-copy"><p className="hero-v5-label">Internal app platform</p><h1>Build with AI.<br/>Secure every app.</h1><p className="hero-v5-lede">Create tools for your team with managed identity, access controls and activity records.</p><div className="hero-v5-actions"><a href="#platform" className="v5-primary">Explore the platform</a><a href="#workflow" className="v5-secondary">See how it works</a></div></div><NetworkPreview/></section>}
