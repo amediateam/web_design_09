@@ -1927,7 +1927,7 @@
     "browser": "FAIL_398_OF_408",
     "candidateDefault": "REJECTED_COMPOUND_REGRESSIONS",
     "publicDeployment": "NOT_RUN",
-    "isolatedClosing": "HOLD_OR_REJECTED_FIXED_REFERENCE",
+    "isolatedClosing": "REJECTED_FIRST_ATTEMPT_BACKGROUND_DEFECT_RETEST_REQUIRED",
     "equalRegister": "PASS_NORMALIZED_400_ROWS",
     "independentPNG": "PASS_16_FULL_16_TOP_160_REGION_80_EQUAL_8_HERO_RGB"
   },
@@ -3328,6 +3328,7 @@
         }
       ],
       "errors": []
-    }
+    },
+    "correction": "White body background missing in isolated mode, verified from 8 retained PNG pairs and CSS. Corrected selector; no acceptance until repeat."
   }
 }

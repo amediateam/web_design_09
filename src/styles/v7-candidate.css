@@ -1,5 +1,5 @@
 /* Scoped candidate; no modifications to protected V5/V6 components. */
-html[data-geometry="v7"] body{background:#fff}
+html[data-geometry="v7"] body,html[data-geometry="v7-closing"] body{background:#fff}
 .v7-workspace{overflow:visible}
 .v7-workspace .v6-heading{margin-bottom:20px}
 .v7-workspace-grid{display:grid;gap:14px;align-items:start;grid-template-columns:minmax(0,1fr)}

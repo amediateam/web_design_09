@@ -1,0 +1,31 @@
+{
+  "run": 49504424354,
+  "artifact": 16861198222,
+  "sha256": "f5f6d89cc9a9387cd98898cb15ea2eda96571af77915100b512a28c958b5389c",
+  "crc": "PASS",
+  "entries": 17,
+  "checks": 520,
+  "passed": 400,
+  "failures": {
+    "full-page no regression": 40,
+    "Platform": 40,
+    "Examples": 40
+  },
+  "observedPixel": {
+    "x": 0,
+    "y": 1200,
+    "v6": [
+      255,
+      255,
+      255
+    ],
+    "isolated": [
+      250,
+      250,
+      248
+    ],
+    "pairs": 8
+  },
+  "cause": "v7-closing omitted from white body background selector; CSS and saved pixels corroborate. Causality for entire full-page delta not established.",
+  "correction": "Extend white body background selector to v7-closing; rerun unchanged gates."
+}
