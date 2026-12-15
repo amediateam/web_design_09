@@ -1,14 +1,106 @@
 {
   "baseline": "d38ce108fd41f0bedcc701410a26a02b4f91a861",
-  "history": "PASS_HEAD_AND_RUNS_5_PRIMARY_ARCHIVES",
-  "motion": "HOLD_PENDING_CI",
-  "capture": "HOLD_PENDING_CI",
-  "semantic": "HOLD",
-  "paint": "HOLD_PENDING_CI",
-  "mobile320": "PRESERVED_RETEST_PENDING",
-  "tablet": "PRESERVED_RETEST_PENDING",
-  "mobile390": "HOLD",
+  "testedCommit": "81fb408bb96686cf059b845d055f8ff13c82a241",
+  "runId": 49544854442,
+  "jobs": [
+    {
+      "id": 152543306779,
+      "name": "v78-residual",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152543307133,
+      "name": "build",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152543307235,
+      "name": "v78-motion",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152543307302,
+      "name": "v77-tablet",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152543307370,
+      "name": "v77-local",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152543307406,
+      "name": "v78-static",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 152543307496,
+      "name": "v77-closing",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16882211314,
+      "name": "v78-motion",
+      "bytes": 6761562,
+      "expired": false
+    },
+    {
+      "id": 16881926938,
+      "name": "v78-static",
+      "bytes": 4463052,
+      "expired": false
+    },
+    {
+      "id": 16881692055,
+      "name": "v77-closing",
+      "bytes": 4463253,
+      "expired": false
+    },
+    {
+      "id": 16881487523,
+      "name": "v78-residual",
+      "bytes": 1023676,
+      "expired": false
+    },
+    {
+      "id": 16881462449,
+      "name": "v77-local",
+      "bytes": 2688669,
+      "expired": false
+    },
+    {
+      "id": 16880924330,
+      "name": "v77-tablet",
+      "bytes": 2564399,
+      "expired": false
+    }
+  ],
+  "history": "PASS_HEAD_RUNS_FIVE_PRIMARY_ARCHIVES",
+  "unitTests": "PASS_48_OF_48",
+  "static": "PASS_190_OF_190_ACCEPTED_SAMPLED",
+  "localReveal": "PASS_155_OF_155_ACCEPTED_SAMPLED",
+  "originalAcceptance": "PASS_200_OF_200",
+  "tablet": "PASS_160_OF_160_5_IDENTICAL_UNPACKED_FILES",
+  "pathNormalization": "PASS_IMMUTABLE_PATHS",
+  "capture": "52_BOUNDED_PHASE_48_EXPOSURE_HOLD_OF_100",
+  "exactExposure": "HOLD_COMPOSITOR_TIMESTAMP_NOT_AVAILABLE",
+  "semantic": "PASS_OBSERVED_3_IMG_CONTAINER_4_COLORED_BARS_LOCAL_TEXT_TARGETS_DIFFER",
+  "motionParity": "HOLD",
+  "exactTrigger": "HOLD",
+  "paint": "PASS_DIAGNOSTIC_90_ACTUAL_SHIFTS_4_STABLE_RGB_PIXELS",
+  "mobile390": "HOLD_NO_ZERO_RGB",
   "desktop": "HOLD",
+  "independentVerification": "PASS_51_RETAINED_RECOUNTS_5_TABLET_ENTRIES",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "finalStatus": "LABORATORY_COMPLETE_ACCEPTED_ROUTES_PRESERVED_CAPTURE_AND_RASTER_HOLD"
 }

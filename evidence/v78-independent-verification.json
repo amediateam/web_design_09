@@ -1,0 +1,69 @@
+{
+  "archives": [
+    {
+      "id": 16882211314,
+      "sha256": "8bf01e5d73adfcf9549a9ad162824a2a0536eaff99cd2d3807ef28ab67b93101",
+      "entries": 61,
+      "phaseTriples": 13,
+      "matches": 13,
+      "crc": "PASS"
+    },
+    {
+      "id": 16881926938,
+      "sha256": "44902096235c1f2ba604718d40b7bf31a537e7b0fa464d2ecea4ad142f9f7338",
+      "entries": 19,
+      "phaseTriples": 4,
+      "phaseMatches": 4,
+      "fullRecords": 4,
+      "fullMatches": 4,
+      "crc": "PASS"
+    },
+    {
+      "id": 16881692055,
+      "sha256": "fb20a036ffc75bd83fe8be7ba58ec631be1fa08c733fc1657dc265672c9960fd",
+      "entries": 19,
+      "phaseTriples": 4,
+      "phaseMatches": 4,
+      "fullRecords": 4,
+      "fullMatches": 4,
+      "crc": "PASS"
+    },
+    {
+      "id": 16881487523,
+      "sha256": "b346eef799369cd8b460df9d88a5969384f032bfae89adf7b21a5ce2d5fbcb7a",
+      "entries": 21,
+      "paintPairs": 18,
+      "matches": 18,
+      "crc": "PASS"
+    },
+    {
+      "id": 16881462449,
+      "sha256": "cdf783e342eec42c9fc7cf91d8d1f6ab11351a2811481a3cbe6446a88bd07896",
+      "entries": 9,
+      "localRGB": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "crc": "PASS"
+    },
+    {
+      "id": 16880924330,
+      "sha256": "14f496719a0f20805f29c0741e548244f283c9e7e1e2524a5ab26887953d441b",
+      "entries": 5,
+      "byteIdentical": 5,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "motionBoundedTriples": 13,
+    "terminalTriples": 8,
+    "fullOverlap": 8,
+    "paintRGBAndMaxChannel": 18,
+    "localRGB": 4,
+    "total": 51,
+    "tabletByteIdentical": 5
+  },
+  "scope": "Independent retained trial1 PNG recount, YIQ/AA threshold .1 and exact RGB; 7 retained motion triplets excluded by exposure gate; no all-trial image claim."
+}

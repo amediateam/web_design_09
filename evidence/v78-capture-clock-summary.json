@@ -1,0 +1,28 @@
+{
+  "artifact": 16882211314,
+  "rows": 100,
+  "bounded": 52,
+  "hold": 48,
+  "nominalOnlyFailures": 34,
+  "nominalAndBracketFailures": 14,
+  "maxBracketMs": 274.8,
+  "maxNominalErrorMs": 362.3,
+  "maxPositionSpan": 0.484375,
+  "maxCombinedSpanMs": 316.9,
+  "clockPairs": 2025,
+  "finite": 1258,
+  "within100": 1166,
+  "medianMs": 17.503,
+  "maxMs": 133.442,
+  "preEntryTracks": 0,
+  "normal": {
+    "bounded": 20,
+    "better": 16,
+    "ties": 4
+  },
+  "reduced": {
+    "bounded": 32,
+    "ties": 32
+  },
+  "scope": "Browser-side pre/post exposure bounds, not actual compositor exposure timestamp. No exact synchronization or trigger parity claim."
+}
