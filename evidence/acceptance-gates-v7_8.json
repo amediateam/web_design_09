@@ -1,0 +1,14 @@
+{
+  "baseline": "d38ce108fd41f0bedcc701410a26a02b4f91a861",
+  "history": "PASS_HEAD_AND_RUNS_5_PRIMARY_ARCHIVES",
+  "motion": "HOLD_PENDING_CI",
+  "capture": "HOLD_PENDING_CI",
+  "semantic": "HOLD",
+  "paint": "HOLD_PENDING_CI",
+  "mobile320": "PRESERVED_RETEST_PENDING",
+  "tablet": "PRESERVED_RETEST_PENDING",
+  "mobile390": "HOLD",
+  "desktop": "HOLD",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}
