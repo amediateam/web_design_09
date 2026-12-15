@@ -1,0 +1,39 @@
+{
+  "closing": {
+    "artifact": 16862310499,
+    "fullPage": 16,
+    "equalCropRecords": 80,
+    "allMatch": true,
+    "scope": "8 retained first trial groups; exact changed rows confined to Closing"
+  },
+  "initialLab": {
+    "artifacts": [
+      16863006559,
+      16862932049,
+      16861754943
+    ],
+    "fullPage": 24,
+    "equalCropRecords": 120,
+    "allMatch": true,
+    "validatedRegionalArithmetic": 600,
+    "uniqueRegionalKeys": 600,
+    "scope": "12 retained first trial groups; independent Python YIQ/anti-alias threshold .1 and exact RGB counters. All five repeated local contexts per group identical in logged pair and region counts."
+  },
+  "footer": {
+    "artifact": 16861963265,
+    "exactRGBComparisons": 4,
+    "allMatch": true,
+    "compound": 12272,
+    "restored": 0,
+    "scope": "Two retained mode groups, common 320x1022 crop."
+  },
+  "phase": {
+    "artifact": 16863092302,
+    "crc": "PASS",
+    "residualRGBRecount": 2,
+    "allMatch": true,
+    "residual": 32,
+    "maxChannelDelta": 3,
+    "scope": "Two retained 1440 mode pairs; no claim of complete new independent phase full-page verification until checked."
+  }
+}

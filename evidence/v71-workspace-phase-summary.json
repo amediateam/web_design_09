@@ -1,0 +1,169 @@
+{
+  "runId": 49507647108,
+  "codeCommit": "d880d98a45ff2ce2ccd14291c0e4e2681c720223",
+  "jobs": [
+    {
+      "name": "v71-variants (v71-workspace-phase)",
+      "id": 152413847282,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "build",
+      "id": 152413847931,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16863092302,
+      "name": "v71-workspace-phase",
+      "bytes": 5836814,
+      "expired": false
+    }
+  ],
+  "summary": {
+    "variant": "v71-workspace-phase",
+    "checks": 320,
+    "passed": 310,
+    "failed": [
+      {
+        "name": "1440/reduce/1 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/reduce/2 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/reduce/3 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/reduce/4 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/reduce/5 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/no-preference/1 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/no-preference/2 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/no-preference/3 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/no-preference/4 Examples",
+        "status": "FAIL"
+      },
+      {
+        "name": "1440/no-preference/5 Examples",
+        "status": "FAIL"
+      }
+    ],
+    "pairs": 20,
+    "regions": 200,
+    "measured": 200,
+    "groups": [
+      {
+        "viewport": 768,
+        "mode": "reduce",
+        "n": 5,
+        "fullV6": 0.11774136562512098,
+        "fullCandidate": 0.08379168298586005,
+        "fullBetter": 5,
+        "regionV6": 0.10886863425925926,
+        "regionCandidate": 0.09470810893801965,
+        "regionBetter": 5,
+        "coverage": 0.9986024377730995,
+        "v6Height": 8609,
+        "candidateHeight": 8298,
+        "originalHeight": 8284
+      },
+      {
+        "viewport": 768,
+        "mode": "no-preference",
+        "n": 5,
+        "fullV6": 0.1254461779339451,
+        "fullCandidate": 0.09335347498393187,
+        "fullBetter": 5,
+        "regionV6": 0.365858843537415,
+        "regionCandidate": 0.35820873488284205,
+        "regionBetter": 5,
+        "coverage": 0.9986024377730995,
+        "v6Height": 8609,
+        "candidateHeight": 8298,
+        "originalHeight": 8284
+      },
+      {
+        "viewport": 1440,
+        "mode": "reduce",
+        "n": 5,
+        "fullV6": 0.18433089090730695,
+        "fullCandidate": 0.16538115488571598,
+        "fullBetter": 5,
+        "regionV6": 0.19027152152152152,
+        "regionCandidate": 0.17911572286572286,
+        "regionBetter": 5,
+        "coverage": 0.9987146529562982,
+        "v6Height": 7927,
+        "candidateHeight": 7404,
+        "originalHeight": 7564
+      },
+      {
+        "viewport": 1440,
+        "mode": "no-preference",
+        "n": 5,
+        "fullV6": 0.1847999278135206,
+        "fullCandidate": 0.16514043128268405,
+        "fullBetter": 5,
+        "regionV6": 0.3498650436150436,
+        "regionCandidate": 0.3441414628914629,
+        "regionBetter": 5,
+        "coverage": 0.9987146529562982,
+        "v6Height": 7927,
+        "candidateHeight": 7404,
+        "originalHeight": 7564
+      }
+    ],
+    "errors": []
+  },
+  "archiveIntake": {
+    "id": 16863092302,
+    "sha256": "9bd34825922883f2a75d196997e4db4d084bd4a9c407e5facbe92ce666087555",
+    "crc": "PASS_ALL_ENTRIES",
+    "entries": 9,
+    "reportBytes": 209968
+  },
+  "residual": {
+    "viewport": 1440,
+    "baselineY": 5617.53125,
+    "beforePhaseY": 5093.75,
+    "afterPhaseY": 5094.53125,
+    "relativeShift": -523,
+    "localRGBBefore": 3733,
+    "localRGBAfter": 32,
+    "localPixelmatchAfter": 0,
+    "maxChannelDelta": 3,
+    "differingChannelHistogram": {
+      "1": 24,
+      "2": 28,
+      "3": 12
+    },
+    "bounds": {
+      "xMin": 131,
+      "xMax": 1308,
+      "yMin": 476,
+      "yMax": 480
+    },
+    "scope": "Both retained motion-mode PNGs. RGB differences clustered at repeated card boundary positions. Exact rasterization cause not isolated. All ten strict 1440 Examples checks remain FAIL."
+  }
+}

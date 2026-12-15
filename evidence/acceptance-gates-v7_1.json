@@ -87,10 +87,151 @@
   "desktopWorkspace": "REJECTED_UNALIGNED_1440_EXAMPLES_RGB_10_OF_10",
   "mobileWorkspace": "REJECTED_10_TARGET_20_PROTECTED_FAILURES",
   "mobileExamples": "REJECTED_20_OF_20_TARGET_REGRESSION",
-  "desktopWorkspacePhase": "HOLD_PENDING_RETEST",
-  "candidateDefault": "NOT_APPROVED",
+  "desktopWorkspacePhase": "REJECTED_1440_STRICT_RGB_32_PIXELS_10_OF_10",
+  "candidateDefault": "NOT_APPROVED_ALL_ROUTES_REMAIN_EXPERIMENTAL",
   "originalMotion": "HOLD",
   "rendererAttribution": "HOLD",
   "deployment": "NOT_RUN",
-  "scope": "60 local fresh contexts paired with retained original trial 1 screenshots; not 60 new original loads. Footer 10 new local contexts with 70 records; causal finding limited to sampled chromium DPR1 320px."
+  "scope": "60 local fresh contexts paired with retained original trial 1 screenshots; not 60 new original loads. Footer 10 new local contexts with 70 records; causal finding limited to sampled chromium DPR1 320px.",
+  "tabletWorkspace": "PASS_SAMPLED_768_DPR1_FIXED_REFERENCE_20_OF_20_ACROSS_TWO_RUNS_NO_ROUTE_PROMOTION",
+  "phaseRetest": {
+    "runId": 49507647108,
+    "codeCommit": "d880d98a45ff2ce2ccd14291c0e4e2681c720223",
+    "jobs": [
+      {
+        "name": "v71-variants (v71-workspace-phase)",
+        "id": 152413847282,
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "build",
+        "id": 152413847931,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 16863092302,
+        "name": "v71-workspace-phase",
+        "bytes": 5836814,
+        "expired": false
+      }
+    ],
+    "summary": {
+      "variant": "v71-workspace-phase",
+      "checks": 320,
+      "passed": 310,
+      "failed": [
+        {
+          "name": "1440/reduce/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/5 Examples",
+          "status": "FAIL"
+        }
+      ],
+      "pairs": 20,
+      "regions": 200,
+      "measured": 200,
+      "groups": [
+        {
+          "viewport": 768,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.11774136562512098,
+          "fullCandidate": 0.08379168298586005,
+          "fullBetter": 5,
+          "regionV6": 0.10886863425925926,
+          "regionCandidate": 0.09470810893801965,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        },
+        {
+          "viewport": 768,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.1254461779339451,
+          "fullCandidate": 0.09335347498393187,
+          "fullBetter": 5,
+          "regionV6": 0.365858843537415,
+          "regionCandidate": 0.35820873488284205,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        },
+        {
+          "viewport": 1440,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.18433089090730695,
+          "fullCandidate": 0.16538115488571598,
+          "fullBetter": 5,
+          "regionV6": 0.19027152152152152,
+          "regionCandidate": 0.17911572286572286,
+          "regionBetter": 5,
+          "coverage": 0.9987146529562982,
+          "v6Height": 7927,
+          "candidateHeight": 7404,
+          "originalHeight": 7564
+        },
+        {
+          "viewport": 1440,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.1847999278135206,
+          "fullCandidate": 0.16514043128268405,
+          "fullBetter": 5,
+          "regionV6": 0.3498650436150436,
+          "regionCandidate": 0.3441414628914629,
+          "regionBetter": 5,
+          "coverage": 0.9987146529562982,
+          "v6Height": 7927,
+          "candidateHeight": 7404,
+          "originalHeight": 7564
+        }
+      ],
+      "errors": []
+    }
+  },
+  "finalStatus": "LABORATORY_COMPLETE_PARTIAL_ACCEPTANCE_NO_CANDIDATE_PROMOTION"
 }

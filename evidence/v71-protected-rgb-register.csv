@@ -1,0 +1,17 @@
+variant,viewport,mode,protected_checks,exact_rgb_pass,failed_region,differing_pixels_per_trial
+v71-workspace,768,reduce,45,45,,0
+v71-workspace,768,no-preference,45,45,,0
+v71-workspace,1440,reduce,45,40,Examples,3733
+v71-workspace,1440,no-preference,45,40,Examples,3733
+v71-mobile-workspace,320,reduce,45,40,Examples,2277
+v71-mobile-workspace,320,no-preference,45,40,Examples,2277
+v71-mobile-workspace,390,reduce,45,40,Examples,36
+v71-mobile-workspace,390,no-preference,45,40,Examples,36
+v71-mobile-examples,320,reduce,45,45,,0
+v71-mobile-examples,320,no-preference,45,45,,0
+v71-mobile-examples,390,reduce,45,45,,0
+v71-mobile-examples,390,no-preference,45,45,,0
+v71-workspace-phase,768,reduce,45,45,,0
+v71-workspace-phase,768,no-preference,45,45,,0
+v71-workspace-phase,1440,reduce,45,40,Examples,32
+v71-workspace-phase,1440,no-preference,45,40,Examples,32
