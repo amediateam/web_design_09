@@ -1,8 +1,8 @@
-export function assetRefs(html,base){
+export function assetRefs(html,base,allowedOrigins=[new URL(base).origin]){
   const refs=new Set();
   for(const tag of html.matchAll(/<(?:script|link)\b[^>]*>/gi)){
     for(const a of tag[0].matchAll(/\b(?:src|href)\s*=\s*["']([^"']+)["']/gi)){
-      try{const u=new URL(a[1].replaceAll('&amp;','&'),base);if(u.origin===new URL(base).origin&&/\.(?:m?js|css)$/i.test(u.pathname))refs.add(u.href)}catch{}
+      try{const u=new URL(a[1].replaceAll('&amp;','&'),base);if(allowedOrigins.includes(u.origin)&&/\.(?:m?js|css)$/i.test(u.pathname))refs.add(u.href)}catch{}
     }
   }return [...refs];
 }
@@ -16,3 +16,12 @@ export function mapSummary(raw){
   try{const m=JSON.parse(raw);if(m.version!==3||(!Array.isArray(m.sources)&&!Array.isArray(m.sections)))return {valid:false};return {valid:true,sources:m.sources?.length??null,embedded:m.sourcesContent?.filter(s=>typeof s==='string').length??null,indexed:Array.isArray(m.sections)}}catch{return {valid:false}}
 }
 export function frameworkSignals(html){return {nextAssets:html.includes('/_next/'),nextData:html.includes('__NEXT_DATA__'),nextFlight:html.includes('self.__next_f'),viteMarker:html.includes('__vitePreload')||html.includes('/@vite/client')}}
+
+export function assetHostInventory(html,base){
+ const counts={};
+ for(const tag of html.matchAll(/<(?:script|link)\b[^>]*>/gi)){
+  for(const a of tag[0].matchAll(/\b(?:src|href)\s*=\s*["']([^"']+)["']/gi)){
+   try{const u=new URL(a[1].replaceAll('&amp;','&'),base);if(/^https?:$/.test(u.protocol)&&/\.(?:m?js|css)$/i.test(u.pathname))counts[u.origin]=(counts[u.origin]||0)+1}catch{}
+  }
+ }return counts;
+}

@@ -17,3 +17,6 @@ npm run audit writes .audit/production.json. Script inspects only same-origin di
 See evidence/module-map.csv. These are observed UI sections, **not** JS module IDs.
 ## Next gate
 Inspect CI artifact; if raw authorized assets become available, build a real dependency graph and map source paths. Compare original browser at matched viewport before declaring parity.
+
+## First measured CI run (immutable baseline)
+Run 49489102009, commit b9d9d134709965279ea7b14f87be1e31a7f3d82a: build and evidence jobs succeeded; 7/7 tests, TypeScript and Vite build passed. Build output: entry 193.69 kB (gzip 61.17), dashboard 1.47 kB (gzip 0.75), CSS 4.41 kB (gzip 1.61). Evidence: HTTP 200, 1 resource, 0 same-origin map candidates, 0 valid maps. Artifact 16854831451. This proves no source map absence outside the initial bounded scan. Follow-up audit permits explicitly referenced WorkOS CDN https://dotcom.workos.com and records asset host inventory; no other origins fetched. CI of follow-up must be checked separately.

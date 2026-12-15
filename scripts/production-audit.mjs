@@ -1,6 +1,6 @@
 import { mkdir,writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
-import { assetRefs,mapRef,mapSummary,frameworkSignals } from './audit-core.mjs';
+import { assetRefs,mapRef,mapSummary,frameworkSignals,assetHostInventory } from './audit-core.mjs';
 const target='https://workos.com/atlas?ref=onepagelove';
 const report={target,recordedAt:new Date().toISOString(),resources:[],edges:[],maps:[],holds:[]};
 const maxBytes=8*1024*1024;
@@ -22,7 +22,8 @@ try{
  const page=await get(target);report.resources.push(metadata(page));
  if(page.body&&page.contentType?.includes('html')){
    report.signals=frameworkSignals(page.body);
-   const refs=assetRefs(page.body,target);
+   report.assetHosts=assetHostInventory(page.body,target);
+   const refs=assetRefs(page.body,target,['https://workos.com','https://dotcom.workos.com']);
    report.discoveredAssets=refs.length;
    if(refs.length>24)report.holds.push('Asset limit: only first 24 direct references inspected');
    for(const url of refs.slice(0,24)){
@@ -43,5 +44,5 @@ try{
 }finally{
  await mkdir('.audit',{recursive:true});
  await writeFile('.audit/production.json',JSON.stringify(report,null,2)+'\n');
- console.log(JSON.stringify({resources:report.resources.length,maps:report.maps.length,validMaps:report.maps.filter(m=>m.valid).length,holds:report.holds,firstStatus:report.resources[0]?.status}));
+ console.log(JSON.stringify({resources:report.resources.length,maps:report.maps.length,validMaps:report.maps.filter(m=>m.valid).length,holds:report.holds,firstStatus:report.resources[0]?.status,htmlBytes:report.resources[0]?.bytes,htmlHash:report.resources[0]?.sha256,signals:report.signals,assetHosts:report.assetHosts,discoveredAssets:report.discoveredAssets,resourceSummary:report.resources.map(r=>({url:r.url,status:r.status,bytes:r.bytes,sha256:r.sha256})),mapSummary:report.maps}));
 }
