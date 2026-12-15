@@ -1,0 +1,13 @@
+mode,kind,n,exact_rgb,max_channel,pixelmatch,stable,baseline_y,candidate_y
+reduce,baseline,5,38,1,0,5,6588.625,5829.625
+reduce,integer-plus-one,5,39,1,0,5,6588.625,5830.625
+reduce,integer-plus-two,5,50,2,0,5,6588.625,5831.625
+reduce,same-document-y,5,0,0,0,5,6588.625,6588.625
+reduce,same-y-plus-one,5,4,1,0,5,6588.625,6589.625
+reduce,reset,5,38,1,0,5,6588.625,5829.625
+no-preference,baseline,5,38,1,0,5,6588.625,5829.625
+no-preference,integer-plus-one,5,39,1,0,5,6588.625,5830.625
+no-preference,integer-plus-two,5,50,2,0,5,6588.625,5831.625
+no-preference,same-document-y,5,0,0,0,5,6588.625,6588.625
+no-preference,same-y-plus-one,5,4,1,0,5,6588.625,6589.625
+no-preference,reset,5,38,1,0,5,6588.625,5829.625

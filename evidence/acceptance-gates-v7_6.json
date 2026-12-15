@@ -3,9 +3,9 @@
   "history": "PASS_4_KEY_ARCHIVES",
   "static": "ACCEPTED_SAMPLED_OPT_IN_320x720_DPR1_190_OF_190",
   "fallback": "PASS_80_FULL_PAGE_RGB_10_RESIZE",
-  "reveal": "REJECTED_FIRST_ATTEMPT_125_OF_145_STATIC_RGB_650",
+  "reveal": "ACCEPTED_SAMPLED_OPT_IN_320x720_DPR1_145_OF_145_AND_190_OF_190",
   "residual": "PASS_DIAGNOSTIC_ABSOLUTE_DOCUMENT_Y_DEPENDENCE_60_RECORDS_NOT_PRODUCTION_FIX",
-  "tablet": "PASS_160_OF_160_5_UNPACKED_FILES_IDENTICAL",
+  "tablet": "PRESERVED_160_OF_160_5_UNPACKED_FILES_IDENTICAL_FIRST_V76_BUILD; SOURCE_AND_SCOPED_CSS_UNCHANGED_IN_REVEAL",
   "default": "UNCHANGED",
   "deployment": "NOT_RUN",
   "firstRun": {
@@ -49,6 +49,50 @@
     "codeCommit": "65babce6221611235ae82e3abdbbd9d275268a41",
     "artifact": 16871224281
   },
-  "revealOriginal": "PASS_190_OF_190_FIRST_ATTEMPT",
-  "revealColorRetest": "HOLD_PENDING_CI"
+  "revealOriginal": "PASS_190_OF_190_FINAL",
+  "revealColorRetest": "PASS_ZERO_RGB_10_VIEWPORT_10_FULL_PAGE",
+  "localTerminal": "PASS_10_OF_10_COMPUTED_AND_NEUTRAL",
+  "revealOriginalMotionParity": "HOLD_ORIGINAL_TARGET_MAPPING_AND_INTERMEDIATE_PIXEL_PARITY_NOT_PROVEN",
+  "revealFallback": "PASS_15_FULL_PAGE_RGB_5_RUNTIME_REDUCE_5_RESIZE",
+  "mobile390": "HOLD_36_COMMON_CROP_38_FULL_LOCAL_CROP",
+  "finalRun": {
+    "id": 49529952035,
+    "codeCommit": "2d84a80a66225879e1ef0e01c4109c9251e0572e",
+    "jobs": [
+      {
+        "name": "build",
+        "id": 152491336446,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v76-reveal-acceptance",
+        "id": 152491336766,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v76-reveal",
+        "id": 152491337043,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 16874240021,
+        "name": "v76-reveal-acceptance",
+        "bytes": 4462820,
+        "expired": false
+      },
+      {
+        "id": 16873122093,
+        "name": "v76-reveal",
+        "bytes": 2688648,
+        "expired": false
+      }
+    ]
+  },
+  "independentVerification": "PASS_12_FULL_PAGE_PIXELMATCH_12_PHASE_TRIPLES_12_RESIDUAL_RGB_PAIRS_6_REVEAL_LOCAL_RGB_PAIRS",
+  "finalStatus": "COMPLETE_SAMPLED_STATIC_AND_REVEAL_320_ACCEPTED_390_HOLD_NO_DEFAULT_PROMOTION"
 }

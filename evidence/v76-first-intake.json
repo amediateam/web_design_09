@@ -38,6 +38,15 @@
     "artifact": 16871917192,
     "rows": 80,
     "pass": 80,
-    "resize": "HARNESS_FAILURE_FINAL_VIEWPORT_WRONG"
+    "resize": "HARNESS_FAILURE_FINAL_VIEWPORT_WRONG",
+    "sha256": "502607202a64f8deef7b3a1709fb3cc5bcf36ef3bca118b24ea04dd31f1acd48",
+    "crc": "PASS"
+  },
+  "resize": {
+    "artifact": 16871224281,
+    "sha256": "9bfbf96a88ed5b0e587c2c0c7d863d2c6475754e3de74d3e5304455dbaf07c5e",
+    "crc": "PASS",
+    "rows": 10,
+    "passed": 10
   }
 }

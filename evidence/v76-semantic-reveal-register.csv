@@ -1,0 +1,5 @@
+target,property,count,duration_ms,delay_ms,easing
+SPAN,opacity,36,200,300..2550 step 2250/35,"cubic-bezier(0.33, 1, 0.68, 1)"
+SPAN,clipPath,5,1850,300|450|600|750|900,"cubic-bezier(0.4, 0, 0.2, 1)"
+DIV,opacity,2,800,0|80,"cubic-bezier(0.16, 1, 0.3, 1)"
+DIV,translate,2,800,0|80,"cubic-bezier(0.16, 1, 0.3, 1)"

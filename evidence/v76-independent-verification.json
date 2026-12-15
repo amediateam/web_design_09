@@ -1,0 +1,77 @@
+{
+  "historical": [
+    {
+      "id": 16869622262,
+      "sha256": "4c9ebdb1510e67cce393e905789cb2f83b521cb52b79d888ab677cfc77d35c6f",
+      "crc": "PASS",
+      "matchesV75": true
+    },
+    {
+      "id": 16869444692,
+      "sha256": "131a71094bbb9eeb3162d25a5f273da254d198226ec82883f6e0666231b14a8b",
+      "crc": "PASS",
+      "matchesV75": true
+    },
+    {
+      "id": 16870268718,
+      "sha256": "bbe7b2f27b61da2296cdd58a7716cd2e6446df11709fba1bca9b960db9d13250",
+      "crc": "PASS",
+      "matchesV75": true
+    },
+    {
+      "id": 16869054387,
+      "sha256": "0a78339f5130f3f42d6faa470963c6b092c57aad5502b74fe28e685b12f98698",
+      "crc": "PASS",
+      "matchesV75": true
+    }
+  ],
+  "final": [
+    {
+      "id": 16874240021,
+      "sha256": "cb6f77e48d5a977da84495292054f3f82588e39fd74e38b738ffd5a5b0652bb2",
+      "crc": "PASS",
+      "entries": 19,
+      "reportBytes": 125805
+    },
+    {
+      "id": 16873122093,
+      "sha256": "b843abe746fca6b6758474207278a4a4f1645eae049d264b9f1f27bbd6380157",
+      "crc": "PASS",
+      "entries": 9,
+      "reportBytes": 138328
+    }
+  ],
+  "counts": {
+    "fullPageOverlap": 12,
+    "phaseTriples": 12,
+    "residualRGBPairs": 12,
+    "revealLocalRGBPairs": 4,
+    "firstRevealLocalViewportPairs": 2,
+    "firstRevealLocalFullPairs": 0
+  },
+  "scope": "Independent Python YIQ/anti-alias recount of retained first-trial overlap and common-phase crops from three original acceptance runs. 12 residual pairs exact RGB and max channel. Final four local reveal retained pairs exact RGB zero; first reveal two viewport pairs independently confirm 650. CI additionally records full-page 650 first attempt, zero final in all ten contexts. No independent all-trial PNG recount.",
+  "allMeasuredRecountsMatch": true,
+  "finalLocalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "finalLocalSizes": [
+    [
+      320,
+      720
+    ],
+    [
+      320,
+      8583
+    ]
+  ],
+  "finalNormalPropertyCounts": [
+    36,
+    5,
+    2,
+    2
+  ],
+  "finalReducedTracks": 0
+}
