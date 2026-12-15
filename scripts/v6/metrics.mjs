@@ -1,0 +1,4 @@
+import {PNG} from 'pngjs';import pixelmatch from 'pixelmatch';
+export function fullPageDiff(a,b){if(a.width!==b.width)return {status:'WIDTH_HOLD'};const h=Math.min(a.height,b.height),w=a.width;const x=new PNG({width:w,height:h}),y=new PNG({width:w,height:h});PNG.bitblt(a,x,0,0,w,h,0,0);PNG.bitblt(b,y,0,0,w,h,0,0);const overlapPixels=pixelmatch(x.data,y.data,null,w,h,{threshold:.1}),extraPixels=Math.abs(a.height-b.height)*w,total=Math.max(a.height,b.height)*w;return {status:'MEASURED',overlapPixels,extraPixels,total,ratio:(overlapPixels+extraPixels)/total,coverageOriginal:h/a.height,coverageLocal:h/b.height};}
+export function sameBox(a,b,tol=.5){return !!a&&!!b&&['x','y','w','h'].every(k=>Number.isFinite(a[k])&&Number.isFinite(b[k])&&Math.abs(a[k]-b[k])<=tol)}
+export function combineBoxes(a,b){if(!a||!b)return null;const x=Math.min(a.x,b.x),y=Math.min(a.y,b.y);return {x,y,w:Math.max(a.x+a.w,b.x+b.w)-x,h:Math.max(a.y+a.h,b.y+b.h)-y}}

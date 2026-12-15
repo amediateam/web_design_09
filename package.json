@@ -1,6 +1,6 @@
 {
   "name": "atlas-recovery-lab",
-  "version": "5.0.0",
+  "version": "6.0.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,7 +16,9 @@
     "audit:v4": "node scripts/run-v4.mjs",
     "test:browser:v4": "node scripts/browser-v4.mjs",
     "test:browser:v5": "node scripts/browser-v5.mjs",
-    "test:browser:v5:final": "node scripts/browser-v5-final.mjs"
+    "test:browser:v5:final": "node scripts/browser-v5-final.mjs",
+    "test:browser:v6": "node scripts/browser-v6.mjs",
+    "audit:hero:v6": "node scripts/hero-lifecycle-v6.mjs"
   },
   "dependencies": {
     "react": "19.1.0",

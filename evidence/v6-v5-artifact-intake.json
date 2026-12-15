@@ -1,0 +1,68 @@
+{
+  "run": 49496863332,
+  "artifact": 16858381510,
+  "bytes": 2549221,
+  "sha256": "0467e83b3bdaba679974c985785239f791c5a06d3344473af945fd82ac891588",
+  "crc": "PASS_ALL_ENTRIES",
+  "entries": 17,
+  "reportBytes": 413100,
+  "checks": 132,
+  "pairs": 20,
+  "regions": {
+    "total": 660,
+    "measured": 135,
+    "geometryShiftHold": 495,
+    "unmappedHold": 30
+  },
+  "profiles": 80,
+  "motion": 40,
+  "heroSurfaces": "SECTION with P and empty DIV in all 20 mobile original phase samples; no canvas, video, iframe, shadow, image/mask or pseudo content observed",
+  "originalSectionHeights": {
+    "320": [
+      1676.140625,
+      1131.546875,
+      1634.828125,
+      879.84375,
+      732.03125,
+      542.09375,
+      1023
+    ],
+    "390": [
+      1494.359375,
+      1022.609375,
+      1607.828125,
+      818.296875,
+      678.03125,
+      515.09375,
+      1023
+    ],
+    "768": [
+      1671.59375,
+      1143.984375,
+      1693.5,
+      883.234375,
+      801.46875,
+      724.53125,
+      630
+    ],
+    "1440": [
+      1106.28125,
+      792.6875,
+      1482.96875,
+      778,
+      976.8125,
+      741.8125,
+      590
+    ]
+  },
+  "heightOrder": [
+    "Platform",
+    "Workflow",
+    "Security+Integrations",
+    "Workspace",
+    "Examples",
+    "Closing",
+    "Footer"
+  ],
+  "note": "Section heights from V4 archive, confirmed for mapped regions in corrected V5. Combined groups, not separate overlapping anchors. Heights are sampled layout targets, not exact component reconstruction."
+}

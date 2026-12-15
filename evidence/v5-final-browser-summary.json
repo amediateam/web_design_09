@@ -1,0 +1,2253 @@
+{
+  "checks": 132,
+  "passed": 132,
+  "failed": [],
+  "pairs": [
+    {
+      "viewport": 390,
+      "trial": 1,
+      "v2": 0.4103171709806781,
+      "v3": 0.432345971563981,
+      "v5": 0.12675294689512698
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "v2": 0.4103171709806781,
+      "v3": 0.432345971563981,
+      "v5": 0.12675294689512698
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "v2": 0.42664661562765827,
+      "v3": 0.4306264430672014,
+      "v5": 0.12797423745291045
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "v2": 0.42664661562765827,
+      "v3": 0.4306264430672014,
+      "v5": 0.12797423745291045
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "v2": 0.42664661562765827,
+      "v3": 0.4306264430672014,
+      "v5": 0.12797423745291045
+    },
+    {
+      "viewport": 320,
+      "trial": 1,
+      "v2": 0.46532986111111113,
+      "v3": 0.4072135416666667,
+      "v5": 0.17485677083333334
+    },
+    {
+      "viewport": 320,
+      "trial": 2,
+      "v2": 0.46532986111111113,
+      "v3": 0.4072135416666667,
+      "v5": 0.17485677083333334
+    },
+    {
+      "viewport": 320,
+      "trial": 3,
+      "v2": 0.46532986111111113,
+      "v3": 0.4072135416666667,
+      "v5": 0.17485677083333334
+    },
+    {
+      "viewport": 320,
+      "trial": 4,
+      "v2": 0.4891579861111111,
+      "v3": 0.41455729166666666,
+      "v5": 0.16202256944444443
+    },
+    {
+      "viewport": 320,
+      "trial": 5,
+      "v2": 0.4650434027777778,
+      "v3": 0.40694444444444444,
+      "v5": 0.1752734375
+    },
+    {
+      "viewport": 768,
+      "trial": 1,
+      "v2": 0.30170313517252606,
+      "v3": 0.23489507039388022,
+      "v5": 0.11249415079752605
+    },
+    {
+      "viewport": 768,
+      "trial": 2,
+      "v2": 0.26931126912434894,
+      "v3": 0.24421310424804688,
+      "v5": 0.1123822530110677
+    },
+    {
+      "viewport": 768,
+      "trial": 3,
+      "v2": 0.26931126912434894,
+      "v3": 0.24421310424804688,
+      "v5": 0.1123822530110677
+    },
+    {
+      "viewport": 768,
+      "trial": 4,
+      "v2": 0.26931126912434894,
+      "v3": 0.24421310424804688,
+      "v5": 0.1123822530110677
+    },
+    {
+      "viewport": 768,
+      "trial": 5,
+      "v2": 0.30170313517252606,
+      "v3": 0.23489507039388022,
+      "v5": 0.11249415079752605
+    },
+    {
+      "viewport": 1440,
+      "trial": 1,
+      "v2": 0.34571064814814817,
+      "v3": 0.3354421296296296,
+      "v5": 0.047498456790123454
+    },
+    {
+      "viewport": 1440,
+      "trial": 2,
+      "v2": 0.21403086419753087,
+      "v3": 0.21046527777777777,
+      "v5": 0.0990054012345679
+    },
+    {
+      "viewport": 1440,
+      "trial": 3,
+      "v2": 0.34571064814814817,
+      "v3": 0.3354421296296296,
+      "v5": 0.047498456790123454
+    },
+    {
+      "viewport": 1440,
+      "trial": 4,
+      "v2": 0.21403086419753087,
+      "v3": 0.21046527777777777,
+      "v5": 0.0990054012345679
+    },
+    {
+      "viewport": 1440,
+      "trial": 5,
+      "v2": 0.34571064814814817,
+      "v3": 0.3354421296296296,
+      "v5": 0.047498456790123454
+    }
+  ],
+  "aggregates": [
+    {
+      "viewport": 390,
+      "n": 5,
+      "v2": 0.42011483776886627,
+      "v3": 0.4313142544659132,
+      "v5": 0.12748572122979707,
+      "betterV2": 5,
+      "betterV3": 5
+    },
+    {
+      "viewport": 320,
+      "n": 5,
+      "v2": 0.47003819444444445,
+      "v3": 0.40862847222222226,
+      "v5": 0.1723732638888889,
+      "betterV2": 5,
+      "betterV3": 5
+    },
+    {
+      "viewport": 768,
+      "n": 5,
+      "v2": 0.2822680155436198,
+      "v3": 0.2404858907063802,
+      "v5": 0.11242701212565102,
+      "betterV2": 5,
+      "betterV3": 5
+    },
+    {
+      "viewport": 1440,
+      "n": 5,
+      "v2": 0.29303873456790125,
+      "v3": 0.2854513888888889,
+      "v5": 0.06810123456790122,
+      "betterV2": 5,
+      "betterV3": 5
+    }
+  ],
+  "regional": [
+    {
+      "region": "Header",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.046446886446886444,
+      "meanCoverage": 1
+    },
+    {
+      "region": "Hero Typography",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.11807621476129763,
+      "meanCoverage": 0.9999136814846785
+    },
+    {
+      "region": "Hero Visualization",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.14973894126178391,
+      "meanCoverage": 0.9975472743096765
+    },
+    {
+      "region": "Platform",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.07279588590032927,
+      "meanCoverage": 0.46377818725919395
+    },
+    {
+      "region": "Workflow",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.06642820428558187,
+      "meanCoverage": 0.5951441624520605
+    },
+    {
+      "region": "Security",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.9017022130312664,
+      "meanCoverage": 0.41334945039282217
+    },
+    {
+      "region": "Integrations",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.8339573675660684,
+      "meanCoverage": 0.1610007527773147
+    },
+    {
+      "region": "Dashboard",
+      "measured": 0,
+      "hold": 20,
+      "meanDiff": null,
+      "meanCoverage": null
+    },
+    {
+      "region": "Conversation Mockup",
+      "measured": 0,
+      "hold": 20,
+      "meanDiff": null,
+      "meanCoverage": null
+    },
+    {
+      "region": "Examples",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.06897832204187056,
+      "meanCoverage": 0.9165525660524969
+    },
+    {
+      "region": "Footer",
+      "measured": 5,
+      "hold": 15,
+      "meanDiff": 0.07955416803592946,
+      "meanCoverage": 0.09152567862245281
+    }
+  ],
+  "regionRecords": 660,
+  "measuredRegions": 135,
+  "profiles": 80,
+  "originalMotion": 20,
+  "originalTracks": 0,
+  "originalNodes": 40,
+  "localMotion": 20,
+  "holds": [
+    {
+      "w": 320,
+      "trial": 1,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 320,
+      "trial": 2,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 320,
+      "trial": 3,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 320,
+      "trial": 4,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 320,
+      "trial": 5,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 768,
+      "trial": 1,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 768,
+      "trial": 2,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 768,
+      "trial": 3,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 768,
+      "trial": 4,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 768,
+      "trial": 5,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 1440,
+      "trial": 1,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 1440,
+      "trial": 2,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 1440,
+      "trial": 3,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 1440,
+      "trial": 4,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    },
+    {
+      "w": 1440,
+      "trial": 5,
+      "status": "REGION_GEOMETRY_SHIFT_HOLD"
+    }
+  ],
+  "errors": [],
+  "mapping": [
+    {
+      "viewport": 390,
+      "trial": 1,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 320,
+      "trial": 1,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 320,
+      "trial": 2,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 320,
+      "trial": 3,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 320,
+      "trial": 4,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 320,
+      "trial": 5,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "OVERLAPPING_HOLD"
+        }
+      }
+    },
+    {
+      "viewport": 768,
+      "trial": 1,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 768,
+      "trial": 2,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 768,
+      "trial": 3,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 768,
+      "trial": 4,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 768,
+      "trial": 5,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 1440,
+      "trial": 1,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 1440,
+      "trial": 2,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 1440,
+      "trial": 3,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 1440,
+      "trial": 4,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    },
+    {
+      "viewport": 1440,
+      "trial": 5,
+      "mapping": {
+        "Platform": {
+          "matches": 1,
+          "ordinal": 1
+        },
+        "Workflow": {
+          "matches": 1,
+          "ordinal": 2
+        },
+        "Security": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Integrations": {
+          "matches": 1,
+          "ordinal": 3
+        },
+        "Examples": {
+          "matches": 1,
+          "ordinal": 5
+        },
+        "Dashboard": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        },
+        "Conversation Mockup": {
+          "anchorA": 1,
+          "anchorB": 1,
+          "visibleA": 1,
+          "visibleB": 1,
+          "candidates": 1,
+          "tag": "DIV",
+          "section": 4,
+          "reason": "UNIQUE_VISIBLE_COMMON_ANCESTOR"
+        }
+      }
+    }
+  ],
+  "surfaceSamples": [
+    {
+      "viewport": 390,
+      "trial": 1,
+      "phase": "initial",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 1,
+      "phase": "pointer",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 1,
+      "phase": "scroll",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 1,
+      "phase": "return",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "phase": "initial",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "phase": "pointer",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "phase": "scroll",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "phase": "return",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "phase": "initial",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "phase": "pointer",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "phase": "scroll",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "phase": "return",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "phase": "initial",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "phase": "pointer",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "phase": "scroll",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "phase": "return",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "phase": "initial",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "phase": "pointer",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "phase": "scroll",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "phase": "return",
+      "surfaces": [
+        {
+          "tag": "SECTION",
+          "children": 2,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "P",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        },
+        {
+          "tag": "DIV",
+          "children": 0,
+          "backgroundImage": false,
+          "maskImage": false,
+          "beforeContent": "none",
+          "afterContent": "none",
+          "beforeBackground": false,
+          "afterBackground": false,
+          "canvas": 0,
+          "video": 0,
+          "iframe": 0,
+          "shadow": false
+        }
+      ]
+    }
+  ]
+}
