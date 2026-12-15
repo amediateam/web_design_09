@@ -1,0 +1,744 @@
+{
+  "run": 49507052574,
+  "codeCommit": "7e5109d9420a6bc78e1aaa36ba99d5df5907dc12",
+  "jobs": [
+    {
+      "name": "build",
+      "id": 152411778706,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v71-variants (v71-mobile-workspace)",
+      "id": 152411779240,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "v71-variants (v71-workspace)",
+      "id": 152411779292,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "v71-variants (v71-mobile-examples)",
+      "id": 152411779308,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "v71-footer",
+      "id": 152411779464,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16863006559,
+      "name": "v71-mobile-workspace",
+      "bytes": 4452931,
+      "expired": false,
+      "sha256": "72c4b5af11bf1c446b2567ccfec19e9a0f4d423aa6cd6598ede46509e76b7867",
+      "entries": 9,
+      "reportBytes": 208954,
+      "crc": "PASS_ALL_ENTRIES"
+    },
+    {
+      "id": 16862932049,
+      "name": "v71-workspace",
+      "bytes": 5837033,
+      "expired": false,
+      "sha256": "6ca9d91db7689bd5f51edc980e98b17898599e98727725e1141a5e8af50674ea",
+      "entries": 9,
+      "reportBytes": 209912,
+      "crc": "PASS_ALL_ENTRIES"
+    },
+    {
+      "id": 16861963265,
+      "name": "v71-footer",
+      "bytes": 202155,
+      "expired": false,
+      "sha256": "af51ee86f17761d1a3d9d737111036b5867e041a739f4f504373bb3bf4813ad6",
+      "entries": 7,
+      "reportBytes": 19357,
+      "crc": "PASS_ALL_ENTRIES"
+    },
+    {
+      "id": 16861754943,
+      "name": "v71-mobile-examples",
+      "bytes": 4528940,
+      "expired": false,
+      "sha256": "e438f0bc3c49752778ba3edc70a8c3278803801d36780823ad85517cb376923c",
+      "entries": 9,
+      "reportBytes": 202583,
+      "crc": "PASS_ALL_ENTRIES"
+    }
+  ],
+  "summaries": {
+    "v71-mobile-workspace": {
+      "variant": "v71-mobile-workspace",
+      "checks": 340,
+      "passed": 310,
+      "failed": [
+        {
+          "name": "320/reduce/1 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/2 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/3 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/4 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/5 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/1 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/2 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/3 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/4 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/5 Workspace",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/5 Examples",
+          "status": "FAIL"
+        }
+      ],
+      "pairs": 20,
+      "regions": 200,
+      "measured": 200,
+      "groups": [
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.21732128540887227,
+          "fullCandidate": 0.1489276246795619,
+          "fullBetter": 5,
+          "regionV6": 0.14801265642775882,
+          "regionCandidate": 0.25626777588168376,
+          "regionBetter": 0,
+          "coverage": 0.9990410229088973,
+          "v6Height": 9355,
+          "candidateHeight": 8582,
+          "originalHeight": 8354
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.2107599545697488,
+          "fullCandidate": 0.11088797774411559,
+          "fullBetter": 5,
+          "regionV6": 0.3687108930602958,
+          "regionCandidate": 0.14707053469852105,
+          "regionBetter": 5,
+          "coverage": 0.9990410229088973,
+          "v6Height": 9355,
+          "candidateHeight": 8582,
+          "originalHeight": 8354
+        },
+        {
+          "viewport": 390,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.2170898542826814,
+          "fullCandidate": 0.1526648196698958,
+          "fullBetter": 5,
+          "regionV6": 0.13134984150896023,
+          "regionCandidate": 0.23719674857985754,
+          "regionBetter": 0,
+          "coverage": 0.9984151534246053,
+          "v6Height": 9034,
+          "candidateHeight": 8274,
+          "originalHeight": 8003
+        },
+        {
+          "viewport": 390,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.22160044958362426,
+          "fullCandidate": 0.13174727134117997,
+          "fullBetter": 5,
+          "regionV6": 0.35907165050371903,
+          "regionCandidate": 0.14974735586730692,
+          "regionBetter": 5,
+          "coverage": 0.9984151534246053,
+          "v6Height": 9034,
+          "candidateHeight": 8274,
+          "originalHeight": 8003
+        }
+      ],
+      "errors": []
+    },
+    "v71-workspace": {
+      "variant": "v71-workspace",
+      "checks": 320,
+      "passed": 310,
+      "failed": [
+        {
+          "name": "1440/reduce/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/reduce/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "1440/no-preference/5 Examples",
+          "status": "FAIL"
+        }
+      ],
+      "pairs": 20,
+      "regions": 200,
+      "measured": 200,
+      "groups": [
+        {
+          "viewport": 768,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.11774136562512098,
+          "fullCandidate": 0.08379168298586005,
+          "fullBetter": 5,
+          "regionV6": 0.10886863425925926,
+          "regionCandidate": 0.09470810893801965,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        },
+        {
+          "viewport": 768,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.1254461779339451,
+          "fullCandidate": 0.09335347498393187,
+          "fullBetter": 5,
+          "regionV6": 0.365858843537415,
+          "regionCandidate": 0.35820873488284205,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        },
+        {
+          "viewport": 1440,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.18433089090730695,
+          "fullCandidate": 0.16552263279276103,
+          "fullBetter": 5,
+          "regionV6": 0.19027152152152152,
+          "regionCandidate": 0.17911572286572286,
+          "regionBetter": 5,
+          "coverage": 0.9987146529562982,
+          "v6Height": 7927,
+          "candidateHeight": 7403,
+          "originalHeight": 7564
+        },
+        {
+          "viewport": 1440,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.1847999278135206,
+          "fullCandidate": 0.16527263646512722,
+          "fullBetter": 5,
+          "regionV6": 0.3498650436150436,
+          "regionCandidate": 0.3441414628914629,
+          "regionBetter": 5,
+          "coverage": 0.9987146529562982,
+          "v6Height": 7927,
+          "candidateHeight": 7403,
+          "originalHeight": 7564
+        }
+      ],
+      "errors": []
+    },
+    "v71-mobile-examples": {
+      "variant": "v71-mobile-examples",
+      "checks": 260,
+      "passed": 240,
+      "failed": [
+        {
+          "name": "320/reduce/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/reduce/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "320/no-preference/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/reduce/5 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/1 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/2 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/3 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/4 Examples",
+          "status": "FAIL"
+        },
+        {
+          "name": "390/no-preference/5 Examples",
+          "status": "FAIL"
+        }
+      ],
+      "pairs": 20,
+      "regions": 200,
+      "measured": 200,
+      "groups": [
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.21732128540887227,
+          "fullCandidate": 0.19458372201492538,
+          "fullBetter": 5,
+          "regionV6": 0.07296084131326949,
+          "regionCandidate": 0.1187841997264022,
+          "regionBetter": 0,
+          "coverage": 0.9985912486659551,
+          "v6Height": 9355,
+          "candidateHeight": 9112,
+          "originalHeight": 8354
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.2107599545697488,
+          "fullCandidate": 0.18899836753731344,
+          "fullBetter": 5,
+          "regionV6": 0.04945280437756498,
+          "regionCandidate": 0.09282660738714091,
+          "regionBetter": 0,
+          "coverage": 0.9985912486659551,
+          "v6Height": 9355,
+          "candidateHeight": 9112,
+          "originalHeight": 8354
+        },
+        {
+          "viewport": 390,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.2170898542826814,
+          "fullCandidate": 0.19456253003101384,
+          "fullBetter": 5,
+          "regionV6": 0.07550657122296708,
+          "regionCandidate": 0.1244896413286369,
+          "regionBetter": 0,
+          "coverage": 0.9984790524035582,
+          "v6Height": 9034,
+          "candidateHeight": 8805,
+          "originalHeight": 8003
+        },
+        {
+          "viewport": 390,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.22160044958362426,
+          "fullCandidate": 0.19994641739105112,
+          "fullBetter": 5,
+          "regionV6": 0.053645419081165026,
+          "regionCandidate": 0.10183312502367155,
+          "regionBetter": 0,
+          "coverage": 0.9984790524035582,
+          "v6Height": 9034,
+          "candidateHeight": 8805,
+          "originalHeight": 8003
+        }
+      ],
+      "errors": []
+    },
+    "v71-footer": {
+      "rows": 70,
+      "checks": 40,
+      "passed": 40,
+      "failed": [],
+      "groups": [
+        {
+          "mode": "reduce",
+          "kind": "same-v6",
+          "offset": 0.25,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332,
+          "rgb": [
+            12272
+          ],
+          "pixelmatch": [
+            4980
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "same-v6",
+          "offset": 0.5,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332.25,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "same-v6",
+          "offset": 0.75,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332.5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "same-v6",
+          "offset": 1,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332.75,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "same-v6",
+          "offset": 0,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8331.75,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "compound",
+          "offset": 0,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 7317,
+          "rgb": [
+            12272
+          ],
+          "pixelmatch": [
+            4980
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "phase-restored",
+          "offset": 0.75,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 7317.75,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "same-v6",
+          "offset": 0.25,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332,
+          "rgb": [
+            12272
+          ],
+          "pixelmatch": [
+            4980
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "same-v6",
+          "offset": 0.5,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332.25,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "same-v6",
+          "offset": 0.75,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332.5,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "same-v6",
+          "offset": 1,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8332.75,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "same-v6",
+          "offset": 0,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 8331.75,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "compound",
+          "offset": 0,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 7317,
+          "rgb": [
+            12272
+          ],
+          "pixelmatch": [
+            4980
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "phase-restored",
+          "offset": 0.75,
+          "n": 5,
+          "baseY": 8331.75,
+          "testY": 7317.75,
+          "rgb": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ]
+        }
+      ],
+      "errors": []
+    }
+  }
+}

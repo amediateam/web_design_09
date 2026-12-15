@@ -56,5 +56,7 @@
       "changedRGB": 1059829
     }
   ],
-  "scope": "Eight retained original/local groups, two full-page independent pixelmatch-equivalent Python recounts per group. All match CI. Both local backgrounds RGB 255 at x0,y1200. Changed rows only Closing; original/local vertical offset is observed, not isolated causal proof."
+  "scope": "Eight retained original/local groups, two full-page independent pixelmatch-equivalent Python recounts per group. All match CI. Both local backgrounds RGB 255 at x0,y1200. Changed rows only Closing; original/local vertical offset is observed, not isolated causal proof.",
+  "independentEqualCropPNG": 80,
+  "equalCropAllCountersMatch": 80
 }

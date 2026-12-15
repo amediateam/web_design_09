@@ -1,0 +1,15 @@
+mode,kind,offset,n,baseline_y,test_y,exact_rgb_differences,pixelmatch_differences
+reduce,same-v6,0.25,5,8331.75,8332,12272,4980
+reduce,same-v6,0.5,5,8331.75,8332.25,0,0
+reduce,same-v6,0.75,5,8331.75,8332.5,0,0
+reduce,same-v6,1,5,8331.75,8332.75,0,0
+reduce,same-v6,0,5,8331.75,8331.75,0,0
+reduce,compound,0,5,8331.75,7317,12272,4980
+reduce,phase-restored,0.75,5,8331.75,7317.75,0,0
+no-preference,same-v6,0.25,5,8331.75,8332,12272,4980
+no-preference,same-v6,0.5,5,8331.75,8332.25,0,0
+no-preference,same-v6,0.75,5,8331.75,8332.5,0,0
+no-preference,same-v6,1,5,8331.75,8332.75,0,0
+no-preference,same-v6,0,5,8331.75,8331.75,0,0
+no-preference,compound,0,5,8331.75,7317,12272,4980
+no-preference,phase-restored,0.75,5,8331.75,7317.75,0,0

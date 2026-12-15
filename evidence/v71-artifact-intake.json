@@ -1,0 +1,105 @@
+{
+  "artifacts": [
+    {
+      "id": 16863006559,
+      "name": "v71-mobile-workspace",
+      "bytes": 4452931,
+      "expired": false,
+      "sha256": "72c4b5af11bf1c446b2567ccfec19e9a0f4d423aa6cd6598ede46509e76b7867",
+      "entries": 9,
+      "reportBytes": 208954,
+      "crc": "PASS_ALL_ENTRIES"
+    },
+    {
+      "id": 16862932049,
+      "name": "v71-workspace",
+      "bytes": 5837033,
+      "expired": false,
+      "sha256": "6ca9d91db7689bd5f51edc980e98b17898599e98727725e1141a5e8af50674ea",
+      "entries": 9,
+      "reportBytes": 209912,
+      "crc": "PASS_ALL_ENTRIES"
+    },
+    {
+      "id": 16861963265,
+      "name": "v71-footer",
+      "bytes": 202155,
+      "expired": false,
+      "sha256": "af51ee86f17761d1a3d9d737111036b5867e041a739f4f504373bb3bf4813ad6",
+      "entries": 7,
+      "reportBytes": 19357,
+      "crc": "PASS_ALL_ENTRIES"
+    },
+    {
+      "id": 16861754943,
+      "name": "v71-mobile-examples",
+      "bytes": 4528940,
+      "expired": false,
+      "sha256": "e438f0bc3c49752778ba3edc70a8c3278803801d36780823ad85517cb376923c",
+      "entries": 9,
+      "reportBytes": 202583,
+      "crc": "PASS_ALL_ENTRIES"
+    }
+  ],
+  "footerRetainedPNG": [
+    {
+      "mode": "reduce",
+      "baseline": [
+        320,
+        1022
+      ],
+      "compound": [
+        320,
+        1023
+      ],
+      "restored": [
+        320,
+        1022
+      ],
+      "compoundChangedRGB": 12272,
+      "restoredChangedRGB": 0
+    },
+    {
+      "mode": "no-preference",
+      "baseline": [
+        320,
+        1022
+      ],
+      "compound": [
+        320,
+        1023
+      ],
+      "restored": [
+        320,
+        1022
+      ],
+      "compoundChangedRGB": 12272,
+      "restoredChangedRGB": 0
+    }
+  ],
+  "desktopExamples": {
+    "viewport": 1440,
+    "baselineY": 5617.53125,
+    "candidateY": 5093.75,
+    "width": 1440,
+    "height": 977,
+    "localChangedRGB": 3733,
+    "phaseCorrection": 0.78125,
+    "hypothesis": "align fractional phase without altering contents; test only at observed viewport+DPR; no generic offset"
+  },
+  "mobileWorkspaceExamples": [
+    {
+      "w": 320,
+      "v6Y": 6815.375,
+      "candidateY": 6043,
+      "changedRGB": 2277
+    },
+    {
+      "w": 390,
+      "v6Y": 6588.625,
+      "candidateY": 5828.75,
+      "changedRGB": 36
+    }
+  ],
+  "scope": "ZIP CRC and hashes checked, report parsed; retained first-trial samples, footer exact RGB independently recomputed. Variant PNG pixel counter independent verification to be recorded separately."
+}

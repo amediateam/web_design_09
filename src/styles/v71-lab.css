@@ -15,3 +15,6 @@ html[data-geometry^="v71-"] body{background:#fff}
 .v71-example-select{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:16px}
 .v71-example-select button{padding:8px 4px;font-size:12px;border:1px solid #ddd;border-radius:8px;background:white;overflow-wrap:anywhere}
 .v71-example-select button[aria-pressed=true]{background:#222;color:#fff}
+
+/* Controlled sampled phase calibration only, not universal production spacing. */
+@media (width:1440px) and (resolution:1dppx){html[data-geometry="v71-workspace-phase"] .v6-examples{margin-top:.78125px}}
