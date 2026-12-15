@@ -1,12 +1,25 @@
 {
   "baseline": "a98db6fc96fabc2160166c14f650faefe7868f69",
   "history": "PASS_HEAD_AND_WORKFLOW_STATUS",
-  "motion": "HOLD_PENDING_CI",
-  "paint": "HOLD_PENDING_CI",
-  "mobile320": "PRESERVED_RETEST_PENDING",
-  "tablet": "PRESERVED_RETEST_PENDING",
+  "motion": "MEASURED_WALL_PHASE_ONLY_SEMANTIC_PARITY_HOLD",
+  "paint": "HOLD_CORRECTED_NEGATIVE_SHIFT_CI",
+  "mobile320": "HOLD_CLOSING_RETEST",
+  "tablet": "PASS_160_OF_160",
   "mobile390": "HOLD",
   "desktop": "HOLD",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "initialRun": {
+    "id": 49539202560,
+    "build": "43/43",
+    "static": "190/190",
+    "localReveal": "145/145",
+    "tablet": "160/160",
+    "originalReveal": "189/190",
+    "motionRows": 100,
+    "clockPairs": 2025,
+    "paintRows": 120,
+    "negativeShiftsInvalid": 50
+  },
+  "revealRemount": "HOLD_PENDING_CI"
 }
