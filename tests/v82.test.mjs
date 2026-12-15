@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {parseNumeric,cropRGB,interval,predict,trajectory,paths} from '../scripts/v82/oracle.mjs';
+test('nine unique relative paths',()=>assert.equal(new Set(paths).size,9));
+test('parse currency and precision',()=>{assert.deepEqual(parseNumeric('$1,234.50'),{value:1234.5,prefix:'$',suffix:'',decimals:2,grouped:true});assert.equal(parseNumeric('4.0%').suffix,'%');assert.equal(parseNumeric('not a counter'),null)});
+test('regional equality never implies full equality',()=>{const a={width:2,height:1,data:[0,0,0,255,0,0,0,255]},b={...a,data:[0,0,0,255,1,0,0,255]};assert.equal(cropRGB(a,b,[0,0,1,1]).pixels,0);assert.equal(cropRGB(a,b,[0,0,2,1]).pixels,1);assert.equal(cropRGB(a,b,[2,0,1,1]).status,'REGION_HOLD')});
+test('mask interval brackets fixed model',()=>{for(const m of [0,71,119,136,184,255]){const p=predict(m,[13,167,211],'floor255'),q=interval(m,[13,167,211]);assert.ok(p.every((v,i)=>v>=q[i][0]&&v<=q[i][1]))}});
+test('observed trajectory does not invent duration',()=>{assert.equal(trajectory([]).status,'INSUFFICIENT_HOLD');assert.equal(trajectory([{t:0,raw:'0',parsed:parseNumeric('0')},{t:25,raw:'1',parsed:parseNumeric('1')}]).firstChange,25)});
