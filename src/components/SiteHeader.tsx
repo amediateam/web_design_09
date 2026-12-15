@@ -1,0 +1,1 @@
+export function SiteHeader(){return <header className="site-header shell"><a className="wordmark" href="/atlas">Internal app lab <small>Independent demo</small></a><nav aria-label="Page sections"><a href="#platform">Platform</a><a href="#security">Security</a><a href="#examples">Examples</a></nav></header>}

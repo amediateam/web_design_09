@@ -1,0 +1,6 @@
+// TODO: inferred from build — independently written content model, not source-map extraction.
+export const platformGroups=[{title:'Core platform',items:['Repository and deployment','Hosting','Identity and roles','Network policy','Activity records','Preview environments']},{title:'Managed resources',items:['Database','File storage','Secret management','Scheduled tasks','API credentials','AI gateway']}];
+export const workflow=[{title:'Describe',body:'Define an internal tool with a coding agent.'},{title:'Publish',body:'Send changes to a controlled deployment environment.'},{title:'Share',body:'Give coworkers access through existing identity rules.'}];
+export const securityGroups=[{title:'Identity',items:['Single sign-on','Private defaults','Role-based sharing']},{title:'Governance',items:['Approval steps','Configuration controls','Activity history']},{title:'Network',items:['Verified requests','Managed secrets','Outbound policy']}];
+export const integrations=['Slack','Notion','Linear','GitHub','Stripe','Salesforce'];
+export const exampleApps=['Onboarding checklist','Expense overview','Revenue calculator','Contact organizer','Support queue','Office booking','Travel planner','Lead tracker'];

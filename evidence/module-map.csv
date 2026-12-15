@@ -1,0 +1,10 @@
+id,observed_ui,target_file,status
+UI01,Hero,src/features/Hero.tsx,INFERRED
+UI02,Platform,src/features/Platform.tsx,INFERRED
+UI03,Workflow,src/features/Workflow.tsx,INFERRED
+UI04,Security,src/features/Security.tsx,INFERRED
+UI05,Integrations,src/features/Security.tsx,INFERRED
+UI06,Dashboard,src/features/Dashboard.tsx,INFERRED
+UI07,Examples,src/features/Examples.tsx,INFERRED
+UI08,Closing,src/pages/AtlasPage.tsx,INFERRED
+UI09,Footer,src/components/SiteFooter.tsx,INFERRED

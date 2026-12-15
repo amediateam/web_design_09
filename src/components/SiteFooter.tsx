@@ -1,0 +1,1 @@
+export function SiteFooter(){return <footer className="footer shell"><span>Independent reconstruction · not affiliated with WorkOS</span><a href="https://workos.com/atlas" rel="noreferrer">Reference website</a></footer>}
