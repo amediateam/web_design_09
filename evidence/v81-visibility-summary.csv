@@ -1,0 +1,8 @@
+run,phase_ms,kind,stage,attempted,measured,positive_contribution,hold
+49554486448,500,original,immediate,5,0,0,5
+49554486448,500,original,dwell,20,20,0,0
+49554486448,2750,original,dwell,25,25,0,0
+49554486448,500,candidate,immediate,25,25,0,0
+49554486448,2750,candidate,immediate,25,25,0,0
+49555736609,500,original,dwell,25,25,0,0
+49555736609,2750,original,dwell,25,25,0,0

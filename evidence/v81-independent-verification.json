@@ -1,0 +1,92 @@
+{
+  "archives": [
+    {
+      "id": 16887490345,
+      "sha256": "bfcddf4780763e1b5b488093b7c773b59c45d2da04f87d48683c900263c6dab7",
+      "entries": 21,
+      "crc": "PASS"
+    },
+    {
+      "id": 16887330796,
+      "sha256": "a4d5f460f48b778e47cba0d754ee0371d621fcf13c93ad2fe165e96df7ee66ad",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16886410521,
+      "sha256": "800ea77e544b1522b579a0f027af7392c01f42ff4f560a57964e00e209db570d",
+      "entries": 1,
+      "crc": "PASS"
+    },
+    {
+      "id": 16886390893,
+      "sha256": "99d46b3877c2bd81d438f4ebf7044fe4c359464faeacab7c2997b028000da33b",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16886071022,
+      "sha256": "5463d9b381f4f808751f635e124c5e77b51faefa8e5f584e3baba77391d780ee",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16885054593,
+      "sha256": "38f5340e18a7cf04ec693103f41fa6aa238ec93797f809ee49e4eefcb2924fee",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884824605,
+      "sha256": "c6da64c97b09cafa7c9e5e6572f28c546366bc88411c5d26a0c978a1b2975e63",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884714714,
+      "sha256": "b4f7a81409cefe7acdd0b9841bab9639f933ce9f170216d7e1142622134ad47c",
+      "entries": 5,
+      "crc": "PASS"
+    },
+    {
+      "id": 16887070531,
+      "sha256": "240057b8d73921eb996a95c054a79460db4f67ffe436ed601f56473e4c9e6617",
+      "entries": 105,
+      "crc": "PASS"
+    },
+    {
+      "id": 16887771344,
+      "sha256": "aad8487aeac607f8b924686a8aa89d2eb565900e21e1c5a35d902d86b542c448",
+      "entries": 64,
+      "crc": "PASS"
+    },
+    {
+      "id": 16886561929,
+      "sha256": "292ce74c8c50980ef3b4a119048ce7a70ca7d65d8a8599d9b553a7c9c9f4db3b",
+      "entries": 53,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "phaseTriples": 12,
+    "fullPageOverlap": 12,
+    "localRGB": 8,
+    "rasterPairs": 10,
+    "stabilityTriples": 12,
+    "visibilityQuartets": 30,
+    "entryControlTriples": 21,
+    "totalCI": 105,
+    "crossTerminal": 4,
+    "total": 109,
+    "modelSamples": 256,
+    "tabletByteIdentical": 5
+  },
+  "allCIRecountsMatch": true,
+  "crossTerminalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "scope": "Independent retained first-trial PNG RGB/YIQ/AA and integer predictions. Not all CI trials have retained images. Entry hold counters from first CI are report-only."
+}

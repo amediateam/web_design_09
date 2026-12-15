@@ -1,0 +1,5 @@
+palette,n,floor255,fixed256,premulRound255,premulFloor256,paired_rgb_diff
+calibration,320,320,300,20,80,4
+holdoutF,320,280,160,40,120,16
+holdoutG,320,240,160,60,140,16
+holdoutH,320,320,160,0,160,16
