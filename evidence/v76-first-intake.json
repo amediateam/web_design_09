@@ -1,0 +1,43 @@
+{
+  "static": {
+    "artifact": 16872945808,
+    "sha256": "d3220febef7635ab33ba2769c4a91006e3ae3524388e1cd05e5e1fa6582663cd",
+    "crc": "PASS",
+    "entries": 19,
+    "reportBytes": 125794,
+    "independentFullPage": 4,
+    "independentPhaseTriples": 4,
+    "allMatch": true
+  },
+  "tablet": {
+    "artifact": 16872206635,
+    "sha256": "0736a30519ee193abaf33be2413997bf87cb08ac3ed00fa1a644aae3e986aec9",
+    "crc": "PASS",
+    "entries": 5,
+    "byteIdenticalToV75": 5
+  },
+  "residual": {
+    "artifact": 16871692871,
+    "sha256": "15455cce5633280fb2f88e04051037518cd6e8b877c15763ea4db366ff5659e4",
+    "crc": "PASS",
+    "entries": 15,
+    "reportBytes": 444424,
+    "independentPairs": 12,
+    "allMatch": true,
+    "fullLocalCrop": [
+      390,
+      906
+    ],
+    "historicalCommonCrop": [
+      390,
+      677
+    ],
+    "scope": "Absolute Y diagnostic with candidate-only integer padding. Not production patch."
+  },
+  "fallback": {
+    "artifact": 16871917192,
+    "rows": 80,
+    "pass": 80,
+    "resize": "HARNESS_FAILURE_FINAL_VIEWPORT_WRONG"
+  }
+}

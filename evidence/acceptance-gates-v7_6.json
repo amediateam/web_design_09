@@ -1,11 +1,47 @@
 {
   "baseline": "42fb97d1b7ba6a47309ad8a119636da29dfaa8d2",
   "history": "PASS_4_KEY_ARCHIVES",
-  "static": "HOLD_PENDING_CI",
-  "fallback": "HOLD_PENDING_CI",
+  "static": "PASS_190_OF_190_10_FRESH_ORIGINAL_LOADS",
+  "fallback": "PASS_80_FULL_PAGE_RGB_MATRIX_RESIZE_HARNESS_FAIL_RETEST_PENDING",
   "reveal": "HOLD_STATIC_PREREQUISITE",
-  "residual": "HOLD_PENDING_DIAGNOSTIC",
-  "tablet": "PRESERVED_RETEST_PENDING",
+  "residual": "PASS_DIAGNOSTIC_ABSOLUTE_DOCUMENT_Y_DEPENDENCE_60_RECORDS_NOT_PRODUCTION_FIX",
+  "tablet": "PASS_160_OF_160_5_UNPACKED_FILES_IDENTICAL",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "firstRun": {
+    "id": 49527989723,
+    "codeCommit": "0bd9c2294623211d3a187063969f7c2adb5ceeda",
+    "jobs": [
+      {
+        "name": "v76-residual",
+        "id": 152484487511,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "build",
+        "id": 152484488101,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v76-fallback",
+        "id": 152484488214,
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "v76-static",
+        "id": 152484489349,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v76-tablet",
+        "id": 152484515652,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  }
 }

@@ -1,0 +1,641 @@
+{
+  "runId": 49527989723,
+  "codeCommit": "0bd9c2294623211d3a187063969f7c2adb5ceeda",
+  "summaries": {
+    "v76-residual": {
+      "rows": 60,
+      "groups": [
+        {
+          "mode": "reduce",
+          "kind": "baseline",
+          "n": 5,
+          "rgb": [
+            38
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5829.625
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "integer-plus-one",
+          "n": 5,
+          "rgb": [
+            39
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5830.625
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "integer-plus-two",
+          "n": 5,
+          "rgb": [
+            50
+          ],
+          "max": [
+            2
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5831.625
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "same-document-y",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            6588.625
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "same-y-plus-one",
+          "n": 5,
+          "rgb": [
+            4
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            6589.625
+          ]
+        },
+        {
+          "mode": "reduce",
+          "kind": "reset",
+          "n": 5,
+          "rgb": [
+            38
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5829.625
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "baseline",
+          "n": 5,
+          "rgb": [
+            38
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5829.625
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "integer-plus-one",
+          "n": 5,
+          "rgb": [
+            39
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5830.625
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "integer-plus-two",
+          "n": 5,
+          "rgb": [
+            50
+          ],
+          "max": [
+            2
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5831.625
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "same-document-y",
+          "n": 5,
+          "rgb": [
+            0
+          ],
+          "max": [
+            0
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            6588.625
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "same-y-plus-one",
+          "n": 5,
+          "rgb": [
+            4
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            6589.625
+          ]
+        },
+        {
+          "mode": "no-preference",
+          "kind": "reset",
+          "n": 5,
+          "rgb": [
+            38
+          ],
+          "max": [
+            1
+          ],
+          "pixelmatch": [
+            0
+          ],
+          "stable": 5,
+          "y": [
+            6588.625,
+            5829.625
+          ]
+        }
+      ],
+      "errors": []
+    },
+    "v76-fallback": {
+      "rows": 80,
+      "passed": 80,
+      "failed": [],
+      "errors": [
+        "locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator('.v75-workspace') to be visible\n"
+      ]
+    },
+    "v76-static": {
+      "loads": 10,
+      "phases": 20,
+      "matched": 20,
+      "targets": 0,
+      "terminal": 20,
+      "terminalPassed": 20,
+      "tracks": {},
+      "groups": [
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "reduce",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.0816559457579972,
+          "candidate": 0.0816559457579972,
+          "coverage": 0.9821985058697973
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Workspace",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 5,
+          "worse": 0,
+          "v6": 0.14444878472222222,
+          "candidate": 0.10456163194444443,
+          "coverage": 0.8183271177410761
+        },
+        {
+          "w": 320,
+          "mode": "no-preference",
+          "region": "Examples",
+          "phase": 0,
+          "n": 5,
+          "measured": 5,
+          "better": 0,
+          "worse": 0,
+          "v6": 0.0805702364394993,
+          "candidate": 0.0805702364394993,
+          "coverage": 0.9821985058697973
+        }
+      ],
+      "full": [
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "reduce",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 333034,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.21825026723677177,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 301006,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.13627446696959106,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 1,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258062,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19320617316942812,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229076,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11008534312012117,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 2,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258504,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19335382148583646,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229215,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11013595188162648,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 3,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258477,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.1933448022447889,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229237,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11014396190143307,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 4,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 257982,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.19317944949225013,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229047,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.11007478445764884,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        },
+        {
+          "viewport": 320,
+          "mode": "no-preference",
+          "trial": 5,
+          "v6": {
+            "status": "MEASURED",
+            "overlapPixels": 258340,
+            "extraPixels": 320320,
+            "total": 2993600,
+            "ratio": 0.1932990379476216,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.8929983965793693
+          },
+          "candidate": {
+            "status": "MEASURED",
+            "overlapPixels": 229073,
+            "extraPixels": 73280,
+            "total": 2746560,
+            "ratio": 0.110084250844693,
+            "coverageOriginal": 1,
+            "coverageLocal": 0.9733193522078527
+          },
+          "heights": [
+            8354,
+            9355,
+            8583
+          ]
+        }
+      ],
+      "protected": 100,
+      "checks": 190,
+      "passed": 190,
+      "failures": {},
+      "holds": [],
+      "errors": []
+    },
+    "v76-tablet": {
+      "variant": "v72-tablet",
+      "checks": 160,
+      "passed": 160,
+      "failed": [],
+      "pairs": 10,
+      "regions": 100,
+      "measured": 100,
+      "groups": [
+        {
+          "viewport": 768,
+          "mode": "reduce",
+          "n": 5,
+          "fullV6": 0.11774136562512098,
+          "fullCandidate": 0.08379168298586005,
+          "fullBetter": 5,
+          "regionV6": 0.10886863425925926,
+          "regionCandidate": 0.09470810893801965,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        },
+        {
+          "viewport": 768,
+          "mode": "no-preference",
+          "n": 5,
+          "fullV6": 0.1254461779339451,
+          "fullCandidate": 0.09335347498393187,
+          "fullBetter": 5,
+          "regionV6": 0.365858843537415,
+          "regionCandidate": 0.35820873488284205,
+          "regionBetter": 5,
+          "coverage": 0.9986024377730995,
+          "v6Height": 8609,
+          "candidateHeight": 8298,
+          "originalHeight": 8284
+        }
+      ],
+      "errors": []
+    }
+  }
+}
