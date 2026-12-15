@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {semanticProfile,factoryFingerprints,duplicateReport} from '../scripts/v4/semantics.mjs';
+import {graph} from '../scripts/v2/graph.mjs';
+test('resolve runtime alias without executing it',()=>{const r=semanticProfile('function d(a){Object.defineProperty(a,"x",{})} const t={s:d};','fixture.js');assert.equal(r[0].parameters,1);assert.ok(r[0].calls.includes('defineProperty'));assert.equal(r[0].hypothesis,'EXPORT_OR_DESCRIPTOR_CANDIDATE')});
+test('duplicate fingerprint distinguishes same and different factory bytes',()=>{const c='TURBOPACK.push([document.currentScript,12,e=>e.i(2),12,e=>e.i(2),13,e=>e.r(1),13,e=>e.r(2)])';const a=duplicateReport(factoryFingerprints(c,graph(c,'fixture.js')));assert.equal(a[0].classification,'BYTE_IDENTICAL_FACTORY');assert.equal(a[1].classification,'DISTINCT_FACTORY_BYTES_HOLD')});

@@ -1,0 +1,8 @@
+/* V4 opt-in candidate; width measured in V3. Interpolation is inferred.
+   Enabled by ?geometry=v4 only, until paired visual acceptance. */
+html[data-geometry="v4"] .hero h1{width:min(100%,calc(258.046875px + (100vw - 320px)*.9267857143));margin-inline:auto}
+@media(min-width:390px){html[data-geometry="v4"] .hero h1{width:min(100%,calc(322.921875px + (100vw - 390px)*.0512152778))}}
+@media(min-width:768px){html[data-geometry="v4"] .hero h1{width:min(100%,calc(342.28125px + (100vw - 768px)*.2563011533))}}
+@media(min-width:1440px){html[data-geometry="v4"] .hero h1{width:min(100%,514.515625px)}}
+/* Mobile experiment: original H1 geometry preserved, independently approximate hero art size. */
+@media(min-width:360px) and (max-width:420px){html[data-geometry="v4"] .hero-art{height:250px;margin-block:24px}}
