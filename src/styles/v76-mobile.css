@@ -1,2 +1,6 @@
-html[data-geometry="v76-mobile"] body{background:#fff}
-@media(width:320px) and (height:720px) and (resolution:1dppx){html[data-geometry="v76-mobile"] .v75-workspace{padding-bottom:.484375px}}
+html:is([data-geometry="v76-mobile"],[data-geometry="v76-reveal"]) body{background:#fff}
+@media(width:320px) and (height:720px) and (resolution:1dppx){html:is([data-geometry="v76-mobile"],[data-geometry="v76-reveal"]) .v75-workspace{padding-bottom:.484375px}}
+
+/* Scoped preview only; interactive demo and headings never hidden. */
+.v76-stage .v75-side b>span,.v76-stage .v75-side small>span{padding:0;border:0;border-radius:0;background:transparent}
+@media(prefers-reduced-motion:no-preference){.v76-stage[data-state=armed] .v75-rear,.v76-stage[data-state=armed] .v75-forward{opacity:0}.v76-stage[data-state=running] [data-v76-track=clipPath]{display:inline-block}}
