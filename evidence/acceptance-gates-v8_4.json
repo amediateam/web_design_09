@@ -1,0 +1,13 @@
+{
+  "baseline": "10d9d22694e49608d1d5b55a97a312aaea06c8bf",
+  "history": "PASS_HEAD_RUN_SEVEN_ARCHIVES",
+  "counter": "HOLD_PENDING_CI",
+  "alignment": "HOLD_PENDING_CI",
+  "integer": "HOLD_PENDING_CI",
+  "candidate": "NOT_IMPLEMENTED",
+  "entry": "HOLD",
+  "container": "NOT_PROMOTED",
+  "mobile390": "HOLD",
+  "desktop": "HOLD",
+  "deployment": "NOT_RUN"
+}
