@@ -15,10 +15,16 @@
       "fullPage": 16,
       "viewport": 16,
       "region": 160,
-      "equalRecordsChecked": 72,
-      "heroExactRGB": 8
+      "equalRecordsChecked": 80,
+      "heroExactRGB": 8,
+      "equalRecordAllCountersMatch": 80,
+      "equalCoverageArithmetic": 400,
+      "regionalCoverageArithmetic": 800,
+      "fullPageArithmetic": 80
     },
-    "scope": "Retained trial 1 PNGs; independent Python YIQ and anti-alias comparison; checked counts match. Other trials arithmetic only. No claim of unmeasured pixels."
+    "scope": "Retained trial 1 PNGs; independent Python YIQ and anti-alias comparison; checked counts match. Other trials arithmetic only. No claim of unmeasured pixels.",
+    "keyDefect": "Equal crop result w overwritten viewport w for Hero Visualization; normalized by validated order and matching mode/trial/region. All 400 records restored. Raw artifact unchanged.",
+    "keyNormalizer": "evidence/normalize-v7-report.mjs"
   },
   "hero": {
     "id": 16861856190,
