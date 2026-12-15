@@ -1,0 +1,8 @@
+model,palette,n,exact,interval,paired_rgb_diff
+round,calibration,320,20,20,4
+round,holdoutA,320,40,160,16
+round,holdoutB,320,20,140,4
+round,holdoutC,320,40,200,16
+floor,calibration,320,320,320,4
+floor,holdoutD,320,240,320,10
+floor,holdoutE,320,280,320,16

@@ -1,0 +1,6 @@
+run,kind,trials,valid,valid_positive_contribution
+49550824760,original,50,0,0
+49550824760,candidate,50,50,0
+49552160058,original,50,1,0
+49552160058,candidate,50,50,0
+49552160058,local_exposed_fixture,50,50,50

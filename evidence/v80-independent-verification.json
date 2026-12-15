@@ -1,0 +1,103 @@
+{
+  "archives": [
+    {
+      "id": 16885516499,
+      "sha256": "26aaddad11008391253cba16acef23f7f01cff9cb0fb8c0e47f036e8e7d3a92f",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16885341299,
+      "sha256": "b305915ab37fe2c91de3f1700161f64c24785dc04adc369165368db9e2b78796",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16885066243,
+      "sha256": "7748018e6b6a55f0554fd43e7b2f73e28ad7c73acf7d45c8c9d6362ac8f631ee",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884991880,
+      "sha256": "ffd160ca67234826ed057d048349398d7351d317c8510b266908e53d0208c349",
+      "entries": 61,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884641558,
+      "sha256": "3ca4f6073bf62a74dfea5994d26aa27eb14d42755c8c228659155c55d303e4ff",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884591631,
+      "sha256": "c0d75f8745f91844f365f36eaf0126499ebc67dfb78044fa651d49525dbb8b82",
+      "entries": 21,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884072227,
+      "sha256": "d820b73ee9d27ef8490e2208cea3ef899e66dbce5cd29dff2691bcb1760b67a7",
+      "entries": 61,
+      "crc": "PASS"
+    },
+    {
+      "id": 16883717661,
+      "sha256": "9794cc4862a4e8d207449219c687464b984f4b48cdaf1a021a4c3f56993176d0",
+      "entries": 16,
+      "crc": "PASS"
+    },
+    {
+      "id": 16883682748,
+      "sha256": "1b660cc29d93a38794a73ec229f00dfe965b4ca91e91fe66b70f5c8e058038ef",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16883493972,
+      "sha256": "eabea99eb2bdebbecbe845f496e48ea3ac89411f932ab760d8fc44458f4db099",
+      "entries": 5,
+      "crc": "PASS"
+    },
+    {
+      "id": 16885682688,
+      "sha256": "dc019da1847f46cd98c82acbce7a7d5608786345bb9b134890b26f2cb9adf908",
+      "entries": 16,
+      "crc": "PASS"
+    },
+    {
+      "id": 16885672610,
+      "sha256": "5b2149147be42c7d31054e68623782177186f0ec254db13987d16a7665dea60f",
+      "entries": 31,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884822531,
+      "sha256": "a1bf6a4ab5497f6b9e31b57d108d27c29011a442a6241f450c4a83db919b75fc",
+      "entries": 81,
+      "crc": "PASS"
+    },
+    {
+      "id": 16884283641,
+      "sha256": "1517df7f0320334d5e84824072aab844e477993ba2054c2ec76bdaaeadfce9ea",
+      "entries": 17,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "frozenTriples": 5,
+    "naturalTriples": 7,
+    "terminalTriples": 12,
+    "fullPageOverlap": 12,
+    "localRGB": 8,
+    "visibilityImageRecords": 40,
+    "coverageRGB": 18,
+    "visibleFixtureTriples": 10,
+    "totalCI": 112,
+    "crossTerminal": 4,
+    "total": 116,
+    "tabletByteIdentical": 5
+  },
+  "scope": "Retained first-trial PNG independent Python YIQ/AA and signed RGB; invalid visibility counters reproduced but not accepted."
+}
