@@ -1,0 +1,402 @@
+{
+  "method": "Independent Python/Numba RGB/YIQ threshold 0.1 and antialias neighbor classifier on decoded retained PNGs. All 8 full-page and 8 viewport pixel counts and 80 regional pixel counts equal CI. Recomputed all logged 40 full-page ratios/height/coverage and 400 regional ratios/coverage; unique 400 region, 60 profile, 20 trial keys. Only trial 1 images retained, no independent pixel claim for other 16 trials.",
+  "archives": [
+    {
+      "id": 16859541191,
+      "name": "v6-browser",
+      "bytes": 15051592,
+      "expired": false,
+      "sha256": "3412a63aa30b919ccc61a9c9e27cf624c317b6852fafb496c7a52999acd7c94d",
+      "crc": "PASS_ALL_ENTRIES",
+      "entries": 25,
+      "reportBytes": 515829
+    },
+    {
+      "id": 16859191843,
+      "name": "v6-hero",
+      "bytes": 4670021,
+      "expired": false,
+      "sha256": "af3e20dabefbf508f5098e4abb17f990cc21a4c4f41f1e15d3624322adfb181c",
+      "crc": "PASS_ALL_ENTRIES",
+      "entries": 13,
+      "reportBytes": 234231
+    }
+  ],
+  "counts": {
+    "fullPagePNG": 8,
+    "viewportPNG": 8,
+    "regionPNG": 80,
+    "fullPageArithmetic": 40,
+    "regionArithmetic": 400,
+    "profiles": 60,
+    "exactProtectedRGB": 4
+  },
+  "pngRows": [
+    {
+      "w": 320,
+      "version": "v5",
+      "originalHeight": 8354,
+      "localHeight": 6802,
+      "overlapPixels": 620523,
+      "topPixels": 37330,
+      "maeOverlap": 65.18494667622268,
+      "extraPixels": 496640,
+      "ratio": 0.4178997336605219
+    },
+    {
+      "w": 320,
+      "version": "v6",
+      "originalHeight": 8354,
+      "localHeight": 9355,
+      "overlapPixels": 330253,
+      "topPixels": 37330,
+      "maeOverlap": 22.09035853583114,
+      "extraPixels": 320320,
+      "ratio": 0.21732128540887227
+    },
+    {
+      "w": 390,
+      "version": "v5",
+      "originalHeight": 8003,
+      "localHeight": 6597,
+      "overlapPixels": 739335,
+      "topPixels": 41722,
+      "maeOverlap": 64.77738897115887,
+      "extraPixels": 548340,
+      "ratio": 0.41256163554051845
+    },
+    {
+      "w": 390,
+      "version": "v6",
+      "originalHeight": 8003,
+      "localHeight": 9034,
+      "overlapPixels": 362774,
+      "topPixels": 41722,
+      "maeOverlap": 21.175018876468332,
+      "extraPixels": 402090,
+      "ratio": 0.21708985428268138
+    },
+    {
+      "w": 768,
+      "version": "v5",
+      "originalHeight": 8284,
+      "localHeight": 4960,
+      "overlapPixels": 1157567,
+      "topPixels": 88576,
+      "maeOverlap": 71.05238872787858,
+      "extraPixels": 2552832,
+      "ratio": 0.5832024019696604
+    },
+    {
+      "w": 768,
+      "version": "v6",
+      "originalHeight": 8284,
+      "localHeight": 8609,
+      "overlapPixels": 528872,
+      "topPixels": 82967,
+      "maeOverlap": 15.181727598214765,
+      "extraPixels": 249600,
+      "ratio": 0.117741365625121
+    },
+    {
+      "w": 1440,
+      "version": "v5",
+      "originalHeight": 7564,
+      "localHeight": 4960,
+      "overlapPixels": 2540644,
+      "topPixels": 61558,
+      "maeOverlap": 76.48638804883512,
+      "extraPixels": 3749760,
+      "ratio": 0.5775166725424525
+    },
+    {
+      "w": 1440,
+      "version": "v6",
+      "originalHeight": 7564,
+      "localHeight": 7927,
+      "overlapPixels": 1581395,
+      "topPixels": 61558,
+      "maeOverlap": 22.913070655101162,
+      "extraPixels": 522720,
+      "ratio": 0.18433089090730695
+    }
+  ],
+  "heroProtected": [
+    {
+      "w": 320,
+      "height": 720,
+      "changedRGB": 0
+    },
+    {
+      "w": 390,
+      "height": 844,
+      "changedRGB": 0
+    },
+    {
+      "w": 768,
+      "height": 749,
+      "changedRGB": 0
+    },
+    {
+      "w": 1440,
+      "height": 900,
+      "changedRGB": 0
+    }
+  ],
+  "commonRegionTrial1": [
+    {
+      "w": 320,
+      "region": "Closing",
+      "coverage": 0.4681847005245864,
+      "v5": 0.25587322695035464,
+      "v6": 0.25620567375886527,
+      "deltaPP": 0.03324468085106336,
+      "trial": 1
+    },
+    {
+      "w": 320,
+      "region": "Workspace",
+      "coverage": 0.9990410229088972,
+      "v5": 0.15070392491467577,
+      "v6": 0.14801265642775882,
+      "deltaPP": -0.2691268486916948,
+      "trial": 1
+    },
+    {
+      "w": 320,
+      "region": "Examples",
+      "coverage": 0.8987321237993596,
+      "v5": 0.07562889496884025,
+      "v6": 0.0810296017631859,
+      "deltaPP": 0.540070679434565,
+      "trial": 1
+    },
+    {
+      "w": 320,
+      "region": "Security+Integrations",
+      "coverage": 0.5918053312179223,
+      "v5": 0.8927745478036175,
+      "v6": 0.11068475452196383,
+      "deltaPP": -78.20897932816537,
+      "trial": 1
+    },
+    {
+      "w": 320,
+      "region": "Footer",
+      "coverage": 0.1029325513196481,
+      "v5": 0.09734093067426401,
+      "v6": 0.0507181861348528,
+      "deltaPP": -4.662274453941121,
+      "trial": 1
+    },
+    {
+      "w": 390,
+      "region": "Closing",
+      "coverage": 0.40453676437417263,
+      "v5": 0.2538330913297074,
+      "v6": 0.17658061181798046,
+      "deltaPP": -7.725247951172692,
+      "trial": 1
+    },
+    {
+      "w": 390,
+      "region": "Workspace",
+      "coverage": 0.999637203795994,
+      "v5": 0.13207322424926338,
+      "v6": 0.13117359413202934,
+      "deltaPP": -0.08996301172340404,
+      "trial": 1
+    },
+    {
+      "w": 390,
+      "region": "Examples",
+      "coverage": 0.9165525660524969,
+      "v5": 0.06897832204187056,
+      "v6": 0.08214023419126446,
+      "deltaPP": 1.3161912149393897,
+      "trial": 1
+    },
+    {
+      "w": 390,
+      "region": "Security+Integrations",
+      "coverage": 0.5749211278253756,
+      "v5": 0.9075882232195858,
+      "v6": 0.09653930863841378,
+      "deltaPP": -81.1048914581172,
+      "trial": 1
+    },
+    {
+      "w": 390,
+      "region": "Footer",
+      "coverage": 0.09152567862245281,
+      "v5": 0.07955416803592946,
+      "v6": 0.04455581115127615,
+      "deltaPP": -3.499835688465331,
+      "trial": 1
+    },
+    {
+      "w": 768,
+      "region": "Closing",
+      "coverage": 0.36618503342678455,
+      "v5": 0.10602669807616805,
+      "v6": 0.0699057714958775,
+      "deltaPP": -3.612092658029055,
+      "trial": 1
+    },
+    {
+      "w": 768,
+      "region": "Workspace",
+      "coverage": 0.9361897854122808,
+      "v5": 0.0938114134542706,
+      "v6": 0.1141518644494835,
+      "deltaPP": 2.0340450995212893,
+      "trial": 1
+    },
+    {
+      "w": 768,
+      "region": "Examples",
+      "coverage": 0.6351620072523102,
+      "v5": 0.06534939635768365,
+      "v6": 0.06262277470841007,
+      "deltaPP": -0.2726621649273578,
+      "trial": 1
+    },
+    {
+      "w": 768,
+      "region": "Security+Integrations",
+      "coverage": 0.36813551815766166,
+      "v5": 0.9256056808688388,
+      "v6": 0.052612781954887215,
+      "deltaPP": -87.29928989139516,
+      "trial": 1
+    },
+    {
+      "w": 768,
+      "region": "Footer",
+      "coverage": 0.09375,
+      "v5": 0.054673721340388004,
+      "v6": 0.0058421516754850085,
+      "deltaPP": -4.8831569664903,
+      "trial": 1
+    },
+    {
+      "w": 1440,
+      "region": "Closing",
+      "coverage": 0.3355519982026006,
+      "v5": 0.07585090949670796,
+      "v6": 0.04676375404530744,
+      "deltaPP": -2.9087155451400517,
+      "trial": 1
+    },
+    {
+      "w": 1440,
+      "region": "Workspace",
+      "coverage": 0.8045201371036846,
+      "v5": 0.21707828518173347,
+      "v6": 0.23261771623840588,
+      "deltaPP": 1.553943105667241,
+      "trial": 1
+    },
+    {
+      "w": 1440,
+      "region": "Examples",
+      "coverage": 0.43213115220281384,
+      "v5": 0.06060969992103183,
+      "v6": 0.04400500131613583,
+      "deltaPP": -1.6604698604896002,
+      "trial": 1
+    },
+    {
+      "w": 1440,
+      "region": "Security+Integrations",
+      "coverage": 0.39002095552511734,
+      "v5": 0.9273340697339353,
+      "v6": 0.05650994140812602,
+      "deltaPP": -87.08241283258093,
+      "trial": 1
+    },
+    {
+      "w": 1440,
+      "region": "Footer",
+      "coverage": 0.08601694915254238,
+      "v5": 0.03942255062944718,
+      "v6": 0.0030925013683634375,
+      "deltaPP": -3.633004926108375,
+      "trial": 1
+    }
+  ],
+  "geometry": [
+    {
+      "w": 320,
+      "original": 8354,
+      "v5": 6802,
+      "v6": 9355,
+      "deltaV5": -1552,
+      "deltaV6": 1001,
+      "workspaceOriginal": 879.84375,
+      "workspaceV6": 1652.375,
+      "workspaceExcess": 772.53125,
+      "examplesOriginal": 732.03125,
+      "examplesV6": 974.375,
+      "examplesExcess": 242.34375,
+      "platformYOriginal": 735,
+      "platformYV6": 720,
+      "closingOriginal": 542.09375,
+      "closingV6": 542
+    },
+    {
+      "w": 390,
+      "original": 8003,
+      "v5": 6597,
+      "v6": 9034,
+      "deltaV5": -1406,
+      "deltaV6": 1031,
+      "workspaceOriginal": 818.296875,
+      "workspaceV6": 1577.875,
+      "workspaceExcess": 759.578125,
+      "examplesOriginal": 678.03125,
+      "examplesV6": 907.1875,
+      "examplesExcess": 229.15625,
+      "platformYOriginal": 844,
+      "platformYV6": 885.75,
+      "closingOriginal": 515.09375,
+      "closingV6": 515
+    },
+    {
+      "w": 768,
+      "original": 8284,
+      "v5": 4960,
+      "v6": 8609,
+      "deltaV5": -3324,
+      "deltaV6": 325,
+      "workspaceOriginal": 883.234375,
+      "workspaceV6": 1193.984375,
+      "workspaceExcess": 310.75,
+      "examplesOriginal": 801.46875,
+      "examplesV6": 801,
+      "examplesExcess": -0.46875,
+      "platformYOriginal": 736,
+      "platformYV6": 749.21875,
+      "closingOriginal": 724.53125,
+      "closingV6": 725
+    },
+    {
+      "w": 1440,
+      "original": 7564,
+      "v5": 4960,
+      "v6": 7927,
+      "deltaV5": -2604,
+      "deltaV6": 363,
+      "workspaceOriginal": 778,
+      "workspaceV6": 1301.78125,
+      "workspaceExcess": 523.78125,
+      "examplesOriginal": 976.8125,
+      "examplesV6": 977,
+      "examplesExcess": 0.1875,
+      "platformYOriginal": 1095,
+      "platformYV6": 933.75,
+      "closingOriginal": 741.8125,
+      "closingV6": 742
+    }
+  ]
+}

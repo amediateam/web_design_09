@@ -1,0 +1,74 @@
+{
+  "testedCodeCommit": "511babbc631c7c388a17c7385c348975a76f0bc0",
+  "runId": 49498091883,
+  "jobs": [
+    {
+      "name": "v6-hero",
+      "id": 152381209904,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "build",
+      "id": 152381210282,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v6-browser",
+      "id": 152381210491,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16859541191,
+      "name": "v6-browser",
+      "bytes": 15051592,
+      "expired": false
+    },
+    {
+      "id": 16859191843,
+      "name": "v6-hero",
+      "bytes": 4670021,
+      "expired": false
+    }
+  ],
+  "unitTests": {
+    "passed": 27,
+    "total": 27
+  },
+  "browserChecks": {
+    "passed": 112,
+    "total": 112
+  },
+  "scope": "Opt-in V6 compared to opt-in V5. No default change. No public deployment.",
+  "gates": {
+    "historicalEvidence": "PASS_ARCHIVE_INTAKE",
+    "build": "PASS",
+    "fullPageDiff": "PASS_SAMPLED_20_OF_20",
+    "protectedHero": "PASS_SAMPLED_20_OF_20_PIXELMATCH_4_OF_4_EXACT_RGB",
+    "regionalProtocol": "PASS_400_OF_400_COMBINED_REGIONS",
+    "securityIntegrations": "IMPROVED_SAMPLED_COMMON_CROP_4_OF_4",
+    "footer": "IMPROVED_SAMPLED_COMMON_CROP_4_OF_4",
+    "closing": "HOLD_FULL_REGION_DIFF_AND_MIXED_COMMON_CROP",
+    "workspace": "HOLD_INDIVIDUAL_MAPPING_AND_HEIGHT_MISMATCH",
+    "examples": "HOLD_MOBILE_COMMON_CROP_REGRESSION_AND_HEIGHT",
+    "pageHeight": "HOLD_V6_TALLER_ALL_4",
+    "heroLifecycle": "PASS_OBSERVATION_120_SAMPLES",
+    "heroRendererIdentity": "HOLD_INADEQUATE_DOM_SCOPE",
+    "heroHistoricalBlankCause": "HOLD",
+    "originalMotionParity": "HOLD",
+    "runtimeSemantics": "HOLD",
+    "sourceMaps": "HOLD",
+    "pixelPerfect": "HOLD",
+    "candidateDefault": "HOLD_OPT_IN_ONLY",
+    "publicDeployment": "NOT_RUN"
+  },
+  "limitations": [
+    "All 20 full-page results improve under specified pixelmatch union metric, but tall empty/background regions may lower region diff; not semantic/visual identity.",
+    "Combined Workspace is measured, individual Dashboard/Conversation mapping not solved. Original section[0] probe does not own all visible hero artwork.",
+    "Common region comparisons use identical source crops only for retained trial 1; Closing 3/4 improved, 320 slightly worse. No default promotion or further UI code changes in final evidence commit."
+  ]
+}

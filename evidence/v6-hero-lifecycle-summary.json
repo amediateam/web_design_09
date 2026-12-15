@@ -1,0 +1,149 @@
+{
+  "loads": 20,
+  "samples": 120,
+  "groups": [
+    {
+      "w": 390,
+      "mode": "reduce",
+      "loads": 5,
+      "samples": 30,
+      "descendants": [
+        2
+      ],
+      "svg": [
+        0
+      ],
+      "canvas": [
+        0
+      ],
+      "video": [
+        0
+      ],
+      "iframe": [
+        0
+      ],
+      "tracks": [
+        0
+      ],
+      "images": [
+        0
+      ],
+      "surfaceBackground": 0
+    },
+    {
+      "w": 390,
+      "mode": "no-preference",
+      "loads": 5,
+      "samples": 30,
+      "descendants": [
+        2
+      ],
+      "svg": [
+        0
+      ],
+      "canvas": [
+        0
+      ],
+      "video": [
+        0
+      ],
+      "iframe": [
+        0
+      ],
+      "tracks": [
+        0
+      ],
+      "images": [
+        0
+      ],
+      "surfaceBackground": 0
+    },
+    {
+      "w": 1440,
+      "mode": "reduce",
+      "loads": 5,
+      "samples": 30,
+      "descendants": [
+        2
+      ],
+      "svg": [
+        0
+      ],
+      "canvas": [
+        0
+      ],
+      "video": [
+        0
+      ],
+      "iframe": [
+        0
+      ],
+      "tracks": [
+        0
+      ],
+      "images": [
+        0
+      ],
+      "surfaceBackground": 0
+    },
+    {
+      "w": 1440,
+      "mode": "no-preference",
+      "loads": 5,
+      "samples": 30,
+      "descendants": [
+        2
+      ],
+      "svg": [
+        0
+      ],
+      "canvas": [
+        0
+      ],
+      "video": [
+        0
+      ],
+      "iframe": [
+        0
+      ],
+      "tracks": [
+        0
+      ],
+      "images": [
+        0
+      ],
+      "surfaceBackground": 0
+    }
+  ],
+  "holds": [],
+  "errors": [],
+  "requestFailures": 160,
+  "pageErrors": 0,
+  "archiveId": 16859191843,
+  "requestFailureClassification": [
+    {
+      "type": "fetch",
+      "reason": "net::ERR_ABORTED",
+      "count": 160,
+      "perLoad": 8
+    }
+  ],
+  "surfaceRecords": {
+    "SECTION": 120,
+    "P": 120,
+    "DIV": 120,
+    "allVisible": true,
+    "allOpacityOne": true
+  },
+  "readyState": {
+    "complete": 113,
+    "interactive": 7
+  },
+  "visualReview": {
+    "scope": "12 retained trial-1 screenshots, 4 groups, 3 phases each; not all 120 samples have screenshots",
+    "normal": "Initial artwork absent or faint, at 3500ms scattered app icons with warning labels, return shows grid forming",
+    "reduced": "Protected grid visible at initial capture, additional artwork/icons visible at 3500ms and return",
+    "finding": "Observed visuals contradict inference that empty main section means no artwork. Selected section is inadequate renderer scope; exact DOM ownership/rendering tech and cause of historical blank frame not established.",
+    "causality": "No request URLs in historical requestfailed records; aborts cannot be attributed to renderer."
+  }
+}
