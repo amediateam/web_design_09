@@ -1,0 +1,98 @@
+{
+  "baselineAssets": 24,
+  "baselineMatches": 24,
+  "seedReferences": 11,
+  "seedResolved": 11,
+  "newAssets": 16,
+  "attempts": 40,
+  "queueLength": 40,
+  "js": 35,
+  "css": 5,
+  "factories": 637,
+  "modules": 770,
+  "duplicates": 6,
+  "edges": 3391,
+  "unresolved": 0,
+  "astErrors": 0,
+  "resourceEdges": 33,
+  "runtimeBindings": [
+    {
+      "op": "s",
+      "offset": 1414,
+      "kind": "Identifier",
+      "initializerIdentifier": "d",
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "v",
+      "offset": 2625,
+      "kind": "Identifier",
+      "initializerIdentifier": "y",
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "i",
+      "offset": 3463,
+      "kind": "Identifier",
+      "initializerIdentifier": "w",
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "A",
+      "offset": 3469,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "r",
+      "offset": 3617,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "l",
+      "offset": 6111,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "L",
+      "offset": 6664,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    },
+    {
+      "op": "q",
+      "offset": 6940,
+      "kind": "FunctionExpression",
+      "initializerIdentifier": null,
+      "file": "/_next/static/chunks/turbopack-23usbtqsi35p8.js"
+    }
+  ],
+  "signatures": {
+    "TURBOPACK": 68,
+    "IntersectionObserver": 16,
+    "animate": 75,
+    "getAnimations": 3,
+    "requestAnimationFrame": 19,
+    "ResizeObserver": 12,
+    "cancelAnimationFrame": 12,
+    "layoutId": 48,
+    "getVelocity": 10,
+    "getDefaultTransition": 9,
+    "measureViewportBox": 8,
+    "scheduleRender": 30,
+    "resolveTargetDelta": 6,
+    "calcProjection": 4
+  },
+  "stopped": false,
+  "holds": [],
+  "unvisited": [],
+  "depthLimit": 3,
+  "requestLimit": 56,
+  "transitiveClosure": "HOLD_DYNAMIC_REFERENCES_NOT_PROVEN"
+}

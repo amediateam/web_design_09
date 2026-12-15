@@ -1,0 +1,616 @@
+{
+  "checks": [
+    {
+      "name": "1440 measured h1 size",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 four metrics",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 four channel rows",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 stable",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 sales",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 acquisition",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 nav anchor",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 missing route",
+      "status": "PASS"
+    },
+    {
+      "name": "1440 no errors",
+      "status": "PASS"
+    },
+    {
+      "name": "768 measured h1 size",
+      "status": "PASS"
+    },
+    {
+      "name": "768 no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "768 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "768 four metrics",
+      "status": "PASS"
+    },
+    {
+      "name": "768 four channel rows",
+      "status": "PASS"
+    },
+    {
+      "name": "768 stable",
+      "status": "PASS"
+    },
+    {
+      "name": "768 sales",
+      "status": "PASS"
+    },
+    {
+      "name": "768 acquisition",
+      "status": "PASS"
+    },
+    {
+      "name": "768 nav anchor",
+      "status": "PASS"
+    },
+    {
+      "name": "768 missing route",
+      "status": "PASS"
+    },
+    {
+      "name": "768 no errors",
+      "status": "PASS"
+    },
+    {
+      "name": "390 measured h1 size",
+      "status": "PASS"
+    },
+    {
+      "name": "390 no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "390 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "390 four metrics",
+      "status": "PASS"
+    },
+    {
+      "name": "390 four channel rows",
+      "status": "PASS"
+    },
+    {
+      "name": "390 stable",
+      "status": "PASS"
+    },
+    {
+      "name": "390 sales",
+      "status": "PASS"
+    },
+    {
+      "name": "390 acquisition",
+      "status": "PASS"
+    },
+    {
+      "name": "390 nav anchor",
+      "status": "PASS"
+    },
+    {
+      "name": "390 missing route",
+      "status": "PASS"
+    },
+    {
+      "name": "390 no errors",
+      "status": "PASS"
+    },
+    {
+      "name": "320 measured h1 size",
+      "status": "PASS"
+    },
+    {
+      "name": "320 no overflow",
+      "status": "PASS"
+    },
+    {
+      "name": "320 single h1",
+      "status": "PASS"
+    },
+    {
+      "name": "320 four metrics",
+      "status": "PASS"
+    },
+    {
+      "name": "320 four channel rows",
+      "status": "PASS"
+    },
+    {
+      "name": "320 stable",
+      "status": "PASS"
+    },
+    {
+      "name": "320 sales",
+      "status": "PASS"
+    },
+    {
+      "name": "320 acquisition",
+      "status": "PASS"
+    },
+    {
+      "name": "320 nav anchor",
+      "status": "PASS"
+    },
+    {
+      "name": "320 missing route",
+      "status": "PASS"
+    },
+    {
+      "name": "320 no errors",
+      "status": "PASS"
+    }
+  ],
+  "comparisons": [
+    {
+      "viewport": 1440,
+      "kind": "repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 1296000,
+      "ratio": 0
+    },
+    {
+      "viewport": 1440,
+      "kind": "v2-v3",
+      "status": "MEASURED",
+      "pixels": 62943,
+      "total": 1296000,
+      "ratio": 0.04856712962962963
+    },
+    {
+      "viewport": 1440,
+      "kind": "original-v2",
+      "status": "MEASURED",
+      "pixels": 277384,
+      "total": 1296000,
+      "ratio": 0.21403086419753087
+    },
+    {
+      "viewport": 1440,
+      "kind": "original-v3",
+      "status": "MEASURED",
+      "pixels": 272763,
+      "total": 1296000,
+      "ratio": 0.21046527777777777
+    },
+    {
+      "viewport": 768,
+      "kind": "repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 786432,
+      "ratio": 0
+    },
+    {
+      "viewport": 768,
+      "kind": "v2-v3",
+      "status": "MEASURED",
+      "pixels": 46568,
+      "total": 786432,
+      "ratio": 0.059214274088541664
+    },
+    {
+      "viewport": 768,
+      "kind": "original-v2",
+      "status": "MEASURED",
+      "pixels": 211795,
+      "total": 786432,
+      "ratio": 0.26931126912434894
+    },
+    {
+      "viewport": 768,
+      "kind": "original-v3",
+      "status": "MEASURED",
+      "pixels": 192057,
+      "total": 786432,
+      "ratio": 0.24421310424804688
+    },
+    {
+      "viewport": 390,
+      "kind": "repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 329160,
+      "ratio": 0
+    },
+    {
+      "viewport": 390,
+      "kind": "v2-v3",
+      "status": "MEASURED",
+      "pixels": 35991,
+      "total": 329160,
+      "ratio": 0.10934196135617937
+    },
+    {
+      "viewport": 390,
+      "kind": "original-v2",
+      "status": "MEASURED",
+      "pixels": 140435,
+      "total": 329160,
+      "ratio": 0.42664661562765827
+    },
+    {
+      "viewport": 390,
+      "kind": "original-v3",
+      "status": "MEASURED",
+      "pixels": 141745,
+      "total": 329160,
+      "ratio": 0.4306264430672014
+    },
+    {
+      "viewport": 320,
+      "kind": "repeat",
+      "status": "MEASURED",
+      "pixels": 0,
+      "total": 230400,
+      "ratio": 0
+    },
+    {
+      "viewport": 320,
+      "kind": "v2-v3",
+      "status": "MEASURED",
+      "pixels": 27906,
+      "total": 230400,
+      "ratio": 0.12111979166666667
+    },
+    {
+      "viewport": 320,
+      "kind": "original-v2",
+      "status": "MEASURED",
+      "pixels": 107212,
+      "total": 230400,
+      "ratio": 0.46532986111111113
+    },
+    {
+      "viewport": 320,
+      "kind": "original-v3",
+      "status": "MEASURED",
+      "pixels": 93822,
+      "total": 230400,
+      "ratio": 0.4072135416666667
+    }
+  ],
+  "profiles": [
+    {
+      "viewport": 1440,
+      "kind": "v3",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 4489,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 140,
+          "y": 187.625,
+          "w": 1160,
+          "h": 114.75,
+          "fontSize": "57.375px",
+          "fontWeight": "500",
+          "lineHeight": "57.375px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 1440,
+      "kind": "v2",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 4578,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 140,
+          "y": 196,
+          "w": 1160,
+          "h": 196,
+          "fontSize": "100px",
+          "fontWeight": "700",
+          "lineHeight": "98px",
+          "color": "rgb(29, 32, 37)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 1440,
+      "kind": "original",
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "scrollHeight": 7564,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 462.734375,
+          "y": 187.625,
+          "w": 514.515625,
+          "h": 114.75,
+          "fontSize": "57.375px",
+          "fontWeight": "500",
+          "lineHeight": "57.375px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 66
+    },
+    {
+      "viewport": 768,
+      "kind": "v3",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "scrollHeight": 4595,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 24,
+          "y": 149,
+          "w": 720,
+          "h": 75.21875,
+          "fontSize": "37.6107px",
+          "fontWeight": "500",
+          "lineHeight": "37.6107px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 768,
+      "kind": "v2",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "scrollHeight": 4688,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 24,
+          "y": 196,
+          "w": 720,
+          "h": 120.40625,
+          "fontSize": "61.44px",
+          "fontWeight": "700",
+          "lineHeight": "60.2112px",
+          "color": "rgb(29, 32, 37)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 768,
+      "kind": "original",
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "scrollHeight": 8284,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 212.859375,
+          "y": 149.46875,
+          "w": 342.28125,
+          "h": 75.21875,
+          "fontSize": "37.6107px",
+          "fontWeight": "500",
+          "lineHeight": "37.6107px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 66
+    },
+    {
+      "viewport": 390,
+      "kind": "v3",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 5963,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 16,
+          "y": 142,
+          "w": 358,
+          "h": 71.75,
+          "fontSize": "35.88px",
+          "fontWeight": "500",
+          "lineHeight": "35.88px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 390,
+      "kind": "v2",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 6032,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 16,
+          "y": 188,
+          "w": 358,
+          "h": 94.0625,
+          "fontSize": "48px",
+          "fontWeight": "700",
+          "lineHeight": "47.04px",
+          "color": "rgb(29, 32, 37)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 390,
+      "kind": "original",
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 8003,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 33.53125,
+          "y": 142,
+          "w": 322.921875,
+          "h": 71.75,
+          "fontSize": "35.88px",
+          "fontWeight": "500",
+          "lineHeight": "35.88px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 57
+    },
+    {
+      "viewport": 320,
+      "kind": "v3",
+      "width": 320,
+      "height": 720,
+      "scrollWidth": 320,
+      "scrollHeight": 6353,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 16,
+          "y": 142,
+          "w": 288,
+          "h": 58.875,
+          "fontSize": "29.44px",
+          "fontWeight": "500",
+          "lineHeight": "29.44px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 320,
+      "kind": "v2",
+      "width": 320,
+      "height": 720,
+      "scrollWidth": 320,
+      "scrollHeight": 6481,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 16,
+          "y": 188,
+          "w": 288,
+          "h": 141.09375,
+          "fontSize": "48px",
+          "fontWeight": "700",
+          "lineHeight": "47.04px",
+          "color": "rgb(29, 32, 37)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 1
+    },
+    {
+      "viewport": 320,
+      "kind": "original",
+      "width": 320,
+      "height": 720,
+      "scrollWidth": 320,
+      "scrollHeight": 8354,
+      "h1": [
+        {
+          "tag": "H1",
+          "x": 30.96875,
+          "y": 142,
+          "w": 258.046875,
+          "h": 58.875,
+          "fontSize": "29.44px",
+          "fontWeight": "500",
+          "lineHeight": "29.44px",
+          "color": "rgb(1, 1, 1)",
+          "display": "block",
+          "position": "static",
+          "transform": "none"
+        }
+      ],
+      "svg": 56
+    }
+  ],
+  "motionSamples": 36,
+  "motionActive": 18,
+  "motionAnimations": 298,
+  "errors": []
+}

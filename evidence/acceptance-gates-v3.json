@@ -1,0 +1,87 @@
+{
+  "codeCommit": "0bc558da70ef3783c8ed648a43ed6db45048adf1",
+  "runId": 49490528280,
+  "artifacts": [
+    {
+      "id": 16855337139,
+      "name": "v3-browser",
+      "bytes": 3244563,
+      "expired": false
+    },
+    {
+      "id": 16855217652,
+      "name": "v3-static",
+      "bytes": 46689,
+      "expired": false
+    }
+  ],
+  "unitTests": {
+    "pass": 16,
+    "total": 16
+  },
+  "browserChecks": {
+    "pass": 44,
+    "total": 44
+  },
+  "comparisons": [
+    {
+      "viewport": 1440,
+      "v2": 0.21403086419753087,
+      "v3": 0.21046527777777777,
+      "deltaPP": -0.3565586419753103,
+      "status": "IMPROVED_SAMPLED"
+    },
+    {
+      "viewport": 768,
+      "v2": 0.26931126912434894,
+      "v3": 0.24421310424804688,
+      "deltaPP": -2.5098164876302063,
+      "status": "IMPROVED_SAMPLED"
+    },
+    {
+      "viewport": 390,
+      "v2": 0.42664661562765827,
+      "v3": 0.4306264430672014,
+      "deltaPP": 0.39798274395431155,
+      "status": "REGRESSION_HOLD"
+    },
+    {
+      "viewport": 320,
+      "v2": 0.46532986111111113,
+      "v3": 0.4072135416666667,
+      "deltaPP": -5.8116319444444455,
+      "status": "IMPROVED_SAMPLED"
+    }
+  ],
+  "motion": {
+    "samples": 36,
+    "active": 18,
+    "animationObservations": 298
+  },
+  "gates": {
+    "staticLiteralTraversal": "PASS_BOUNDED",
+    "baselineCDNHash": "PASS_24_OF_24",
+    "seedReferences": "PASS_11_OF_11",
+    "dynamicChunkClosure": "HOLD",
+    "duplicateModuleSemantics": "HOLD_6_IDS",
+    "runtimeBindings": "PASS_STATIC_8",
+    "runtimeSemantics": "HOLD",
+    "motionSignatures": "PASS_STATIC",
+    "motionParity": "HOLD",
+    "h1MeasuredTypography": "PASS_SAMPLED",
+    "originalFont": "HOLD",
+    "originalHeroInteraction": "HOLD",
+    "browserLocalE2E": "PASS",
+    "pixelParity": "HOLD",
+    "mobile390PixelRegression": "HOLD",
+    "serverSource": "HOLD",
+    "sourceMaps": "HOLD",
+    "publicDeployment": "NOT_RUN"
+  },
+  "notes": [
+    "V2 and V3 screenshots compared with same original screenshot per viewport; not directly comparable to historical original screenshots across sessions.",
+    "390px H1 measured typography matches, but whole-viewport diff increased; retain typography as independently evidenced, no visual acceptance.",
+    "36 motion samples are repeated observations, not 298 independent animation tracks; screenshot disables animations; no exact motion parity.",
+    "No original media or source copied. No original form submitted."
+  ]
+}
