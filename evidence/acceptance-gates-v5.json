@@ -302,7 +302,7 @@
     "build": "PASS",
     "historicalArchiveIntake": "PASS_CRC_AND_PARSE",
     "staticHistoricalGraph": "PASS_770_IDS_3391_EDGES",
-    "candidateDefault": "HOLD_FULL_PAGE_UNVERIFIED",
+    "candidateDefault": "HOLD_FULL_PAGE_AND_MOTION_UNVERIFIED",
     "browser": "PASS_132_OF_132",
     "mobile390Regression": "PASS_SAMPLED_OPT_IN_VIEWPORT_ONLY",
     "regionalParity": "HOLD",
@@ -313,6 +313,29 @@
     "publicDeployment": "NOT_RUN",
     "candidateViewport": "PASS_SAMPLED_20_OF_20_VS_V2_AND_V3",
     "regionalMapping": "HOLD_DASHBOARD_CONVERSATION",
-    "regionalCoverage": "PARTIAL"
+    "regionalCoverage": "PARTIAL",
+    "finalRegionalProtocol": "IN_PROGRESS"
+  },
+  "finalProtocol": {
+    "runId": 49496863332,
+    "codeCommit": "b3c1fccd438cbfcd6d357ce6d3f3d942077c73c6",
+    "jobs": [
+      {
+        "name": "build",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v5-final-browser",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "artifacts": [],
+    "unitTests": {
+      "pass": 24,
+      "total": 24
+    },
+    "browser": null
   }
 }

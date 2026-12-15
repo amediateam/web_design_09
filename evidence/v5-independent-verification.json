@@ -1,0 +1,71 @@
+{
+  "artifactId": 16856733733,
+  "method": "PIL RGB conversion, mean absolute channel difference over each retained first-trial viewport screenshot, 0-255",
+  "measurements": [
+    {
+      "viewport": 1440,
+      "v2": 22.684,
+      "v3": 19.016,
+      "v5": 14.138
+    },
+    {
+      "viewport": 768,
+      "v2": 27.744,
+      "v3": 23.408,
+      "v5": 17.375
+    },
+    {
+      "viewport": 390,
+      "v2": 37.294,
+      "v3": 33.682,
+      "v5": 18.361
+    },
+    {
+      "viewport": 320,
+      "v2": 44.439,
+      "v3": 39.393,
+      "v5": 27.607
+    }
+  ],
+  "verified": {
+    "uniqueRegions": 660,
+    "uniqueProfiles": 80,
+    "measuredRatios": 540,
+    "coverageRange": 540
+  },
+  "meanScrollHeight": [
+    {
+      "viewport": 1440,
+      "original": 7369,
+      "v2": 4578,
+      "v3": 4489,
+      "v5": 4960
+    },
+    {
+      "viewport": 768,
+      "original": 8256,
+      "v2": 4688,
+      "v3": 4595,
+      "v5": 4960
+    },
+    {
+      "viewport": 390,
+      "original": 8003,
+      "v2": 6032,
+      "v3": 5963,
+      "v5": 6597
+    },
+    {
+      "viewport": 320,
+      "original": 8339,
+      "v2": 6481,
+      "v3": 6353,
+      "v5": 6802
+    }
+  ],
+  "limitations": [
+    "The original-390.png retained in first V5 artifact has a visually blank hero art region, while original-1440.png shows the network illustration. The renderer/visibility cause is not established.",
+    "Pixelmatch threshold 0.1 with default antialias handling is not exact RGB equality; screenshots sampled with reduced motion. MAE is first-trial only.",
+    "Full page pixel parity and normal motion not accepted."
+  ]
+}
