@@ -1,0 +1,440 @@
+{
+  "resources": 49,
+  "maps": 24,
+  "validMaps": 0,
+  "holds": [
+    "Transitive chunks, runtime consumers, exact source recovery and visual parity not established"
+  ],
+  "firstStatus": 200,
+  "htmlBytes": 349897,
+  "htmlHash": "190196fe03909888b8853d22626c9c1846854df94eea7f4a4018be87ea636e91",
+  "signals": {
+    "nextAssets": true,
+    "nextData": false,
+    "nextFlight": true,
+    "viteMarker": false
+  },
+  "assetHosts": {
+    "https://dotcom.workos.com": 25,
+    "https://js-na1.hs-scripts.com": 1
+  },
+  "discoveredAssets": 24,
+  "resourceSummary": [
+    {
+      "url": "https://workos.com/atlas?ref=onepagelove",
+      "status": 200,
+      "bytes": 349897,
+      "sha256": "190196fe03909888b8853d22626c9c1846854df94eea7f4a4018be87ea636e91"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p60-l0c4v6nf.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 1433,
+      "sha256": "d2aa48f132780d3fe0c62cbdadcd10ebe7db5d285448d91938b2c9e599b73939"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p60-l0c4v6nf.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1dj790e10krlu.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 178735,
+      "sha256": "5da43d9c977c40c6d8b0b957bb409795e1595725e93bd734fd83aef4495424f0"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1dj790e10krlu.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3ovf6emc4rhlk.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 27372,
+      "sha256": "9b6f1ca6569d1e82bb30d701914be24e88d4728b44b846c999094598a4d298cd"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3ovf6emc4rhlk.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/03ne3gyipnjqd.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 2459,
+      "sha256": "b72d762eb7e478d93394780c08e81d7554b4f5d1e7051288d4319e0372903f82"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/03ne3gyipnjqd.css.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1oiatoh-5-u7e.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 14643,
+      "sha256": "187dee7c52d60c19df5bdcc2592a1c7db9fe0faf2acf0df9f78cf222e3495dfd"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1oiatoh-5-u7e.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p84k9jqpxw2v.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 31251,
+      "sha256": "0aeb25d12440b57e884a2b6e9772029b21f6f1303b340718dbd04bab1887a65c"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p84k9jqpxw2v.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ye4e467653t.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 131767,
+      "sha256": "8ea91b3675307e65f2f156638eed0bd091937c1d854717d4928895892bd5c0ba"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ye4e467653t.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1bx88rgo28sjp.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 228210,
+      "sha256": "7f6aa564ece1b5690cb5f580e81fb2c50e2c30e5accd307038735f9b9f2a894a"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1bx88rgo28sjp.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1ugs2b0_hd7r1.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 27934,
+      "sha256": "f7b20fbe106452a2fe5b56397f7254551ecd9b38934cb2b030cf622f68d15ece"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1ugs2b0_hd7r1.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/turbopack-23usbtqsi35p8.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 11224,
+      "sha256": "b6ea916bc9db397e79448f4ddf5d03d9968d9da9915f969fe575ffc2cd560a9f"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/turbopack-23usbtqsi35p8.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3l_5fsp1syigt.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 14056,
+      "sha256": "88fe9b694bef79bfedab09c98ea559e3775b49ee41c7a77b79a6a56be997b129"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3l_5fsp1syigt.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ikyd-gc1cvv.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 24438,
+      "sha256": "a15612338db8e0896a7dede6c4e08a8ce599eef8bc0e2d38f5956477cb06f0c1"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ikyd-gc1cvv.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0gg7fnd_wzx7s.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 26068,
+      "sha256": "e16c56e09274bea70cd5155f70aaf3b6cd9248735f4971dc8a608ca8acafff4c"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0gg7fnd_wzx7s.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3vazmhskver9m.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 50668,
+      "sha256": "c62b74e80c1a32baa3ea2cbbd3878ee855a138bddef516a63d1226ce752f811c"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3vazmhskver9m.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1d4t77bgvgiwm.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 14297,
+      "sha256": "b71ff5287b04297b75d20131d3830396d91abf012792b10bdd98a91876022711"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1d4t77bgvgiwm.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3-fm5vyqzm4rk.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 26543,
+      "sha256": "1f1e466df1476c35475b39291f354e4a75e88f295c3d6b25aafea1e548278f9b"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/3-fm5vyqzm4rk.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0d373pxl3_v0u.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 12071,
+      "sha256": "6bf3d98327bb8f5a10148e1fe8ed2d88a47d2cc2d721424d37c3ddc5c3f2199b"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0d373pxl3_v0u.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/03n35giw15v_l.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 24519,
+      "sha256": "d5c9057bd25e82b120f1f7735eed5a11607366b434986ba2bdbfc73908e04476"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/03n35giw15v_l.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1di_497j01g5-.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 20207,
+      "sha256": "1a21efebd6355b55f02b229d8d4df97ecce7acdbdcaef97ce46d00e64c8c0fc4"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/1di_497j01g5-.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2fige44byzvww.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 65959,
+      "sha256": "d3deb3b17ec6c94c46d06a86d1c9f5222200cd52e35fd5550832a1f474f198c6"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2fige44byzvww.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2o5u94vqqf97w.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 58941,
+      "sha256": "da596124f6bcdee894cd8ea26b310eeee61094f60f327f2da561a082f8d62cdc"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/2o5u94vqqf97w.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/05f53ymr-vguq.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 124885,
+      "sha256": "64da1de12d325a495d2ce4a409a377a7dd463952cad0d75d4ef69444b1ce9609"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/05f53ymr-vguq.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/23bk3ihefdgwn.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 26273,
+      "sha256": "8a87a111c33b5ac8e1b61b2417ef8c25cc25e0d4936ce2472b03ad57c983cd2e"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/23bk3ihefdgwn.js.map",
+      "status": 404
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0cz1d0mv5g_q7.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "status": 200,
+      "bytes": 112594,
+      "sha256": "0973c1d64c88adc8e3c950410cb58b288f72118d5965b78049438deb8f2f9683"
+    },
+    {
+      "url": "https://dotcom.workos.com/_next/static/chunks/0cz1d0mv5g_q7.js.map",
+      "status": 404
+    }
+  ],
+  "mapSummary": [
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/2p60-l0c4v6nf.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p60-l0c4v6nf.css.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/1dj790e10krlu.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/1dj790e10krlu.css.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/3ovf6emc4rhlk.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/3ovf6emc4rhlk.css.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/03ne3gyipnjqd.css?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/03ne3gyipnjqd.css.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/1oiatoh-5-u7e.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/1oiatoh-5-u7e.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/2p84k9jqpxw2v.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/2p84k9jqpxw2v.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/37ye4e467653t.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ye4e467653t.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/1bx88rgo28sjp.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/1bx88rgo28sjp.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/1ugs2b0_hd7r1.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/1ugs2b0_hd7r1.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/turbopack-23usbtqsi35p8.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/turbopack-23usbtqsi35p8.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/3l_5fsp1syigt.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/3l_5fsp1syigt.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/37ikyd-gc1cvv.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/37ikyd-gc1cvv.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/0gg7fnd_wzx7s.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/0gg7fnd_wzx7s.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/3vazmhskver9m.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/3vazmhskver9m.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/1d4t77bgvgiwm.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/1d4t77bgvgiwm.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/3-fm5vyqzm4rk.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/3-fm5vyqzm4rk.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/0d373pxl3_v0u.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/0d373pxl3_v0u.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/03n35giw15v_l.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/03n35giw15v_l.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/1di_497j01g5-.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/1di_497j01g5-.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/2fige44byzvww.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/2fige44byzvww.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/2o5u94vqqf97w.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/2o5u94vqqf97w.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/05f53ymr-vguq.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/05f53ymr-vguq.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/23bk3ihefdgwn.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/23bk3ihefdgwn.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    },
+    {
+      "asset": "https://dotcom.workos.com/_next/static/chunks/0cz1d0mv5g_q7.js?dpl=54285d08a6cda26f9eb83dca8e265b690cd3ee5c",
+      "url": "https://dotcom.workos.com/_next/static/chunks/0cz1d0mv5g_q7.js.map",
+      "kind": "adjacent",
+      "status": 404,
+      "valid": false
+    }
+  ]
+}
