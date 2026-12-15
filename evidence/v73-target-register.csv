@@ -1,0 +1,6 @@
+region,inside,tag,duration,observations,paths,delayMin,delayMax,properties,easing
+Workspace,true,SPAN,200,267,25,300,1842.8571428571427,opacity 0->1,"cubic-bezier(0.33, 1, 0.68, 1)"
+Workspace,true,DIV,800,40,2,0,80,opacity or translate,"cubic-bezier(0.16, 1, 0.3, 1)"
+Workspace,true,SPAN,1850,20,1,300,300,HOLD captured fields do not contain animated property,"cubic-bezier(0.4, 0, 0.2, 1)"
+Examples,false,SPAN,200,140,11,1907.142857142857,2550,"opacity 0->1; outside region, not attributed to Examples","cubic-bezier(0.33, 1, 0.68, 1)"
+Examples,true,DIV,800,40,2,0,80,opacity or translate,"cubic-bezier(0.16, 1, 0.3, 1)"

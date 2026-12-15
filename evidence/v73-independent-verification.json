@@ -1,0 +1,170 @@
+{
+  "tablet": {
+    "entries": 5,
+    "byteIdentical": 5
+  },
+  "desktop": {
+    "retainedRGBPairs": 16,
+    "maxChannelMatches": 16
+  },
+  "motion": {
+    "retainedEqualCropLocalRGB": 24,
+    "matched": 24,
+    "positionSpanMax": 0.484375,
+    "timeSpanMax": 78,
+    "fullPageGroups": [
+      {
+        "viewport": 320,
+        "mode": "reduce",
+        "n": 5,
+        "v6": 0.21824759486905396,
+        "candidate": 0.14341463237007693,
+        "better": 5,
+        "heights": [
+          8354,
+          9355,
+          8582
+        ]
+      },
+      {
+        "viewport": 320,
+        "mode": "no-preference",
+        "n": 5,
+        "v6": 0.19317637626937467,
+        "candidate": 0.1172656432067117,
+        "better": 5,
+        "heights": [
+          8354,
+          9355,
+          8582
+        ]
+      },
+      {
+        "viewport": 390,
+        "mode": "reduce",
+        "n": 5,
+        "v6": 0.2178187247038254,
+        "candidate": 0.14677481796699093,
+        "better": 5,
+        "heights": [
+          8003,
+          9034,
+          8279
+        ]
+      },
+      {
+        "viewport": 390,
+        "mode": "no-preference",
+        "n": 5,
+        "v6": 0.2024035694215017,
+        "candidate": 0.12955949715220158,
+        "better": 5,
+        "heights": [
+          8003,
+          9034,
+          8279
+        ]
+      }
+    ],
+    "protectedFailures": [
+      {
+        "region": "Examples",
+        "viewport": 320,
+        "n": 10,
+        "rgb": 2277
+      },
+      {
+        "region": "Examples",
+        "viewport": 390,
+        "n": 10,
+        "rgb": 1535
+      },
+      {
+        "region": "Footer",
+        "viewport": 390,
+        "n": 10,
+        "rgb": 12416
+      }
+    ],
+    "crossModeSettledViewportRGB": {
+      "320": {
+        "original": 7,
+        "v6": 0,
+        "candidate": 0
+      },
+      "390": {
+        "original": 128,
+        "v6": 0,
+        "candidate": 0
+      }
+    },
+    "targetRecords": {
+      "original": 507,
+      "candidate": 120,
+      "total": 627,
+      "summary": [
+        {
+          "region": "Workspace",
+          "inside": true,
+          "tag": "SPAN",
+          "duration": 200,
+          "observations": 267,
+          "paths": 25,
+          "delayMin": 300,
+          "delayMax": 1842.8571428571427,
+          "properties": "opacity 0->1",
+          "easing": "cubic-bezier(0.33, 1, 0.68, 1)"
+        },
+        {
+          "region": "Workspace",
+          "inside": true,
+          "tag": "DIV",
+          "duration": 800,
+          "observations": 40,
+          "paths": 2,
+          "delayMin": 0,
+          "delayMax": 80,
+          "properties": "opacity or translate",
+          "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+        },
+        {
+          "region": "Workspace",
+          "inside": true,
+          "tag": "SPAN",
+          "duration": 1850,
+          "observations": 20,
+          "paths": 1,
+          "delayMin": 300,
+          "delayMax": 300,
+          "properties": "HOLD captured fields do not contain animated property",
+          "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+        },
+        {
+          "region": "Examples",
+          "inside": false,
+          "tag": "SPAN",
+          "duration": 200,
+          "observations": 140,
+          "paths": 11,
+          "delayMin": 1907.142857142857,
+          "delayMax": 2550,
+          "properties": "opacity 0->1; outside region, not attributed to Examples",
+          "easing": "cubic-bezier(0.33, 1, 0.68, 1)"
+        },
+        {
+          "region": "Examples",
+          "inside": true,
+          "tag": "DIV",
+          "duration": 800,
+          "observations": 40,
+          "paths": 2,
+          "delayMin": 0,
+          "delayMax": 80,
+          "properties": "opacity or translate",
+          "easing": "cubic-bezier(0.16, 1, 0.3, 1)"
+        }
+      ]
+    },
+    "scope": "Local exact RGB comparisons only; separate fresh original contexts and actual screenshot timing constrain claims."
+  }
+}

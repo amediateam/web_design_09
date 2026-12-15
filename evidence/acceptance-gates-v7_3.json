@@ -1,11 +1,65 @@
 {
   "baseline": "2f6369fb3034e0cca15271a7f50c612a65eea9e9",
-  "history": "PASS_CI_AND_ARTIFACT_AVAILABILITY",
-  "tablet": "PRESERVED_SOURCE_UNCHANGED_RETEST_PENDING",
-  "desktop": "HOLD_PENDING_UNILATERAL_CONTROL",
-  "mobile": "HOLD_PENDING_PHASE_AND_PROTECTED_GATES",
-  "examples": "HOLD_OBSERVATION_ONLY",
-  "originalMotion": "HOLD",
+  "codeCommit": "648ae95ad93fbcaf09fff8b4a82fb62115a7daf0",
+  "runId": 49516303403,
+  "jobs": [
+    {
+      "name": "build",
+      "id": 152443746407,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v73-motion",
+      "id": 152443746786,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "v73-desktop",
+      "id": 152443747018,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v73-tablet",
+      "id": 152443747024,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16866818569,
+      "name": "v73-tablet",
+      "bytes": 2564399,
+      "expired": false
+    },
+    {
+      "id": 16866614270,
+      "name": "v73-desktop",
+      "bytes": 2800342,
+      "expired": false
+    },
+    {
+      "id": 16866594473,
+      "name": "v73-motion",
+      "bytes": 12971148,
+      "expired": false
+    }
+  ],
+  "history": "PASS_5_ARCHIVES_SHA_CRC",
+  "unitTests": "PASS_34_OF_34",
+  "tablet": "PASS_160_OF_160_5_ARTIFACT_ENTRIES_BYTE_IDENTICAL",
+  "desktop": "REJECTED_ALL_UNILATERAL_STYLE_INTERVENTIONS_32_56_RESIDUAL_HOLD",
+  "desktopDiagnostic": "PASS_120_RECORDS",
+  "desktopFullPage": "HOLD_NOT_RUN_FOR_REJECTED_INTERVENTIONS",
+  "motionOracle": "PASS_120_OF_120_MATCHED_SAMPLED_POSITION_AND_ELAPSED",
+  "mobile": "REJECTED_250_OF_300_20_SETTLED_WORKSPACE_20_EXAMPLES_10_FOOTER_FAIL",
+  "mobileFullPage": "PASS_METRIC_ONLY_20_OF_20",
+  "examples": "HOLD_TARGET_MAPPING_PARTIAL_NO_NEW_CANDIDATE",
+  "originalMotion": "HOLD_1850_PROPERTY_AND_EXACT_TRIGGER_UNKNOWN",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "finalStatus": "LABORATORY_COMPLETE_TABLET_PRESERVED_NEW_CANDIDATES_REJECTED"
 }

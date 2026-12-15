@@ -1,0 +1,60 @@
+{
+  "historical": [
+    {
+      "id": 16863443626,
+      "sha256": "3991858415c3b9b556d9f7725ea617d3d33de520ba5b5ffe98c3b95a5728f5b5",
+      "crc": "PASS",
+      "matchesV72": true
+    },
+    {
+      "id": 16862194918,
+      "sha256": "a83d990a3dc76438c867ef3a1e7b4ed911dd8f172e2f7f2da1ccbf72b4a7725a",
+      "crc": "PASS",
+      "matchesV72": true
+    },
+    {
+      "id": 16863997815,
+      "sha256": "3579add93a866a06395ce3dff5f57b0908e328313940b08dfd3a93e220f56527",
+      "crc": "PASS",
+      "matchesV72": true
+    },
+    {
+      "id": 16863652699,
+      "sha256": "00f213308d74a4cb5d5ee5d7b276062524fd74a1fc1af69c3020b1d69318124a",
+      "crc": "PASS",
+      "matchesV72": true
+    },
+    {
+      "id": 16862079756,
+      "sha256": "74bc034918dd9e05a6249172c9dc2a51cb520d2d8e539f668fe5c413111ba201",
+      "crc": "PASS",
+      "matchesV72": true
+    }
+  ],
+  "new": [
+    {
+      "id": 16866818569,
+      "sha256": "a71ce91e557ebff03e68445dc5d62cf80658a44a061af90b708222fff957ba95",
+      "crc": "PASS",
+      "entries": 5,
+      "byteIdenticalToV72Entries": 5
+    },
+    {
+      "id": 16866614270,
+      "sha256": "3d2d084dd334e0554b1c6a80b117bc6db8ecf26b69fee2aa87b7f30c8a422c00",
+      "crc": "PASS",
+      "entries": 33,
+      "reportBytes": 1045824,
+      "independentRGBPairs": 16
+    },
+    {
+      "id": 16866594473,
+      "sha256": "e855303bb69b4c2831f04877588cf19b31e74c4305b5f39879ab02ec68299121",
+      "crc": "PASS",
+      "entries": 85,
+      "reportBytes": 2086836,
+      "independentLocalRGBTriples": 24
+    }
+  ],
+  "independentScope": "Desktop retained trial1 PNG exact RGB/max-channel, 16 comparisons. Motion retained trial1 viewport local V6/candidate exact RGB equal-crops, 24 comparisons. These are not independent original/local Pixelmatch or full-page recounts."
+}
