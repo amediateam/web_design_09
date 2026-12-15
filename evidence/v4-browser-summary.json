@@ -1,0 +1,361 @@
+{
+  "checks": 72,
+  "passed": 72,
+  "failed": [],
+  "pairs": [
+    {
+      "viewport": 390,
+      "trial": 1,
+      "baseline": 0.43703669947745777,
+      "candidate": 0.43417486936444283,
+      "deltaPP": -0.28618301130149404,
+      "h1Original": 322.921875,
+      "h1Baseline": 358,
+      "h1Candidate": 322.921875
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "baseline": 0.4306264430672014,
+      "candidate": 0.43275003038036214,
+      "deltaPP": 0.21235873131607574,
+      "h1Original": 322.921875,
+      "h1Baseline": 358,
+      "h1Candidate": 322.921875
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "baseline": 0.43044416089439785,
+      "candidate": 0.4325586340989185,
+      "deltaPP": 0.21144732045206283,
+      "h1Original": 322.921875,
+      "h1Baseline": 358,
+      "h1Candidate": 322.921875
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "baseline": 0.43703669947745777,
+      "candidate": 0.43417486936444283,
+      "deltaPP": -0.28618301130149404,
+      "h1Original": 322.921875,
+      "h1Baseline": 358,
+      "h1Candidate": 322.921875
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "baseline": 0.4306264430672014,
+      "candidate": 0.43275003038036214,
+      "deltaPP": 0.21235873131607574,
+      "h1Original": 322.921875,
+      "h1Baseline": 358,
+      "h1Candidate": 322.921875
+    },
+    {
+      "viewport": 320,
+      "trial": 1,
+      "baseline": 0.4072135416666667,
+      "candidate": 0.40717881944444445,
+      "deltaPP": -0.003472222222222765,
+      "h1Original": 258.046875,
+      "h1Baseline": 288,
+      "h1Candidate": 258.046875
+    },
+    {
+      "viewport": 320,
+      "trial": 2,
+      "baseline": 0.40694444444444444,
+      "candidate": 0.4069097222222222,
+      "deltaPP": -0.003472222222222765,
+      "h1Original": 258.046875,
+      "h1Baseline": 288,
+      "h1Candidate": 258.046875
+    },
+    {
+      "viewport": 320,
+      "trial": 3,
+      "baseline": 0.40694444444444444,
+      "candidate": 0.4069097222222222,
+      "deltaPP": -0.003472222222222765,
+      "h1Original": 258.046875,
+      "h1Baseline": 288,
+      "h1Candidate": 258.046875
+    },
+    {
+      "viewport": 320,
+      "trial": 4,
+      "baseline": 0.4072135416666667,
+      "candidate": 0.40717881944444445,
+      "deltaPP": -0.003472222222222765,
+      "h1Original": 258.046875,
+      "h1Baseline": 288,
+      "h1Candidate": 258.046875
+    },
+    {
+      "viewport": 320,
+      "trial": 5,
+      "baseline": 0.3995052083333333,
+      "candidate": 0.39947048611111113,
+      "deltaPP": -0.003472222222217214,
+      "h1Original": 258.046875,
+      "h1Baseline": 288,
+      "h1Candidate": 258.046875
+    },
+    {
+      "viewport": 768,
+      "trial": 1,
+      "baseline": 0.23489507039388022,
+      "candidate": 0.23489507039388022,
+      "deltaPP": 0,
+      "h1Original": 342.28125,
+      "h1Baseline": 720,
+      "h1Candidate": 342.28125
+    },
+    {
+      "viewport": 768,
+      "trial": 2,
+      "baseline": 0.24421310424804688,
+      "candidate": 0.24421310424804688,
+      "deltaPP": 0,
+      "h1Original": 342.28125,
+      "h1Baseline": 720,
+      "h1Candidate": 342.28125
+    },
+    {
+      "viewport": 768,
+      "trial": 3,
+      "baseline": 0.24421310424804688,
+      "candidate": 0.24421310424804688,
+      "deltaPP": 0,
+      "h1Original": 342.28125,
+      "h1Baseline": 720,
+      "h1Candidate": 342.28125
+    },
+    {
+      "viewport": 768,
+      "trial": 4,
+      "baseline": 0.24482091267903647,
+      "candidate": 0.24482091267903647,
+      "deltaPP": 0,
+      "h1Original": 342.28125,
+      "h1Baseline": 720,
+      "h1Candidate": 342.28125
+    },
+    {
+      "viewport": 768,
+      "trial": 5,
+      "baseline": 0.24482091267903647,
+      "candidate": 0.24482091267903647,
+      "deltaPP": 0,
+      "h1Original": 342.28125,
+      "h1Baseline": 720,
+      "h1Candidate": 342.28125
+    },
+    {
+      "viewport": 1440,
+      "trial": 1,
+      "baseline": 0.21027546296296296,
+      "candidate": 0.21025925925925926,
+      "deltaPP": -0.0016203703703698835,
+      "h1Original": 514.515625,
+      "h1Baseline": 1160,
+      "h1Candidate": 514.515625
+    },
+    {
+      "viewport": 1440,
+      "trial": 2,
+      "baseline": 0.21046527777777777,
+      "candidate": 0.21044907407407407,
+      "deltaPP": -0.0016203703703698835,
+      "h1Original": 514.515625,
+      "h1Baseline": 1160,
+      "h1Candidate": 514.515625
+    },
+    {
+      "viewport": 1440,
+      "trial": 3,
+      "baseline": 0.21146450617283952,
+      "candidate": 0.2114483024691358,
+      "deltaPP": -0.001620370370372659,
+      "h1Original": 514.515625,
+      "h1Baseline": 1160,
+      "h1Candidate": 514.515625
+    },
+    {
+      "viewport": 1440,
+      "trial": 4,
+      "baseline": 0.21046527777777777,
+      "candidate": 0.21044907407407407,
+      "deltaPP": -0.0016203703703698835,
+      "h1Original": 514.515625,
+      "h1Baseline": 1160,
+      "h1Candidate": 514.515625
+    },
+    {
+      "viewport": 1440,
+      "trial": 5,
+      "baseline": 0.3354421296296296,
+      "candidate": 0.3354259259259259,
+      "deltaPP": -0.0016203703703698835,
+      "h1Original": 514.515625,
+      "h1Baseline": 1160,
+      "h1Candidate": 514.515625
+    }
+  ],
+  "aggregates": [
+    {
+      "viewport": 390,
+      "n": 5,
+      "baseline": 0.4331540891967432,
+      "candidate": 0.43328168671770567,
+      "deltaPP": 0.012759752096245247,
+      "improved": 2,
+      "worse": 3,
+      "h1WidthError": 0
+    },
+    {
+      "viewport": 320,
+      "n": 5,
+      "baseline": 0.40556423611111114,
+      "candidate": 0.4055295138888889,
+      "deltaPP": -0.0034722222222216548,
+      "improved": 5,
+      "worse": 0,
+      "h1WidthError": 0
+    },
+    {
+      "viewport": 768,
+      "n": 5,
+      "baseline": 0.24259262084960936,
+      "candidate": 0.24259262084960936,
+      "deltaPP": 0,
+      "improved": 0,
+      "worse": 0,
+      "h1WidthError": 0
+    },
+    {
+      "viewport": 1440,
+      "n": 5,
+      "baseline": 0.23562253086419754,
+      "candidate": 0.23560632716049384,
+      "deltaPP": -0.0016203703703704386,
+      "improved": 5,
+      "worse": 0,
+      "h1WidthError": 0
+    }
+  ],
+  "geometryProfiles": 60,
+  "originalProfiles": 20,
+  "originalSectionCounts": [
+    {
+      "viewport": 390,
+      "trial": 1,
+      "sections": 7
+    },
+    {
+      "viewport": 390,
+      "trial": 2,
+      "sections": 7
+    },
+    {
+      "viewport": 390,
+      "trial": 3,
+      "sections": 7
+    },
+    {
+      "viewport": 390,
+      "trial": 4,
+      "sections": 7
+    },
+    {
+      "viewport": 390,
+      "trial": 5,
+      "sections": 7
+    },
+    {
+      "viewport": 320,
+      "trial": 1,
+      "sections": 7
+    },
+    {
+      "viewport": 320,
+      "trial": 2,
+      "sections": 7
+    },
+    {
+      "viewport": 320,
+      "trial": 3,
+      "sections": 7
+    },
+    {
+      "viewport": 320,
+      "trial": 4,
+      "sections": 7
+    },
+    {
+      "viewport": 320,
+      "trial": 5,
+      "sections": 7
+    },
+    {
+      "viewport": 768,
+      "trial": 1,
+      "sections": 7
+    },
+    {
+      "viewport": 768,
+      "trial": 2,
+      "sections": 7
+    },
+    {
+      "viewport": 768,
+      "trial": 3,
+      "sections": 7
+    },
+    {
+      "viewport": 768,
+      "trial": 4,
+      "sections": 7
+    },
+    {
+      "viewport": 768,
+      "trial": 5,
+      "sections": 7
+    },
+    {
+      "viewport": 1440,
+      "trial": 1,
+      "sections": 7
+    },
+    {
+      "viewport": 1440,
+      "trial": 2,
+      "sections": 7
+    },
+    {
+      "viewport": 1440,
+      "trial": 3,
+      "sections": 7
+    },
+    {
+      "viewport": 1440,
+      "trial": 4,
+      "sections": 7
+    },
+    {
+      "viewport": 1440,
+      "trial": 5,
+      "sections": 7
+    }
+  ],
+  "sectionRecords": 460,
+  "svgRecords": 1027,
+  "motionSamples": 32,
+  "activeSamples": 16,
+  "keyframeObservations": 1236,
+  "heroSamples": 32,
+  "holds": [],
+  "errors": []
+}

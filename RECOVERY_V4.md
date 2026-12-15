@@ -4,3 +4,15 @@ V4: bounded repeated browser measurement (5 fresh contexts at each of four viewp
 
 ## Measured acceptance
 Run 49491547423, code 44b67b46c86a68387303893129771984cd9c83a4. Build PASS, 18/18 tests, 708ms build. Static PASS: 40 CDN assets, 24/24 historical hashes, 637 factories, 770 IDs, 3391 candidate edges, 0 parse errors, 8 runtime structural records. Identical factory bytes: 42998,88759; distinct: 570606,367305,757519,52290 (HOLD runtime semantics). Binary artifacts were not downloaded; static summary frozen from actual CI logs. Browser status: in_progress/pending. No browser results claimed. Candidate stays opt-in; no direct contemporaneous V2 comparison, no proof of historical mobile regression closure, and no promotion. Evidence-only commit skips CI, tested code unchanged. No deployment.
+
+## Completed browser acceptance
+All 3 jobs in run 49491547423 completed successfully. 72/72 browser checks, 20 independently created context trials (5 per viewport), 40 original-local pixel diff values, 60 geometry profiles (20 original, 20 V3 baseline, 20 V4 candidate), 460 section records including 140 original sections, 1027 SVG records, 32 motion observations (16 active), 1236 sampled keyframe entries and 32 hero pointer/scroll observations. These counts are observations, not unique components or tracks. No browser holds or errors. H1 width matches exactly in 20/20 paired trials; H1 height preservation passed. Original seven sections detected in every original profile.
+
+| Width | V3 mean diff | V4 candidate mean diff | delta pp | improved / worse |
+|---|---:|---:|---:|---|
+| 390 | 43.3154% | 43.3282% | 0.0128 | 2/5 / 3/5 |
+| 320 | 40.5564% | 40.5530% | -0.0035 | 5/5 / 0/5 |
+| 768 | 24.2593% | 24.2593% | 0.0000 | 0/5 / 0/5 |
+| 1440 | 23.5623% | 23.5606% | -0.0016 | 5/5 / 0/5 |
+
+390px candidate is worse in 3/5 trials, mean +0.01276 pp. REJECTED for default promotion; candidate remains opt-in. Historical V2-relative regression not closed: V4 comparison used V3 only. Desktop and small-mobile changes are very small, and tablet unchanged; no material full viewport improvement demonstrated. Original screenshots vary across fresh loads; compare only paired values. No exact original motion, hero state machine, navigation behavior, section-level parity or server source established. Full geometry and keyframe records reside in CI artifact; only log-derived summaries were inspected directly, binary artifact contents not downloaded. Artifacts: v4-browser 16856277579 (2257022 bytes); v4-static 16855518225 (49703 bytes). No code changes in this evidence-only commit. No deployment.

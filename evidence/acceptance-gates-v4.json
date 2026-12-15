@@ -4,8 +4,8 @@
   "jobs": [
     {
       "name": "v4-browser",
-      "status": "in_progress",
-      "conclusion": null
+      "status": "completed",
+      "conclusion": "success"
     },
     {
       "name": "build",
@@ -19,6 +19,12 @@
     }
   ],
   "artifacts": [
+    {
+      "id": 16856277579,
+      "name": "v4-browser",
+      "bytes": 2257022,
+      "expired": false
+    },
     {
       "id": 16855518225,
       "name": "v4-static",
@@ -47,7 +53,60 @@
     ],
     "runtimeCandidates": 8
   },
-  "browser": null,
+  "browser": {
+    "checks": 72,
+    "passed": 72,
+    "failed": [],
+    "aggregates": [
+      {
+        "viewport": 390,
+        "n": 5,
+        "baseline": 0.4331540891967432,
+        "candidate": 0.43328168671770567,
+        "deltaPP": 0.012759752096245247,
+        "improved": 2,
+        "worse": 3,
+        "h1WidthError": 0
+      },
+      {
+        "viewport": 320,
+        "n": 5,
+        "baseline": 0.40556423611111114,
+        "candidate": 0.4055295138888889,
+        "deltaPP": -0.0034722222222216548,
+        "improved": 5,
+        "worse": 0,
+        "h1WidthError": 0
+      },
+      {
+        "viewport": 768,
+        "n": 5,
+        "baseline": 0.24259262084960936,
+        "candidate": 0.24259262084960936,
+        "deltaPP": 0,
+        "improved": 0,
+        "worse": 0,
+        "h1WidthError": 0
+      },
+      {
+        "viewport": 1440,
+        "n": 5,
+        "baseline": 0.23562253086419754,
+        "candidate": 0.23560632716049384,
+        "deltaPP": -0.0016203703703704386,
+        "improved": 5,
+        "worse": 0,
+        "h1WidthError": 0
+      }
+    ],
+    "motionSamples": 32,
+    "originalProfiles": 20,
+    "geometryProfiles": 60,
+    "sectionRecords": 460,
+    "svgRecords": 1027,
+    "keyframeObservations": 1236,
+    "heroSamples": 32
+  },
   "gates": {
     "build": "PASS",
     "static": "PASS_BOUNDED",
@@ -55,15 +114,18 @@
     "runtimeBehavior": "HOLD",
     "duplicateFactoryBytes": "PASS_CLASSIFIED",
     "duplicateRuntimeSelection": "HOLD",
-    "browserMeasurement": "IN_PROGRESS",
-    "candidatePromotion": "HOLD_OPT_IN",
-    "mobile390Regression": "HOLD",
+    "browserMeasurement": "PASS_72_OF_72",
+    "candidatePromotion": "REJECTED_MIXED_VISUAL_RESULTS_OPT_IN_ONLY",
+    "mobile390Regression": "HOLD_3_OF_5_WORSE",
     "originalStateMachine": "HOLD",
     "motionParity": "HOLD",
     "fullSectionParity": "HOLD",
     "pixelParity": "HOLD",
     "sourceMaps": "HOLD",
-    "publicDeployment": "NOT_RUN"
+    "publicDeployment": "NOT_RUN",
+    "h1WidthCandidate": "PASS_SAMPLED_20_OF_20",
+    "geometryInventory": "PASS_MEASURED_NOT_PARITY",
+    "motionKeyframeInventory": "PASS_SAMPLED_NOT_PARITY"
   },
   "limitations": [
     "Candidate comparison against V3 default only, not contemporaneous V2. Even improvement vs V3 alone cannot close historical V2-relative regression.",
