@@ -1,0 +1,5 @@
+html:is([data-geometry="v79-graphical"],[data-geometry="v79-static"]) body{background:#fff}
+@media(width:320px) and (height:720px) and (resolution:1dppx){html:is([data-geometry="v79-graphical"],[data-geometry="v79-static"]) .v75-workspace{padding-bottom:.484375px}}
+.v79-stage .v79-image-track{display:flex!important;position:absolute;left:144.021px;top:267.071px;width:281.453px;height:97.047px;gap:3px;overflow:hidden}
+.v79-stage .v79-image-track img{display:block;width:calc((100% - 6px)/3);height:100%;object-fit:contain}
+.v79-stage .v79-bar-track{display:block!important;position:absolute;left:452.827px;height:2.20038px;border-radius:2px}

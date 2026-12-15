@@ -1,0 +1,12 @@
+{
+  "baseline": "08a058f1fbc7fad505f751e788cd36ec53373431",
+  "history": "PASS_SIX_ARCHIVES",
+  "frozen": "HOLD_PENDING_CI",
+  "natural": "HOLD_PENDING_CI",
+  "graphical": "HOLD_PENDING_CI",
+  "coverage": "HOLD_PENDING_CI",
+  "mobile390": "HOLD",
+  "desktop": "HOLD",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}
