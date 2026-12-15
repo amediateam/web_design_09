@@ -15,7 +15,7 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs && node --check scripts/v75-geometry.mjs && node --check scripts/v75-acceptance.mjs && node --check scripts/v75-phase.mjs && node --check scripts/v76-static.mjs && node --check scripts/v76-fallback.mjs && node --check scripts/v76-residual.mjs && node --check scripts/v76-reveal.mjs && node --check scripts/v76-reveal-acceptance.mjs
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs && node --check scripts/v75-geometry.mjs && node --check scripts/v75-acceptance.mjs && node --check scripts/v75-phase.mjs && node --check scripts/v76-static.mjs && node --check scripts/v76-fallback.mjs && node --check scripts/v76-residual.mjs && node --check scripts/v76-reveal.mjs && node --check scripts/v76-reveal-acceptance.mjs && node --check scripts/v77-motion.mjs && node --check scripts/v77-paint.mjs
       - run: npm test
       - run: npm run build
   v76-reveal:
@@ -52,3 +52,77 @@ jobs:
         with:
           name: v76-reveal-acceptance
           path: .audit/v76-reveal-acceptance/
+  v77-motion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/v77-motion.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v77-motion
+          path: .audit/v77-motion/
+  v77-paint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/v77-paint.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v77-paint
+          path: .audit/v77-paint/
+  v77-static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/v76-static.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v77-static
+          path: .audit/v76-static/
+  v77-tablet:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - uses: actions/download-artifact@v4
+        with:
+          name: v7-browser
+          run-id: 49503281816
+          github-token: ${{ github.token }}
+          path: .audit/v7-reference
+      - run: node scripts/browser-v72-tablet.mjs v72-tablet
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v77-tablet
+          path: .audit/v72-tablet/
