@@ -1,0 +1,11 @@
+mode,trial,full_pair1,full_pair2,header_pair1,header_pair2,max_capture_bracket_ms,full_status
+no-preference,1,175344,33430,2772,0,44,HOLD
+no-preference,2,12752,36287,0,0,194.5,HOLD
+no-preference,3,174205,33351,2772,0,71.1,HOLD
+no-preference,4,174044,31085,2772,0,78.9,HOLD
+no-preference,5,173907,33454,2772,0,39.3,HOLD
+reduce,1,152248,0,2772,0,123.6,HOLD
+reduce,2,152248,0,2772,0,49.5,HOLD
+reduce,3,152248,0,2772,0,51.2,HOLD
+reduce,4,152248,0,2772,0,46.4,HOLD
+reduce,5,152248,0,2772,0,48.9,HOLD

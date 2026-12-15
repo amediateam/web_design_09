@@ -1,13 +1,118 @@
 {
   "baseline": "56f0ea271bce2cf21e62f6586323b2d03e0884bc",
-  "history": "PASS_HEAD_RUNS_FOUR_ARCHIVES",
-  "counter": "HOLD_PENDING_CI",
-  "entry": "HOLD",
-  "multiClock": "HOLD_PENDING_CI",
-  "integer": "HOLD_PENDING_CI",
-  "candidate": "NOT_IMPLEMENTED_PENDING_EVIDENCE",
-  "container": "NOT_PROMOTED",
-  "mobile390": "HOLD",
+  "testedCommit": "32044db27ecc69ac3a229656745f078418617901",
+  "runId": 49558072709,
+  "jobs": [
+    {
+      "id": 152589942908,
+      "name": "v82-counters",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943283,
+      "name": "v82-reveal",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943298,
+      "name": "v82-static",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943302,
+      "name": "v82-container",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943371,
+      "name": "build",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943394,
+      "name": "v82-container-local",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943456,
+      "name": "v82-integer",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943505,
+      "name": "v82-tablet",
+      "conclusion": "success"
+    },
+    {
+      "id": 152589943506,
+      "name": "v82-closing",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16888360136,
+      "name": "v82-tablet",
+      "bytes": 2564399
+    },
+    {
+      "id": 16887982432,
+      "name": "v82-container-local",
+      "bytes": 2688626
+    },
+    {
+      "id": 16887343195,
+      "name": "v82-closing",
+      "bytes": 4463890
+    },
+    {
+      "id": 16887298208,
+      "name": "v82-counters",
+      "bytes": 2982392
+    },
+    {
+      "id": 16887069660,
+      "name": "v82-reveal",
+      "bytes": 2688601
+    },
+    {
+      "id": 16886983128,
+      "name": "v82-integer",
+      "bytes": 101006
+    },
+    {
+      "id": 16886564037,
+      "name": "v82-container",
+      "bytes": 4463901
+    },
+    {
+      "id": 16886144367,
+      "name": "v82-static",
+      "bytes": 4463844
+    }
+  ],
+  "unitTests": "65/65",
+  "acceptedStatic": "190/190",
+  "acceptedReveal": "155/155",
+  "acceptedOriginalClosing": "200/200",
+  "tablet": "160/160_5_IDENTICAL_FILES",
+  "containerLocal": "155/155",
+  "containerOriginal": "200/200",
+  "counterMapping": "PASS_9_TARGETS_10_CONTEXTS",
+  "counterNatural": "PASS_OBSERVED_45_MONOTONIC_NORMAL_TRAJECTORIES",
+  "reduced": "PASS_OBSERVED_45_CONSTANT_TERMINAL_TRAJECTORIES",
+  "counterExactDurationEasing": "HOLD",
+  "counterCandidate": "NOT_IMPLEMENTED_ACTIVE_HOLDOUT_153_OF_492",
+  "multiClock": "PASS_919_SAMPLES_6417_MUTATION_RECORDS_60_CAPTURE_BRACKETS",
+  "exactTrigger": "HOLD",
+  "compositor": "HOLD",
+  "entry": "HOLD_FULL_VIEWPORT_CONTROL_0_OF_10_REGION_ONLY_1_OF_10",
+  "integer": "FLOOR255_600_OF_960_NEW_HOLDOUT_INTERVAL_960_OF_960_DIAGNOSTIC",
+  "mobile390": "HOLD_NO_ZERO_RGB_FIX",
   "desktop": "HOLD",
-  "deployment": "NOT_RUN"
+  "container": "NOT_PROMOTED",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN",
+  "independent": "44_MATCHED_CI_IMAGE_RECORDS_4_CROSS_TERMINAL_ZERO_256_MODEL_SAMPLES_5_TABLET_FILES",
+  "finalStatus": "LABORATORY_COMPLETE_NUMERIC_TRAJECTORIES_OBSERVED_EXACT_COUNTER_AND_ENTRY_HOLD"
 }

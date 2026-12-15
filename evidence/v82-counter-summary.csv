@@ -1,0 +1,10 @@
+target_index,label,terminal_display,first_change_min_ms,first_change_max_ms,last_change_min_ms,last_change_max_ms,observed_span_min_ms,observed_span_max_ms,sample_changes_min,sample_changes_max
+0,New leads,"1,200",250.5,253,1750.5,1754.7,1497.7,1503.9,28,30
+1,Deals won,48,350.5,387,1450.8,1508.8,1063.8,1158.3,17,18
+2,Lead conversion,4.0%,450.6,500.8,1550.7,1553.2,1049.9,1102.6,16,17
+3,Avg. deal value,"$2,000",550.7,551,2100.6,2100.8,1549.6,1550.1,31,31
+4,Revenue,"$96,000",650.5,650.8,2350.5,2357,1700,1706.2,35,35
+5,Leads,"1,200",750.6,754.1,2250.6,2254.5,1500,1501.6,30,30
+6,Qualified,360,850.7,857.5,2250.6,2254.5,1393.2,1403.7,27,27
+7,Demos,120,950.5,950.8,2200.6,2208.7,1250,1258,22,23
+8,Won,48,1050.7,1054.3,2150.8,2208.7,1100.1,1155.1,18,18

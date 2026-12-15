@@ -1,0 +1,83 @@
+{
+  "method": "descriptive shared power ease-out model, least squares normalized by target endpoint; trials 1-3 fit, trials 4-5 untouched temporal holdout; observed endpoint shared; time relative to scroll, not internal clock",
+  "parameters": {
+    "onsetMs": 228.86470763,
+    "staggerMs": 99.77033151,
+    "durationMs": 2086.36278836,
+    "power": 6.19065919
+  },
+  "train": {
+    "n": 2466,
+    "exactRounded": 1999,
+    "active": 732,
+    "activeExact": 272,
+    "normalizedMAE": 0.0015560488396228974,
+    "activeNormalizedMAE": 0.004796678675814277
+  },
+  "holdout": {
+    "n": 1656,
+    "exactRounded": 1313,
+    "active": 492,
+    "activeExact": 153,
+    "normalizedMAE": 0.0017059919029967113,
+    "activeNormalizedMAE": 0.005437262121247252,
+    "maxNormalizedError": 0.03523053085206921
+  },
+  "holdoutActiveByTarget": [
+    [
+      0,
+      60,
+      10,
+      4.125468485522464
+    ],
+    [
+      1,
+      46,
+      36,
+      0.33834002847580846
+    ],
+    [
+      2,
+      44,
+      32,
+      0.03412893526287167
+    ],
+    [
+      3,
+      62,
+      9,
+      8.271850717901142
+    ],
+    [
+      4,
+      68,
+      1,
+      391.97575484954575
+    ],
+    [
+      5,
+      60,
+      6,
+      5.0972612281108205
+    ],
+    [
+      6,
+      56,
+      8,
+      1.7145930281856157
+    ],
+    [
+      7,
+      50,
+      18,
+      0.7527675626123584
+    ],
+    [
+      8,
+      46,
+      33,
+      0.417277748220665
+    ]
+  ],
+  "decision": "REJECT_EXACT_TRAJECTORY_PARITY_NO_RUNTIME_CANDIDATE"
+}

@@ -1,0 +1,72 @@
+{
+  "archives": [
+    {
+      "id": 16886983128,
+      "sha256": "c09b159235d7611f8a1e2ce9264cd34809a5b8fb553f64a15d9337aa711fd9a3",
+      "entries": 21,
+      "crc": "PASS"
+    },
+    {
+      "id": 16887343195,
+      "sha256": "5fbacd40b61f77392a450e95060d61df20c96b59401a5f545e32286cec54a7d9",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16887298208,
+      "sha256": "4726e63e86bc01cf0232fbe3b621a9aa932dbf5ef92a8c6147765db852fa639e",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16887069660,
+      "sha256": "7e499282078e1cf424b7371e6e2539f7b9db7ddc05a58fbd2c0b9f023544bf60",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16886144367,
+      "sha256": "3c362f80d621256e94f0289af38e443e288f79cfaab3212ac50dc5e70c2c5439",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16887982432,
+      "sha256": "9c12b658480d39304fe54860c0182622c098277646496dee56769e3f60ddc25f",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16886564037,
+      "sha256": "fdccc33aaad25d77761b43d292e4c7a71ef928cb1e7c5dc8eff7914ab14e4e37",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16888360136,
+      "sha256": "e96e67382059e95f75c485615e7c0966579dfedaa67dd9c0730163769656befd",
+      "entries": 5,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "terminalTriples": 12,
+    "fullOverlap": 12,
+    "localRGB": 8,
+    "rasterPairs": 10,
+    "preEntryTriples": 2,
+    "totalCI": 44,
+    "crossTerminal": 4,
+    "total": 48,
+    "modelSamples": 256,
+    "tabletIdentical": 5
+  },
+  "allCIRecountsMatch": true,
+  "crossTerminalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "scope": "Retained trial1 PNG independent Python YIQ/AA threshold .1 and signed RGB. Pre-entry triple record includes two full and two ROI comparisons. Predictions rechecked across six fixed formulas. Not an all-trial independent image claim."
+}
