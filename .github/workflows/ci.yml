@@ -15,16 +15,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs
       - run: npm test
       - run: npm run build
-  v71-variants:
+  v72-tablet:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
-    strategy:
-      fail-fast: false
-      matrix:
-        variant: [v71-workspace-phase]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -39,9 +35,60 @@ jobs:
           run-id: 49503281816
           github-token: ${{ github.token }}
           path: .audit/v7-reference
-      - run: node scripts/browser-v71.mjs ${{ matrix.variant }}
+      - run: node scripts/browser-v72-tablet.mjs v72-tablet
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ${{ matrix.variant }}
-          path: .audit/${{ matrix.variant }}/
+          name: v72-tablet
+          path: .audit/v72-tablet/
+  v72-fallback:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/v72-fallback.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v72-fallback
+          path: .audit/v72-fallback/
+  v72-raster:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/v72-raster.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v72-raster
+          path: .audit/v72-raster/
+  v72-mobile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/v72-mobile.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v72-mobile
+          path: .audit/v72-mobile/

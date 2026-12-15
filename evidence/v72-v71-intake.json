@@ -1,0 +1,30 @@
+{
+  "baseline": "017afd5d9d09c46c47a993a1f28b072e685f924b",
+  "artifact": 16863092302,
+  "sha256": "9bd34825922883f2a75d196997e4db4d084bd4a9c407e5facbe92ce666087555",
+  "crc": "PASS",
+  "entries": 9,
+  "pairs": 20,
+  "regions": 200,
+  "independent": {
+    "modePairs": 2,
+    "crop": [
+      1440,
+      976
+    ],
+    "rgb": 32,
+    "rows": [
+      476,
+      477,
+      479,
+      480
+    ],
+    "maxChannelHistogram": {
+      "1": 16,
+      "2": 8,
+      "3": 8
+    },
+    "identicalCoordinates": true
+  },
+  "scope": "Retained V7.1 PNGs, independently compared RGB. No claim of rounded-border causation yet."
+}

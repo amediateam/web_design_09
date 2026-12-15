@@ -1,0 +1,12 @@
+{
+  "baseline": "017afd5d9d09c46c47a993a1f28b072e685f924b",
+  "historicalIntake": "PASS",
+  "tablet": "HOLD_PENDING_CI",
+  "fallback": "HOLD_PENDING_CI",
+  "raster": "HOLD_PENDING_CI",
+  "mobileStates": "HOLD_PENDING_CI",
+  "desktop32": "HOLD",
+  "originalMotion": "HOLD",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}
