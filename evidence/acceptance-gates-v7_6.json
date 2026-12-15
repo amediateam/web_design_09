@@ -1,0 +1,11 @@
+{
+  "baseline": "42fb97d1b7ba6a47309ad8a119636da29dfaa8d2",
+  "history": "PASS_4_KEY_ARCHIVES",
+  "static": "HOLD_PENDING_CI",
+  "fallback": "HOLD_PENDING_CI",
+  "reveal": "HOLD_STATIC_PREREQUISITE",
+  "residual": "HOLD_PENDING_DIAGNOSTIC",
+  "tablet": "PRESERVED_RETEST_PENDING",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}
