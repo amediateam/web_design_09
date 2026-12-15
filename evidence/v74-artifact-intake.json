@@ -1,0 +1,56 @@
+{
+  "historical": [
+    {
+      "id": 16866818569,
+      "sha256": "a71ce91e557ebff03e68445dc5d62cf80658a44a061af90b708222fff957ba95",
+      "crc": "PASS",
+      "matchesV73": true
+    },
+    {
+      "id": 16866614270,
+      "sha256": "3d2d084dd334e0554b1c6a80b117bc6db8ecf26b69fee2aa87b7f30c8a422c00",
+      "crc": "PASS",
+      "matchesV73": true
+    },
+    {
+      "id": 16866594473,
+      "sha256": "e855303bb69b4c2831f04877588cf19b31e74c4305b5f39879ab02ec68299121",
+      "crc": "PASS",
+      "matchesV73": true
+    }
+  ],
+  "new": [
+    {
+      "id": 16868941965,
+      "sha256": "7d576802ee52fb036a3c3130f9ef9c4f0b7fae4da7c95a7b614fa37d48d3286d",
+      "crc": "PASS",
+      "entries": 5,
+      "byteIdenticalToV73Entries": 5
+    },
+    {
+      "id": 16869056825,
+      "sha256": "a52a30d6b97687eb601d177ef9a4a3ca40e9abc289a383fca3f83e19e80db40b",
+      "crc": "PASS",
+      "entries": 41,
+      "reportBytes": 1862174,
+      "independentRGBPairs": 20
+    },
+    {
+      "id": 16867519156,
+      "sha256": "f0a3db0e9865929e05d50970264d9f082920dd7df0e2bb2110ba889b6ccaad0f",
+      "crc": "PASS",
+      "entries": 33,
+      "reportBytes": 6595196,
+      "loads": 20,
+      "samples": 400
+    },
+    {
+      "id": 16868023458,
+      "sha256": "4b4ee7e9005126502aea3368be288c25298a9da50a429d1f973dbfbb073e02ee",
+      "crc": "PASS",
+      "entries": 37,
+      "reportBytes": 229018,
+      "independentLocalRGBPairs": 8
+    }
+  ]
+}

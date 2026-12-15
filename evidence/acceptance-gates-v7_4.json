@@ -1,12 +1,85 @@
 {
   "baseline": "1c6dd25ad3111c25b593a837dae412b4b2a06c55",
+  "codeCommit": "5270b5e01f4013c0270b5da390ec74c66bd3567f",
+  "runId": 49520926471,
+  "jobs": [
+    {
+      "name": "v74-tracks",
+      "id": 152459937839,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v74-tablet",
+      "id": 152459938242,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v74-boundary",
+      "id": 152459938323,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "name": "v74-settled",
+      "id": 152459938367,
+      "status": "completed",
+      "conclusion": "failure"
+    },
+    {
+      "name": "build",
+      "id": 152459938652,
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16869056825,
+      "name": "v74-boundary",
+      "bytes": 3545265,
+      "expired": false
+    },
+    {
+      "id": 16868941965,
+      "name": "v74-tablet",
+      "bytes": 2564399,
+      "expired": false
+    },
+    {
+      "id": 16868023458,
+      "name": "v74-settled",
+      "bytes": 9580491,
+      "expired": false
+    },
+    {
+      "id": 16867519156,
+      "name": "v74-tracks",
+      "bytes": 2584110,
+      "expired": false
+    }
+  ],
   "history": "PASS_CRC_SHA_3_ARCHIVES",
-  "tablet": "PRESERVED_RETEST_PENDING",
-  "settled": "HOLD_PENDING_CI",
-  "animationIntegration": "HOLD_UNTIL_SETTLED_ACCEPTED",
-  "tracks": "HOLD_PENDING_OBSERVATION",
-  "desktop": "HOLD_PENDING_BOUNDARY_TEST",
+  "unitTests": "PASS_34_OF_34",
+  "tablet": "PASS_160_OF_160_5_UNPACKED_FILES_BYTE_IDENTICAL",
+  "tracks": "PASS_OBSERVED_20_LOADS_400_SAMPLES_490_ANIMATION_IDENTITIES",
+  "clipPath1850": "PASS_OBSERVED_5_PATHS_50_IDENTITIES_380_OBSERVATIONS",
+  "stagger200": "PASS_OBSERVED_36_PATHS_360_IDENTITIES",
+  "div800": "PASS_OBSERVED_OPACITY_TRANSLATE",
+  "returnState": "PASS_SAMPLED_EXISTING_IDENTITIES_TERMINAL",
+  "exactTrigger": "HOLD_SCROLL_ASSOCIATION_NOT_EXACT_SOURCE",
+  "settled": "REJECTED_280_OF_320_20_WORKSPACE_20_EXAMPLES_FAIL",
+  "settledPhaseMatch": "PASS_40_OF_40",
+  "settledFullPage": "PASS_METRIC_ONLY_20_OF_20",
+  "animationIntegration": "HOLD_UNTIL_SETTLED_ACCEPTED_NOT_RUN",
+  "desktop": "REJECTED_RADIUS_PERTURBATIONS_NO_IMPROVEMENT_RELATIVE_OFFSET",
+  "desktopBoundary": "PASS_DIAGNOSTIC_120_RECORDS_20_RETAINED_RGB_RECOUNTS",
+  "desktopResidual": "HOLD_32_DPR1_56_DPR2",
+  "desktopFullPage": "NOT_RUN_REJECTED_DIAGNOSTICS",
+  "examples": "HOLD_ORIGINAL_SEMANTIC_MAPPING_AND_PROTECTED_RGB",
   "originalMotion": "HOLD",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "finalStatus": "LABORATORY_COMPLETE_SEMANTIC_TRACKS_DISCOVERED_TABLET_PRESERVED_CANDIDATES_REJECTED"
 }

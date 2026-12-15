@@ -1,0 +1,177 @@
+{
+  "tablet": {
+    "byteIdenticalUnpacked": 5
+  },
+  "boundary": {
+    "retainedPairs": 20,
+    "rgbAndMaxChannelMatches": 20,
+    "dpr1Residual": 32,
+    "dpr2Residual": 56,
+    "artBox": {
+      "x": 131,
+      "y": 274.09375,
+      "w": 269,
+      "h": 210,
+      "radius": "8px"
+    },
+    "radiusMinus": [
+      43,
+      104
+    ],
+    "radiusPlus": [
+      36,
+      120
+    ],
+    "relativeMinus": [
+      32,
+      56
+    ],
+    "relativePlus": [
+      32,
+      56
+    ],
+    "boundsDpr1": [
+      131,
+      476,
+      1308,
+      480
+    ],
+    "boundsDpr2": [
+      262,
+      953,
+      2617,
+      963
+    ]
+  },
+  "tracks": {
+    "loads": 20,
+    "samples": 400,
+    "observations": 3756,
+    "identities": 490,
+    "identityScope": "Unique Animation object reference per browser page, not global original source tracks",
+    "families": [
+      {
+        "region": "Workspace",
+        "target": "DIV",
+        "property": "opacity",
+        "duration": 800,
+        "observations": 160,
+        "identities": 20,
+        "paths": 2,
+        "delay": "0|80",
+        "from": "0",
+        "to": "1",
+        "lastState": "finished",
+        "returnState": "finished",
+        "lastComputed": "1"
+      },
+      {
+        "region": "Workspace",
+        "target": "DIV",
+        "property": "translate",
+        "duration": 800,
+        "observations": 160,
+        "identities": 20,
+        "paths": 2,
+        "delay": "0|80",
+        "from": "0px 18px",
+        "to": "none",
+        "lastState": "finished",
+        "returnState": "finished",
+        "lastComputed": "none"
+      },
+      {
+        "region": "Workspace",
+        "target": "SPAN",
+        "property": "clipPath",
+        "duration": 1850,
+        "observations": 380,
+        "identities": 50,
+        "paths": 5,
+        "delay": "300|450|600|750|900",
+        "from": "inset(0px 100% 0px 0px)",
+        "to": "inset(0px 0% 0px 0px)",
+        "lastState": "idle",
+        "returnState": "idle",
+        "lastComputed": "inset(0px 0% 0px 0px)"
+      },
+      {
+        "region": "Workspace",
+        "target": "SPAN",
+        "property": "opacity",
+        "duration": 200,
+        "observations": 2736,
+        "identities": 360,
+        "paths": 36,
+        "delay": "300..2550 step 2250/35",
+        "from": "0",
+        "to": "1",
+        "lastState": "idle",
+        "returnState": "idle",
+        "lastComputed": "1"
+      },
+      {
+        "region": "Examples",
+        "target": "DIV",
+        "property": "opacity",
+        "duration": 800,
+        "observations": 160,
+        "identities": 20,
+        "paths": 2,
+        "delay": "0|80",
+        "from": "0",
+        "to": "1",
+        "lastState": "finished",
+        "returnState": "finished",
+        "lastComputed": "1"
+      },
+      {
+        "region": "Examples",
+        "target": "DIV",
+        "property": "translate",
+        "duration": 800,
+        "observations": 160,
+        "identities": 20,
+        "paths": 2,
+        "delay": "0|80",
+        "from": "0px 18px",
+        "to": "none",
+        "lastState": "finished",
+        "returnState": "finished",
+        "lastComputed": "none"
+      }
+    ],
+    "notes": "Retained objects sampled at 3000ms and return; idle means not active, computed values were terminal. No exact internal trigger or exhaustive track completeness claimed."
+  },
+  "settled": {
+    "retainedLocalEqualCropPairs": 8,
+    "matched": 8,
+    "phasePositionSpanMax": 0.484375,
+    "phaseTimeSpanMax": 2,
+    "protectedExamplesRGB": [
+      {
+        "viewport": 320,
+        "n": 10,
+        "rgb": 2277
+      },
+      {
+        "viewport": 390,
+        "n": 10,
+        "rgb": 36
+      }
+    ],
+    "protectedFooterRGB": [
+      {
+        "viewport": 320,
+        "n": 10,
+        "rgb": 0
+      },
+      {
+        "viewport": 390,
+        "n": 10,
+        "rgb": 0
+      }
+    ],
+    "scope": "Independent retained RGB and archive structure only; full-page Pixelmatch and all-trial comparisons are CI results."
+  }
+}

@@ -1,0 +1,7 @@
+region,target,property,duration,observations,identities,paths,delay,from,to,lastState,returnState,lastComputed
+Workspace,DIV,opacity,800,160,20,2,0|80,0,1,finished,finished,1
+Workspace,DIV,translate,800,160,20,2,0|80,0px 18px,none,finished,finished,none
+Workspace,SPAN,clipPath,1850,380,50,5,300|450|600|750|900,inset(0px 100% 0px 0px),inset(0px 0% 0px 0px),idle,idle,inset(0px 0% 0px 0px)
+Workspace,SPAN,opacity,200,2736,360,36,300..2550 step 2250/35,0,1,idle,idle,1
+Examples,DIV,opacity,800,160,20,2,0|80,0,1,finished,finished,1
+Examples,DIV,translate,800,160,20,2,0|80,0px 18px,none,finished,finished,none
