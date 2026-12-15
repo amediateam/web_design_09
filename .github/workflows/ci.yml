@@ -16,7 +16,7 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npm test
       - run: npm run build
-  v5-browser:
+  v5-final-browser:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -35,9 +35,9 @@ jobs:
         working-directory: /tmp/atlas-v2
       - run: npm install --no-audit --no-fund && npm run build
         working-directory: /tmp/atlas-v3
-      - run: npm run test:browser:v5
+      - run: npm run test:browser:v5:final
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v5-browser
-          path: .audit/browser-v5/
+          name: v5-final-browser
+          path: .audit/browser-v5-final/

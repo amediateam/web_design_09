@@ -1,0 +1,26 @@
+{
+  "runId": 49495322509,
+  "artifactId": 16856733733,
+  "archiveBytes": 2813842,
+  "sha256": "bb3c7bb7c5b31b103df4fb092539aaa85230bf037141b48fb50afe2a78a3323c",
+  "crc": "PASS_ALL_ENTRIES",
+  "entries": 17,
+  "pngs": 16,
+  "reportBytes": 496581,
+  "records": {
+    "checks": 132,
+    "pairs": 20,
+    "regions": 660,
+    "profiles": 80,
+    "motion": 40,
+    "holds": 0,
+    "errors": 0
+  },
+  "inspection": "Full archive opened and report parsed; V5 screenshot at 390 examined; raw PNGs not committed.",
+  "findings": [
+    "Dashboard and conversation unmapped in all 20 trials; previous selector searched only section[5], which is also identified as Examples.",
+    "Hero contains two light-DOM descendants in each observed phase; zero attributable Animation tracks. Renderer not identified.",
+    "390px V5 hero visualization y473.8 versus original y432.03125; V5 platform begins y885.8 versus original y844. H1 font size/height not a proof of full hero geometry.",
+    "Regional comparisons cover common top-left crop only, no resizing; footer coverage about 9.45%. Full page screenshots not retained by first CI."
+  ]
+}

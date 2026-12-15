@@ -4,8 +4,8 @@
   "jobs": [
     {
       "name": "v5-browser",
-      "status": "in_progress",
-      "conclusion": null
+      "status": "completed",
+      "conclusion": "success"
     },
     {
       "name": "build",
@@ -13,24 +13,306 @@
       "conclusion": "success"
     }
   ],
-  "artifacts": [],
+  "artifacts": [
+    {
+      "id": 16856733733,
+      "name": "v5-browser",
+      "bytes": 2813842,
+      "expired": false
+    }
+  ],
   "unitTests": {
     "pass": 20,
     "total": 20
   },
-  "browser": null,
+  "browser": {
+    "checks": 132,
+    "passed": 132,
+    "failed": [],
+    "pairs": [
+      {
+        "viewport": 390,
+        "trial": 1,
+        "v2": 0.4103171709806781,
+        "v3": 0.432345971563981,
+        "v5": 0.12675294689512698
+      },
+      {
+        "viewport": 390,
+        "trial": 2,
+        "v2": 0.42664661562765827,
+        "v3": 0.4306264430672014,
+        "v5": 0.12797423745291045
+      },
+      {
+        "viewport": 390,
+        "trial": 3,
+        "v2": 0.4103171709806781,
+        "v3": 0.432345971563981,
+        "v5": 0.12675294689512698
+      },
+      {
+        "viewport": 390,
+        "trial": 4,
+        "v2": 0.42664661562765827,
+        "v3": 0.4306264430672014,
+        "v5": 0.12797423745291045
+      },
+      {
+        "viewport": 390,
+        "trial": 5,
+        "v2": 0.4103171709806781,
+        "v3": 0.432345971563981,
+        "v5": 0.12675294689512698
+      },
+      {
+        "viewport": 320,
+        "trial": 1,
+        "v2": 0.46532986111111113,
+        "v3": 0.4072135416666667,
+        "v5": 0.17485677083333334
+      },
+      {
+        "viewport": 320,
+        "trial": 2,
+        "v2": 0.46532986111111113,
+        "v3": 0.4072135416666667,
+        "v5": 0.17485677083333334
+      },
+      {
+        "viewport": 320,
+        "trial": 3,
+        "v2": 0.4891579861111111,
+        "v3": 0.41455729166666666,
+        "v5": 0.16202256944444443
+      },
+      {
+        "viewport": 320,
+        "trial": 4,
+        "v2": 0.4891579861111111,
+        "v3": 0.41455729166666666,
+        "v5": 0.16202256944444443
+      },
+      {
+        "viewport": 320,
+        "trial": 5,
+        "v2": 0.46532986111111113,
+        "v3": 0.4072135416666667,
+        "v5": 0.17485677083333334
+      },
+      {
+        "viewport": 768,
+        "trial": 1,
+        "v2": 0.26931126912434894,
+        "v3": 0.24421310424804688,
+        "v5": 0.1123822530110677
+      },
+      {
+        "viewport": 768,
+        "trial": 2,
+        "v2": 0.26931126912434894,
+        "v3": 0.24421310424804688,
+        "v5": 0.1123822530110677
+      },
+      {
+        "viewport": 768,
+        "trial": 3,
+        "v2": 0.30170313517252606,
+        "v3": 0.23489507039388022,
+        "v5": 0.11249415079752605
+      },
+      {
+        "viewport": 768,
+        "trial": 4,
+        "v2": 0.30170313517252606,
+        "v3": 0.23489507039388022,
+        "v5": 0.11249415079752605
+      },
+      {
+        "viewport": 768,
+        "trial": 5,
+        "v2": 0.30170313517252606,
+        "v3": 0.23489507039388022,
+        "v5": 0.11249415079752605
+      },
+      {
+        "viewport": 1440,
+        "trial": 1,
+        "v2": 0.21403086419753087,
+        "v3": 0.21046527777777777,
+        "v5": 0.0990054012345679
+      },
+      {
+        "viewport": 1440,
+        "trial": 2,
+        "v2": 0.21403086419753087,
+        "v3": 0.21046527777777777,
+        "v5": 0.0990054012345679
+      },
+      {
+        "viewport": 1440,
+        "trial": 3,
+        "v2": 0.21403086419753087,
+        "v3": 0.21046527777777777,
+        "v5": 0.0990054012345679
+      },
+      {
+        "viewport": 1440,
+        "trial": 4,
+        "v2": 0.21403086419753087,
+        "v3": 0.21046527777777777,
+        "v5": 0.0990054012345679
+      },
+      {
+        "viewport": 1440,
+        "trial": 5,
+        "v2": 0.21403086419753087,
+        "v3": 0.21046527777777777,
+        "v5": 0.0990054012345679
+      }
+    ],
+    "aggregates": [
+      {
+        "viewport": 390,
+        "n": 5,
+        "v2": 0.41684894883947016,
+        "v3": 0.43165816016526914,
+        "v5": 0.12724146311824036,
+        "betterV2": 5,
+        "betterV3": 5
+      },
+      {
+        "viewport": 320,
+        "n": 5,
+        "v2": 0.47486111111111107,
+        "v3": 0.41015104166666666,
+        "v5": 0.16972309027777777,
+        "betterV2": 5,
+        "betterV3": 5
+      },
+      {
+        "viewport": 768,
+        "n": 5,
+        "v2": 0.2887463887532552,
+        "v3": 0.23862228393554688,
+        "v5": 0.1124493916829427,
+        "betterV2": 5,
+        "betterV3": 5
+      },
+      {
+        "viewport": 1440,
+        "n": 5,
+        "v2": 0.21403086419753087,
+        "v3": 0.21046527777777774,
+        "v5": 0.0990054012345679,
+        "betterV2": 5,
+        "betterV3": 5
+      }
+    ],
+    "regional": [
+      {
+        "region": "Header",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.039692078754578766,
+        "meanCoverage": 1
+      },
+      {
+        "region": "Hero Typography",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.11423987986408346,
+        "meanCoverage": 0.9993929126597783
+      },
+      {
+        "region": "Hero Visualization",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.20412630918544253,
+        "meanCoverage": 0.9983769114044214
+      },
+      {
+        "region": "Platform",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.15833776828432772,
+        "meanCoverage": 0.39273827079668566
+      },
+      {
+        "region": "Workflow",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.06169389372237257,
+        "meanCoverage": 0.47961535270442257
+      },
+      {
+        "region": "Security",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.7744586306858537,
+        "meanCoverage": 0.31440730244381027
+      },
+      {
+        "region": "Integrations",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.2665893270899377,
+        "meanCoverage": 0.31844273237634513
+      },
+      {
+        "region": "Dashboard",
+        "measured": 0,
+        "hold": 20,
+        "meanDiff": null,
+        "meanCoverage": null
+      },
+      {
+        "region": "Conversation Mockup",
+        "measured": 0,
+        "hold": 20,
+        "meanDiff": null,
+        "meanCoverage": null
+      },
+      {
+        "region": "Examples",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.10897006162085054,
+        "meanCoverage": 0.7215827191832993
+      },
+      {
+        "region": "Footer",
+        "measured": 20,
+        "hold": 0,
+        "meanDiff": 0.39373061880780047,
+        "meanCoverage": 0.09448959703196992
+      }
+    ],
+    "regionRecords": 660,
+    "measuredRegions": 540,
+    "profiles": 80,
+    "originalMotion": 20,
+    "originalTracks": 0,
+    "originalNodes": 40,
+    "localMotion": 20,
+    "holds": [],
+    "errors": []
+  },
   "gates": {
     "build": "PASS",
     "historicalArchiveIntake": "PASS_CRC_AND_PARSE",
     "staticHistoricalGraph": "PASS_770_IDS_3391_EDGES",
-    "candidateDefault": "HOLD_OPT_IN",
-    "browser": "IN_PROGRESS",
-    "mobile390Regression": "HOLD",
+    "candidateDefault": "HOLD_FULL_PAGE_UNVERIFIED",
+    "browser": "PASS_132_OF_132",
+    "mobile390Regression": "PASS_SAMPLED_OPT_IN_VIEWPORT_ONLY",
     "regionalParity": "HOLD",
-    "originalHeroStateMachine": "HOLD",
+    "originalHeroStateMachine": "HOLD_NO_ATTRIBUTABLE_TRACKS",
     "motionParity": "HOLD",
     "runtimeSemantics": "HOLD",
     "sourceMaps": "HOLD",
-    "publicDeployment": "NOT_RUN"
+    "publicDeployment": "NOT_RUN",
+    "candidateViewport": "PASS_SAMPLED_20_OF_20_VS_V2_AND_V3",
+    "regionalMapping": "HOLD_DASHBOARD_CONVERSATION",
+    "regionalCoverage": "PARTIAL"
   }
 }

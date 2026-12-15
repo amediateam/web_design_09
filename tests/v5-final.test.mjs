@@ -1,0 +1,5 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {cropPlan,regionalDiffFinal} from '../scripts/v5/region-final.mjs';import {PNG} from 'pngjs';
+test('fractional boxes never include pixels outside their right/bottom boundaries',()=>{const a={width:20,height:20};const p=cropPlan(a,a,{x:1.8,y:2.8,w:5,h:5},{x:0,y:0,w:9,h:9});assert.equal(p.w,4);assert.equal(p.h,4)});
+test('negative position clips both crops at equal relative offset',()=>{const a={width:20,height:20};const p=cropPlan(a,a,{x:-2,y:-3,w:8,h:9},{x:5,y:6,w:8,h:9});assert.deepEqual(p,{status:'MEASURED',ax:0,ay:0,bx:7,by:9,w:6,h:6})});
+test('empty or invalid boxes are HOLD',()=>{const a={width:20,height:20};assert.equal(cropPlan(a,a,{x:0,y:0,w:0,h:2},{x:0,y:0,w:1,h:1}).status,'INVALID_BOX_HOLD');assert.equal(cropPlan(a,a,{x:40,y:0,w:2,h:2},{x:0,y:0,w:2,h:2}).status,'EMPTY_HOLD')});
+test('measured crop reports bounded coverage',()=>{const a=new PNG({width:10,height:10});const p=regionalDiffFinal(a,a,{x:.7,y:.6,w:5,h:5},{x:.7,y:.6,w:5,h:5});assert.equal(p.pixels,0);assert.ok(p.coverageOriginal<=1&&p.coverageLocal<=1)});
