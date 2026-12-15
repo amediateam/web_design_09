@@ -1,0 +1,23 @@
+/* Scoped candidate; no modifications to protected V5/V6 components. */
+html[data-geometry="v7"] body{background:#fff}
+.v7-workspace{overflow:visible}
+.v7-workspace .v6-heading{margin-bottom:20px}
+.v7-workspace-grid{display:grid;gap:14px;align-items:start;grid-template-columns:minmax(0,1fr)}
+.v7-conversation,.v7-dashboard{min-width:0;border:1px solid #e1e4ea;background:white;border-radius:14px;padding:12px}
+.v7-conversation h3,.v7-dashboard h3{font-size:18px;font-weight:600;margin-bottom:8px}
+.v7-muted{font-size:12px;color:#626873;margin-bottom:10px}
+.v7-message{padding:8px 10px;border:1px solid #e6e8ed;border-radius:9px;margin:8px 0;font-size:13px;line-height:1.45}.v7-message p{margin-top:4px}.v7-answer{background:#f5f7fa}
+.v7-conversation button,.v7-tab-row button{border:1px solid #d9dce4;background:white;border-radius:7px;padding:6px 10px;font-size:12px}.v7-tab-row button[aria-pressed=true]{background:#222;color:white}
+.v7-tab-row{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0}
+.v7-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.v7-metrics .metric{padding:8px;gap:3px}.v7-metrics .metric strong{font-size:16px}
+.v7-dashboard .dashboard-card{padding:10px}.v7-dashboard .dashboard-card svg{display:block;width:100%;height:auto;max-height:110px}
+.v7-dashboard .funnel{gap:6px}.v7-dashboard .channel-table td,.v7-dashboard .channel-table th{padding:6px 2px}
+html[data-geometry="v7"] .v6-examples{overflow:visible}
+.v7-closing{background:linear-gradient(180deg,#fafafa 0%,#edf0f8 60%,#c8d5ee 100%);text-align:center}
+.v7-closing-icon{display:grid;place-items:center;margin:0 auto 28px;width:84px;height:84px;border-radius:22px;background:linear-gradient(#e6e7ec,#566b99);color:white;font-size:48px;box-shadow:0 12px 32px #42547826}
+.v7-closing .button{border-radius:999px}.v7-closing .v6-heading{margin-bottom:16px}
+@media(max-width:599px){.v7-workspace{padding:22px 0}.v7-workspace .v6-heading p{margin-top:8px}.v7-workspace .v6-heading h2{font-size:28px}
+html[data-geometry="v7"] .v6-example-grid{gap:8px}html[data-geometry="v7"] .v6-example-grid article{padding:8px}html[data-geometry="v7"] .v6-example-art{min-height:48px;padding:7px}html[data-geometry="v7"] .v6-example-art i{height:3px;margin:4px 0}html[data-geometry="v7"] .v6-example-grid h3{margin:5px 0;font-size:13px}html[data-geometry="v7"] .v6-examples .v6-heading{margin-bottom:18px}}
+@media(min-width:600px){.v7-workspace-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr)}.v7-dashboard,.v7-conversation{padding:18px}.v7-dashboard .dashboard-card svg{max-height:180px}}
+@media(min-width:1000px){.v7-metrics{grid-template-columns:repeat(4,minmax(0,1fr))}.v7-dashboard .dashboard-card svg{max-height:200px}.v7-closing-icon{width:108px;height:108px}}
