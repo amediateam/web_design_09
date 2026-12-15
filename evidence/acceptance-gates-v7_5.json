@@ -4,8 +4,8 @@
   "geometry": "PASS_20_TERMINAL_GEOMETRY_PROFILES_5560_NODES",
   "terminal": "PASS_20_OF_20_265_POLLS",
   "settled": "REJECTED_330_OF_360_PROTECTED_REGRESSIONS",
-  "reveal": "HOLD_UNTIL_ALL_SETTLED_GATES_PASS",
-  "tablet": "PASS_160_OF_160_5_FILES_BYTE_IDENTICAL_REPEATED",
+  "reveal": "HOLD_NO_COMPOUND_SETTLED_ACCEPTANCE_NOT_IMPLEMENTED",
+  "tablet": "PRESERVED_160_OF_160_LAST_RUN_BYTE_IDENTICAL_5_FILES",
   "desktop": "HOLD_NO_NEW_EVIDENCE",
   "default": "UNCHANGED",
   "deployment": "NOT_RUN",
@@ -18,11 +18,55 @@
     ]
   },
   "scope": "Original terminal evidence is sampled; two stable consecutive computed states, not exact internal trigger.",
-  "settledWorkspace": "PASS_SAMPLED_20_OF_20_VIEWPORT_AND_FULL_REGION_IMPROVEMENT",
+  "settledWorkspace": "PASS_SAMPLED_40_OF_40_TARGET_IMPROVEMENT_ACROSS_TWO_RUNS",
   "acceptanceRun": {
     "id": 49523629805,
     "artifact": 16869444692,
     "codeCommit": "c2f74d80ef8cd3c1132706b36565e477e31453c8"
   },
-  "phaseCorrection": "HOLD_PENDING_CI"
+  "phaseCorrection": "REJECTED_COMPOUND_370_OF_380_390_EXAMPLES_36_RGB",
+  "mobile320": "PASS_SAMPLED_190_OF_190_320x720_DPR1_NOT_ISOLATED_ROUTE",
+  "mobile390": "HOLD_180_OF_190_EXAMPLES_36_RGB_MAX_CHANNEL_1",
+  "terminalAcceptance": "PASS_80_OF_80_REGION_TERMINAL_STATES",
+  "phaseMatching": "PASS_80_OF_80",
+  "phaseRun": {
+    "id": 49524445941,
+    "codeCommit": "1b27ee4415fe7255ae4024fa711f22149baabf5f",
+    "jobs": [
+      {
+        "name": "v75-tablet",
+        "id": 152472239272,
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "name": "v75-phase",
+        "id": 152472239581,
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "name": "build",
+        "id": 152472239727,
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": 16870268718,
+        "name": "v75-phase",
+        "bytes": 9546899,
+        "expired": false
+      },
+      {
+        "id": 16869054387,
+        "name": "v75-tablet",
+        "bytes": 2564399,
+        "expired": false
+      }
+    ]
+  },
+  "independentVerification": "PASS_16_FULL_PAGE_16_PHASE_TRIPLES_RETAINED_RECORDS",
+  "finalStatus": "LABORATORY_COMPLETE_GEOMETRY_AND_TERMINAL_ORACLE_PASS_320_SAMPLED_390_HOLD_NO_ROUTE_PROMOTION"
 }

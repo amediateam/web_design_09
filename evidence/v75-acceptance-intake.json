@@ -18,7 +18,7 @@
   },
   "independentLocalRGBRetained": 8,
   "independentMatches": 8,
-  "scope": "Retained first-trial viewport common crops; no independent full-page Pixelmatch recount.",
+  "scope": "Independent Python YIQ/anti-alias recount of retained first-trial full-page overlaps and phase common-crop Pixelmatch and RGB counters. Not independent all-trial/full-region recount.",
   "tablet": {
     "artifact": 16870786034,
     "sha256": "fc9481c4e400423e8ecedc4cc0840be33cbea3b4f6f84ea0f6b13533488e4eeb",
@@ -45,5 +45,8 @@
       "closingRGB": 9169,
       "footerRGB": 0
     }
-  }
+  },
+  "independentFullPagePixelmatch": 8,
+  "independentPhaseTriples": 8,
+  "allMatch": true
 }

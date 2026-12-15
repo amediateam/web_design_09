@@ -1,0 +1,167 @@
+{
+  "geometry": {
+    "artifact": 16869622262,
+    "sha256": "4c9ebdb1510e67cce393e905789cb2f83b521cb52b79d888ab677cfc77d35c6f",
+    "crc": "PASS",
+    "profiles": 20,
+    "uniqueKeys": 20,
+    "nodes": 5560,
+    "polls": 265,
+    "nonterminalActiveOrHidden": 221,
+    "terminalSuccessfulPolls": 44,
+    "normalTerminalCounts": [
+      36,
+      5,
+      2,
+      2
+    ],
+    "normalContexts": 10,
+    "reducedContexts": 10,
+    "identicalAncestorChainsWithinWidth": true
+  },
+  "firstAcceptance": {
+    "artifact": 16869444692,
+    "fullPageOverlapRecounts": 8,
+    "phaseTripleRecounts": 8,
+    "allMatch": true
+  },
+  "phaseRetest": {
+    "artifact": 16870268718,
+    "sha256": "bbe7b2f27b61da2296cdd58a7716cd2e6446df11709fba1bca9b960db9d13250",
+    "crc": "PASS",
+    "entries": 37,
+    "reportBytes": 251794,
+    "fullPageOverlapRecounts": 8,
+    "phaseTripleRecounts": 8,
+    "allMatch": true,
+    "terminal": 40,
+    "fullPagePairs": 20,
+    "protectedRows": 200,
+    "checks": 380,
+    "passed": 370
+  },
+  "tablet": {
+    "artifact": 16869054387,
+    "sha256": "0a78339f5130f3f42d6faa470963c6b092c57aad5502b74fe28e685b12f98698",
+    "crc": "PASS",
+    "entries": 5,
+    "byteIdenticalToV74": 5
+  },
+  "totalIndependentFullPage": 16,
+  "totalIndependentPhaseTriples": 16,
+  "fullGroups": [
+    {
+      "variant": "geometry",
+      "viewport": 320,
+      "mode": "reduce",
+      "n": 5,
+      "v6": 0.21825026723677174,
+      "candidate": 0.1361854754136565,
+      "better": 5,
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "variant": "geometry",
+      "viewport": 320,
+      "mode": "no-preference",
+      "n": 5,
+      "v6": 0.19334847675040087,
+      "candidate": 0.11012380563971103,
+      "better": 5,
+      "heights": [
+        8354,
+        9355,
+        8582
+      ]
+    },
+    {
+      "variant": "geometry",
+      "viewport": 390,
+      "mode": "reduce",
+      "n": 5,
+      "v6": 0.2178187247038254,
+      "candidate": 0.14025120395678772,
+      "better": 5,
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "variant": "geometry",
+      "viewport": 390,
+      "mode": "no-preference",
+      "n": 5,
+      "v6": 0.2024102677633782,
+      "candidate": 0.12317900373737938,
+      "better": 5,
+      "heights": [
+        8003,
+        9034,
+        8274
+      ]
+    },
+    {
+      "variant": "phase",
+      "viewport": 320,
+      "mode": "reduce",
+      "n": 5,
+      "v6": 0.21825026723677174,
+      "candidate": 0.13627446696959106,
+      "better": 5,
+      "heights": [
+        8354,
+        9355,
+        8583
+      ]
+    },
+    {
+      "variant": "phase",
+      "viewport": 320,
+      "mode": "no-preference",
+      "n": 5,
+      "v6": 0.19322374398717262,
+      "candidate": 0.11009823197017359,
+      "better": 5,
+      "heights": [
+        8354,
+        9355,
+        8583
+      ]
+    },
+    {
+      "variant": "phase",
+      "viewport": 390,
+      "mode": "reduce",
+      "n": 5,
+      "v6": 0.2178187247038254,
+      "candidate": 0.14057324347354558,
+      "better": 5,
+      "heights": [
+        8003,
+        9034,
+        8275
+      ]
+    },
+    {
+      "variant": "phase",
+      "viewport": 390,
+      "mode": "no-preference",
+      "n": 5,
+      "v6": 0.2023999364225178,
+      "candidate": 0.12343493686575258,
+      "better": 5,
+      "heights": [
+        8003,
+        9034,
+        8275
+      ]
+    }
+  ],
+  "scope": "Retained first-trial PNGs. Python YIQ/anti-alias equivalent to Pixelmatch threshold .1 plus strict RGB. All-trial comparisons remain CI records. No independent full-region comparison claimed."
+}

@@ -1,0 +1,168 @@
+{
+  "artifact": 16870268718,
+  "viewport": 390,
+  "region": "Examples",
+  "reference": "V6 local unchanged",
+  "candidate": "v75-phase",
+  "baselineY": 6588.625,
+  "candidateY": 5829.625,
+  "integerDisplacement": -759,
+  "exactRGB": 36,
+  "pixelmatch": 0,
+  "maxChannelDelta": 1,
+  "bounds": [
+    20,
+    518,
+    369,
+    525
+  ],
+  "coordinates": [
+    [
+      23,
+      518
+    ],
+    [
+      184,
+      518
+    ],
+    [
+      185,
+      518
+    ],
+    [
+      204,
+      518
+    ],
+    [
+      365,
+      518
+    ],
+    [
+      366,
+      518
+    ],
+    [
+      22,
+      519
+    ],
+    [
+      186,
+      519
+    ],
+    [
+      203,
+      519
+    ],
+    [
+      367,
+      519
+    ],
+    [
+      22,
+      520
+    ],
+    [
+      23,
+      520
+    ],
+    [
+      185,
+      520
+    ],
+    [
+      203,
+      520
+    ],
+    [
+      204,
+      520
+    ],
+    [
+      366,
+      520
+    ],
+    [
+      21,
+      521
+    ],
+    [
+      22,
+      521
+    ],
+    [
+      186,
+      521
+    ],
+    [
+      187,
+      521
+    ],
+    [
+      202,
+      521
+    ],
+    [
+      203,
+      521
+    ],
+    [
+      367,
+      521
+    ],
+    [
+      368,
+      521
+    ],
+    [
+      20,
+      522
+    ],
+    [
+      21,
+      522
+    ],
+    [
+      187,
+      522
+    ],
+    [
+      188,
+      522
+    ],
+    [
+      201,
+      522
+    ],
+    [
+      202,
+      522
+    ],
+    [
+      368,
+      522
+    ],
+    [
+      369,
+      522
+    ],
+    [
+      20,
+      525
+    ],
+    [
+      21,
+      525
+    ],
+    [
+      201,
+      525
+    ],
+    [
+      202,
+      525
+    ]
+  ],
+  "identicalCoordinatesInBothModes": true,
+  "identicalCoordinatesToV74Artifact16868023458": true,
+  "scope": "Retained first-trial viewport common crop. Cause of residual not isolated; no threshold change."
+}

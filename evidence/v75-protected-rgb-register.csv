@@ -1,0 +1,13 @@
+variant,viewport,region,trials,nonzero_rgb_trials,rgb_per_trial
+geometry,320,Examples,10,10,2277
+geometry,390,Examples,10,10,21407
+geometry,320,Closing,10,0,0
+geometry,390,Closing,10,10,9169
+geometry,320,Footer,10,0,0
+geometry,390,Footer,10,0,0
+phase,320,Examples,10,0,0
+phase,390,Examples,10,10,36
+phase,320,Closing,10,0,0
+phase,390,Closing,10,0,0
+phase,320,Footer,10,0,0
+phase,390,Footer,10,0,0
