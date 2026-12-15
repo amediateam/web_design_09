@@ -1,0 +1,3 @@
+// Compare only matched local-section relative viewport coordinates and elapsed phase.
+export function phaseMatch(samples,positionTolerance=1,timeTolerance=180){if(samples.length!==3||samples.some(s=>!s||!Number.isFinite(s.relativeTop)||!Number.isFinite(s.elapsed)))return {status:'MISSING_HOLD'};const span=k=>Math.max(...samples.map(s=>s[k]))-Math.min(...samples.map(s=>s[k]));const positionSpan=span('relativeTop'),timeSpan=span('elapsed');return {status:positionSpan<=positionTolerance&&timeSpan<=timeTolerance?'MATCHED':'PHASE_OR_POSITION_HOLD',positionSpan,timeSpan};}
+export function stableSize(a,b,tol=.5){return !!a&&!!b&&Math.abs(a.w-b.w)<=tol&&Math.abs(a.h-b.h)<=tol}

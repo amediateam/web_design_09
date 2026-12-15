@@ -1,0 +1,11 @@
+{
+  "baseline": "2f6369fb3034e0cca15271a7f50c612a65eea9e9",
+  "history": "PASS_CI_AND_ARTIFACT_AVAILABILITY",
+  "tablet": "PRESERVED_SOURCE_UNCHANGED_RETEST_PENDING",
+  "desktop": "HOLD_PENDING_UNILATERAL_CONTROL",
+  "mobile": "HOLD_PENDING_PHASE_AND_PROTECTED_GATES",
+  "examples": "HOLD_OBSERVATION_ONLY",
+  "originalMotion": "HOLD",
+  "default": "UNCHANGED",
+  "deployment": "NOT_RUN"
+}

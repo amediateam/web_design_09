@@ -15,12 +15,12 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs
       - run: npm test
       - run: npm run build
-  v72-raster-device:
+  v73-desktop:
     runs-on: ubuntu-24.04
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -29,9 +29,49 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: node scripts/v72-raster-device.mjs
+      - run: node scripts/v73-desktop.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v72-raster-device
-          path: .audit/v72-raster-device/
+          name: v73-desktop
+          path: .audit/v73-desktop/
+  v73-motion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - run: node scripts/v73-motion.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v73-motion
+          path: .audit/v73-motion/
+  v73-tablet:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - run: npx playwright install --with-deps chromium
+      - run: npm run build
+      - uses: actions/download-artifact@v4
+        with:
+          name: v7-browser
+          run-id: 49503281816
+          github-token: ${{ github.token }}
+          path: .audit/v7-reference
+      - run: node scripts/browser-v72-tablet.mjs v72-tablet
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v73-tablet
+          path: .audit/v72-tablet/
