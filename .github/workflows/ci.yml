@@ -15,10 +15,10 @@ jobs:
         with:
           node-version: '22'
       - run: npm install --no-audit --no-fund
-      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs && node --check scripts/v75-geometry.mjs && node --check scripts/v75-acceptance.mjs && node --check scripts/v75-phase.mjs && node --check scripts/v76-static.mjs && node --check scripts/v76-fallback.mjs && node --check scripts/v76-residual.mjs && node --check scripts/v76-reveal.mjs && node --check scripts/v76-reveal-acceptance.mjs && node --check scripts/v77-motion.mjs && node --check scripts/v77-paint.mjs && node --check scripts/v77-paint-corrected.mjs && node --check scripts/v77-closing.mjs && node --check scripts/v77-local.mjs && node --check scripts/v78-motion.mjs && node --check scripts/v78-residual.mjs && node --check scripts/v79-frames.mjs && node --check scripts/v79-local.mjs && node --check scripts/v79-acceptance.mjs && node --check scripts/v79-coverage.mjs && node --check scripts/v80-frames.mjs && node --check scripts/v80-natural.mjs && node --check scripts/v80-acceptance.mjs && node --check scripts/v80-local.mjs && node --check scripts/v80-coverage.mjs && node --check scripts/v80-visibility.mjs && node --check scripts/v80-natural-isolated.mjs && node --check scripts/v80-visibility-isolated.mjs && node --check scripts/v80-visible-fixture.mjs && node --check scripts/v80-model-holdout.mjs && node --check scripts/v81-stability.mjs && node --check scripts/v81-entry.mjs && node --check scripts/v81-integer.mjs && node --check scripts/v81-stability-dwell.mjs && node --check scripts/v81-entry-settled.mjs && node --check scripts/v82-counters.mjs && node --check scripts/v82-integer.mjs && node --check scripts/v83-events.mjs && node --check scripts/v83-integer.mjs && node --check scripts/v84-events.mjs && node --check scripts/v84-integer.mjs
+      - run: node --check scripts/browser-v7.mjs && node --check scripts/hero-renderer-v7.mjs && node --check scripts/browser-v7-closing.mjs && node --check scripts/browser-v71.mjs && node --check scripts/footer-v71.mjs && node --check scripts/browser-v72-tablet.mjs && node --check scripts/v72-fallback.mjs && node --check scripts/v72-raster.mjs && node --check scripts/v72-mobile.mjs && node --check scripts/v72-raster-device.mjs && node --check scripts/v73-desktop.mjs && node --check scripts/v73-motion.mjs && node --check scripts/v74-settled.mjs && node --check scripts/v74-boundary.mjs && node --check scripts/v74-tracks.mjs && node --check scripts/v75-geometry.mjs && node --check scripts/v75-acceptance.mjs && node --check scripts/v75-phase.mjs && node --check scripts/v76-static.mjs && node --check scripts/v76-fallback.mjs && node --check scripts/v76-residual.mjs && node --check scripts/v76-reveal.mjs && node --check scripts/v76-reveal-acceptance.mjs && node --check scripts/v77-motion.mjs && node --check scripts/v77-paint.mjs && node --check scripts/v77-paint-corrected.mjs && node --check scripts/v77-closing.mjs && node --check scripts/v77-local.mjs && node --check scripts/v78-motion.mjs && node --check scripts/v78-residual.mjs && node --check scripts/v79-frames.mjs && node --check scripts/v79-local.mjs && node --check scripts/v79-acceptance.mjs && node --check scripts/v79-coverage.mjs && node --check scripts/v80-frames.mjs && node --check scripts/v80-natural.mjs && node --check scripts/v80-acceptance.mjs && node --check scripts/v80-local.mjs && node --check scripts/v80-coverage.mjs && node --check scripts/v80-visibility.mjs && node --check scripts/v80-natural-isolated.mjs && node --check scripts/v80-visibility-isolated.mjs && node --check scripts/v80-visible-fixture.mjs && node --check scripts/v80-model-holdout.mjs && node --check scripts/v81-stability.mjs && node --check scripts/v81-entry.mjs && node --check scripts/v81-integer.mjs && node --check scripts/v81-stability-dwell.mjs && node --check scripts/v81-entry-settled.mjs && node --check scripts/v82-counters.mjs && node --check scripts/v82-integer.mjs && node --check scripts/v83-events.mjs && node --check scripts/v83-integer.mjs && node --check scripts/v84-events.mjs && node --check scripts/v84-integer.mjs && node --check scripts/v85-events.mjs && node --check scripts/v85-geometry.mjs
       - run: npm test
       - run: npm run build
-  v84-counters:
+  v85-counters:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -29,13 +29,13 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: node scripts/v84-events.mjs
+      - run: node scripts/v85-events.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-counters
-          path: .audit/v84-events/
-  v84-integer:
+          name: v85-counters
+          path: .audit/v85-events/
+  v85-integer:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -46,13 +46,13 @@ jobs:
       - run: npm install --no-audit --no-fund
       - run: npx playwright install --with-deps chromium
       - run: npm run build
-      - run: node scripts/v84-integer.mjs
+      - run: node scripts/v85-geometry.mjs
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-integer
-          path: .audit/v84-integer/
-  v84-static:
+          name: v85-integer
+          path: .audit/v85-geometry/
+  v85-static:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -67,9 +67,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-static
+          name: v85-static
           path: .audit/v76-static/
-  v84-reveal:
+  v85-reveal:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -84,9 +84,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-reveal
+          name: v85-reveal
           path: .audit/v77-local/
-  v84-closing:
+  v85-closing:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -101,9 +101,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-closing
+          name: v85-closing
           path: .audit/v77-closing/
-  v84-container:
+  v85-container:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -118,9 +118,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-container
+          name: v85-container
           path: .audit/v80-acceptance/
-  v84-container-local:
+  v85-container-local:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -135,9 +135,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-container-local
+          name: v85-container-local
           path: .audit/v80-local/
-  v84-tablet:
+  v85-tablet:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -158,5 +158,5 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v84-tablet
+          name: v85-tablet
           path: .audit/v72-tablet/
