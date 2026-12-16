@@ -1,0 +1,104 @@
+{
+  "method": "Use exact rational rounding intervals with open endpoints; match observed timeline at Revenue timestamp plus 100*(targetIndex-4) ms within 1ms. Select quantizers by maximum pairwise compatibility on five calibration contexts only. Evaluate five fresh holdout contexts. Reverse prediction is conditional on observed lower-resolution target values, not autonomous runtime prediction. Empirical revenue curve uses monotonic piecewise-linear interpolation of calibration observed values, sorted by timestamp rounded to 0.1ms and median for tied times. Choose scroll/WAAPI anchor and quantizer by leave-one-context-out calibration MAE, then exact count. Holdout not used in fitting.",
+  "quantizers": [
+    "nearest",
+    "nearest",
+    "nearest",
+    "nearest",
+    "nearest",
+    "nearest",
+    "nearest",
+    "nearest",
+    "nearest"
+  ],
+  "calibration": {
+    "revenueStates": 505,
+    "paired": 465,
+    "pairCount": 3185,
+    "pairCompatible": 3034,
+    "conditionalExact": 3022,
+    "joint": 375,
+    "othersCompatible": 400,
+    "reverseExact": 16,
+    "reverseMAE": 15.3175,
+    "reverseMedianWidth": 32,
+    "maxFrameMatchError": 0.1000000000003638
+  },
+  "holdout": {
+    "revenueStates": 505,
+    "paired": 465,
+    "pairCount": 3185,
+    "pairCompatible": 3020,
+    "conditionalExact": 3018,
+    "joint": 374,
+    "othersCompatible": 398,
+    "reverseExact": 10,
+    "reverseMAE": 16.22613065326633,
+    "reverseMedianWidth": 33.33333333333333,
+    "maxFrameMatchError": 0.1999999999998181
+  },
+  "empirical": {
+    "calibrationLOO": [
+      [
+        "scroll",
+        "nearest",
+        505,
+        29,
+        133.7960396039604
+      ],
+      [
+        "scroll",
+        "floor",
+        505,
+        25,
+        133.83366336633662
+      ],
+      [
+        "scroll",
+        "ceil",
+        505,
+        23,
+        133.8019801980198
+      ],
+      [
+        "waapi",
+        "nearest",
+        505,
+        87,
+        64.06732673267327
+      ],
+      [
+        "waapi",
+        "floor",
+        505,
+        86,
+        64.05148514851486
+      ],
+      [
+        "waapi",
+        "ceil",
+        505,
+        70,
+        64.14455445544554
+      ]
+    ],
+    "selected": {
+      "anchor": "waapi",
+      "quantizer": "floor",
+      "knots": 222
+    },
+    "holdout": {
+      "n": 505,
+      "exact": 113,
+      "mae": 41.86138613861386,
+      "maxError": 678
+    },
+    "lockedV84SameHoldout": {
+      "n": 505,
+      "exact": 10,
+      "mae": 161.4039603960396,
+      "maxError": 1467
+    }
+  },
+  "decision": "NOT_IMPLEMENTED_EXACT_REVENUE_HOLD"
+}

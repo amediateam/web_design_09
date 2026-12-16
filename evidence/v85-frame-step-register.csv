@@ -1,0 +1,16 @@
+cohort,trial,active_revenue_steps,first_active_ms,last_active_ms,min_step_ms,median_step_ms,max_step_ms,associated_states,callback_before_raf_observer,full_pre_stable,header_pre_stable
+calibration,1,101,619,2285.7,16.5,16.7,16.8,1296,0,0,0
+calibration,2,101,622.3,2288.9,16.6,16.7,16.8,1287,227,0,1
+calibration,3,101,623,2289.7,16.5,16.7,16.8,1287,247,0,1
+calibration,4,101,620,2286.7,16.5,16.7,16.8,1287,287,0,1
+calibration,5,101,623,2289.6,16.6,16.7,16.8,1287,306,0,1
+holdout,1,101,623.3,2290,16.5,16.7,16.8,1287,290,0,1
+holdout,2,101,620.1,2286.6,16.6,16.7,16.8,1287,218,0,1
+holdout,3,101,618.9,2285.6,16.5,16.7,16.8,1287,295,0,1
+holdout,4,101,622.7,2289.3,16.5,16.7,16.8,1287,263,0,1
+holdout,5,101,624,2290.7,16.6,16.7,16.8,1287,255,0,1
+reduced,1,0,,,,,,0,0,1,1
+reduced,2,0,,,,,,0,0,1,1
+reduced,3,0,,,,,,0,0,1,1
+reduced,4,0,,,,,,0,0,1,1
+reduced,5,0,,,,,,0,0,1,1

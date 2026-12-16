@@ -1,14 +1,118 @@
 {
   "baseline": "b8e5e0f8f24af725e0fee70b48e96c050f546d3b",
-  "history": "PASS_HEAD_CI_THREE_ARCHIVES",
-  "frameStep": "HOLD_PENDING_CI",
-  "revenue": "HOLD_PENDING_CI",
-  "geometry": "HOLD_PENDING_CI",
-  "candidate": "NOT_IMPLEMENTED",
-  "container": "NOT_PROMOTED",
-  "entry": "HOLD",
-  "mobile390": "HOLD",
+  "testedCommit": "dbb74ee8c37d2de8a4a3d8a83c8c839ec20d04f3",
+  "runId": 49715246231,
+  "jobs": [
+    {
+      "id": 153145279259,
+      "name": "v85-integer",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279680,
+      "name": "v85-container-local",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279683,
+      "name": "v85-closing",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279702,
+      "name": "v85-container",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279738,
+      "name": "v85-counters",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279790,
+      "name": "v85-reveal",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279819,
+      "name": "build",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279852,
+      "name": "v85-tablet",
+      "conclusion": "success"
+    },
+    {
+      "id": 153145279913,
+      "name": "v85-static",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16962055333,
+      "name": "v85-tablet",
+      "bytes": 2564399
+    },
+    {
+      "id": 16962005388,
+      "name": "v85-integer",
+      "bytes": 1135505
+    },
+    {
+      "id": 16961865553,
+      "name": "v85-counters",
+      "bytes": 3479129
+    },
+    {
+      "id": 16961236492,
+      "name": "v85-static",
+      "bytes": 4462721
+    },
+    {
+      "id": 16961229401,
+      "name": "v85-container",
+      "bytes": 4462759
+    },
+    {
+      "id": 16961049487,
+      "name": "v85-reveal",
+      "bytes": 2688722
+    },
+    {
+      "id": 16960673694,
+      "name": "v85-container-local",
+      "bytes": 2688606
+    },
+    {
+      "id": 16960294801,
+      "name": "v85-closing",
+      "bytes": 4464259
+    }
+  ],
+  "unitTests": "82/82",
+  "acceptedStatic": "190/190",
+  "acceptedReveal": "155/155",
+  "acceptedOriginalClosing": "200/200",
+  "tablet": "160/160_5_IDENTICAL_FILES",
+  "containerLocal": "155/155",
+  "containerOriginal": "200/200",
+  "frameStep": "PASS_OBSERVED_101_ACTIVE_REVENUE_STEPS_EACH_10_NORMAL_CONTEXTS",
+  "frameAssociation": "12879_OF_12879_MATCHED_OBSERVED_STAMPS_2388_CALLBACK_BEFORE_OBSERVER",
+  "exactWriteTimestamps": "HOLD_PASSIVE_OBSERVATIONS_ONLY",
+  "sharedTrajectory": "HOLD_374_OF_465_JOINT_COMPATIBLE_3020_OF_3185_PAIRWISE",
+  "revenue": "HOLD_EMPIRICAL_113_OF_505_EXACT_V84_LOCKED_10_OF_505_SAME_HOLDOUT",
+  "geometryDPR1": "PASS_KNOWN_KEYS_ONLY_2400_OF_2400_13440_UNKNOWN",
+  "geometryDPR2": "HOLD_180_OF_760_KNOWN_EXACT_36840_UNKNOWN",
+  "geometryGeneralization": "HOLD_2580_OF_3160_KNOWN_EXACT_50280_UNKNOWN_53440_TOTAL",
+  "counterCandidate": "NOT_IMPLEMENTED",
+  "entry": "HOLD_NORMAL_0_OF_10_FULL_REDUCED_5_OF_5_HEADER_14_OF_15_NO_PHASE0_ACCEPTANCE",
+  "mobile390": "HOLD_NO_PRODUCTION_CORRECTION",
   "desktop": "HOLD",
+  "container": "NOT_PROMOTED",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "independent": "12_PHASE_12_FULL_8_LOCAL_4_CROSS_3_PREENTRY_12_GEOMETRY_PNG_SETS_10688_PNG_COLOR_SAMPLES_53440_REPORT_COLOR_SAMPLES_12879_GROUPINGS_15_CLOCK_OFFSETS",
+  "finalStatus": "LABORATORY_COMPLETE_FRAME_STEP_OBSERVED_REVENUE_AND_GEOMETRY_GENERALIZATION_HOLD"
 }

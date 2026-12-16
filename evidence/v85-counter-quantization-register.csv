@@ -1,0 +1,9 @@
+target_index,label,pairs_per_cohort,calibration_compatible,calibration_conditional_exact,holdout_compatible,holdout_conditional_exact
+0,New leads,455,415,409,415,415
+1,Deals won,340,337,337,335,335
+2,Lead conversion,330,328,328,328,328
+3,Avg. deal value,465,424,423,425,423
+5,Leads,455,419,414,418,418
+6,Qualified,420,401,401,391,391
+7,Demos,380,371,371,369,369
+8,Won,340,339,339,339,339

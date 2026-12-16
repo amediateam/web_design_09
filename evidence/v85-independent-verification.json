@@ -1,0 +1,111 @@
+{
+  "archives": [
+    {
+      "id": 16962055333,
+      "sha256": "d0bc192098f92be76d2a06bd2e9c50919851f56f5d24b5dff9c9b1b82b08c64c",
+      "entries": 5,
+      "crc": "PASS"
+    },
+    {
+      "id": 16962005388,
+      "sha256": "74459f5e2ee22aa4601fdd40b30f44542974f4db365c21d086c3a935e8f25def",
+      "entries": 61,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961865553,
+      "sha256": "5199946e50664a321becd6a69a902f7886fd328f12855cb6b2d1b4d7c373f529",
+      "entries": 13,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961236492,
+      "sha256": "c0dfea12f30a1e25d36319ae4a2ecd9bd8f72e0ea8d737b720ff3621a65927ba",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961229401,
+      "sha256": "f53ad51bed9d77e8afa8bd66f4d66bd0ba6b93da6ef3e78804fddd35d6a1018f",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961049487,
+      "sha256": "82dd49cc377f0c3d110af3aa81e6df55cdf472c76d8da9f2a50e7147480665b2",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16960673694,
+      "sha256": "be91584b708a3e526a34fc066b332921ed42dd831edb5222e1fc053a5a7d2a0d",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16960294801,
+      "sha256": "655d00e2977d01afed50c9800c5ac692751fb56b2afaf774ca3c3c57ab74d5b6",
+      "entries": 19,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "regionalTriples": 12,
+    "fullOverlap": 12,
+    "localRGB": 8,
+    "crossTerminal": 4,
+    "preEntryTriples": 3,
+    "geometrySets": 12,
+    "geometryPNGs": 60,
+    "geometryPNGColorSamples": 10688,
+    "geometryReportSamples": 53440,
+    "rationalBoundaryDisagreements": 0,
+    "groupedStates": 12879,
+    "frameAssociations": 12879,
+    "callbackBeforeObserver": 2388,
+    "clockOffsets": 15,
+    "tabletIdentical": 5
+  },
+  "crossTerminalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "preEntry": [
+    {
+      "cohort": "calibration",
+      "full": [
+        171663,
+        35844
+      ],
+      "roi": [
+        2772,
+        0
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "full": [
+        37963,
+        30978
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "reduced",
+      "full": [
+        0,
+        0
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Independent Python signed RGB, YIQ/AA threshold .1 for retained original/local phase and full-page images; exact rational color and shared-boundary arithmetic for all geometry report records; direct PNG validation limited to retained first-trial images. No threshold changes."
+}
