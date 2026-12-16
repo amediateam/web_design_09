@@ -1,0 +1,117 @@
+{
+  "archives": [
+    {
+      "id": 16962831186,
+      "sha256": "941028e222c418830c1796e59b8eaf279652fb9d0e274f940887b90c4dcbe10f",
+      "entries": 5,
+      "crc": "PASS"
+    },
+    {
+      "id": 16962758709,
+      "sha256": "2af13221ba5095da9bf708f14d932ad217cfe7ca0e0af49b5babe2c45b9916e1",
+      "entries": 13,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961783845,
+      "sha256": "5f51c8e63c49d38ad3f02424373fda5c5ecd9b6ae4b1b4f6cf469c6843a071b5",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961773013,
+      "sha256": "1884815c5ae0b00d00c084fe0681851fc585d5b09512e29bc6a4e31af213c32d",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961508793,
+      "sha256": "33a7a4ab328c24e6afe6ec53cb07cd128f6ddf270dee474a14129305d5e7c859",
+      "entries": 9,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961438241,
+      "sha256": "055d933c40df328d45614c95dc0896eff3506dc98de24530525ab856bdb0ba10",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16961198745,
+      "sha256": "fa763fca57010a3cb3be97bee2baa8f3cb0e294c9eddb61ea54ce89baff054d6",
+      "entries": 19,
+      "crc": "PASS"
+    },
+    {
+      "id": 16962239485,
+      "sha256": "8c0af60ae9ff1561981f2ae9e3376d6437a5fc0601de7bf9b26e0340c8520991",
+      "entries": 45,
+      "crc": "PASS"
+    }
+  ],
+  "counts": {
+    "regionalTriples": 12,
+    "fullOverlap": 12,
+    "localRGB": 8,
+    "crossTerminal": 4,
+    "preEntryTriples": 3,
+    "rasterPNGFiles": 44,
+    "rasterPNGColorSamples": 8046,
+    "rasterReportColorSamples": 40230,
+    "physicalGeometryRecords": 8940,
+    "lockedKeys": 888,
+    "conflictingKeys": 20,
+    "groupedStates": 12879,
+    "frameAssociations": 12879,
+    "callbackBeforeObserver": 2998,
+    "clockOffsets": 15,
+    "tabletIdentical": 5
+  },
+  "crossTerminalRGB": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "preEntry": [
+    {
+      "cohort": "calibration",
+      "full": [
+        33167,
+        21384
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "holdout",
+      "full": [
+        36900,
+        29955
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    },
+    {
+      "cohort": "reduced",
+      "full": [
+        0,
+        0
+      ],
+      "roi": [
+        0,
+        0
+      ]
+    }
+  ],
+  "historicalDPR2ChannelDelta": {
+    "minus1": 30,
+    "zero": 900,
+    "plus1": 810
+  },
+  "scope": "Independent Python signed RGB, YIQ/AA threshold .1 retained regional/full PNGs; exact rational normalized intervals and color bounds; independently reconstruct LUT solely from calibration, verify all report rows and retained first-trial PNGs. Not all-trial independent PNG claim."
+}

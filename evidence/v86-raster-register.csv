@@ -1,0 +1,9 @@
+fixture,cohort,dpr,contexts,partial_pixels,colors,lut_known,lut_exact,old_known,old_exact,joint_feasible
+cal-A,calibration,1,5,660,2640,0,0,480,480,2355
+cal-A,calibration,2,5,1575,6300,0,0,160,35,2885
+cal-B,calibration,1,5,660,2640,0,0,480,480,2355
+cal-B,calibration,2,5,1575,6300,0,0,160,35,2885
+hold-A,holdout,1,5,660,3300,2430,2430,600,600,2965
+hold-A,holdout,2,5,1575,7875,6300,6300,200,45,3575
+hold-B,holdout,1,5,660,3300,2430,2430,600,600,2965
+hold-B,holdout,2,5,1575,7875,6300,6300,200,45,3575

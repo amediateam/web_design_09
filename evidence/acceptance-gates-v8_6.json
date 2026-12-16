@@ -1,13 +1,124 @@
 {
   "baseline": "2a0ce4134b777d93727112b80a11c07c476220c7",
-  "history": "PASS_HEAD_CI_THREE_ARCHIVES",
-  "counter": "HOLD_PENDING_CI",
-  "raster": "HOLD_PENDING_CI",
-  "entry": "HOLD",
-  "candidate": "NOT_IMPLEMENTED",
-  "mobile390": "HOLD",
+  "testedCommit": "d8ee656c22d76f57b259f2c1a623bf7286d8244c",
+  "runId": 49717570177,
+  "attempt1": "8/9 success; v86-integer Ubuntu dependency HTTP403 before browser execution",
+  "attempt2": "9/9 success after job rerun",
+  "jobs": [
+    {
+      "id": 153154382527,
+      "name": "v86-integer",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154384357,
+      "name": "v86-tablet",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154385319,
+      "name": "v86-container",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154385563,
+      "name": "v86-static",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154428327,
+      "name": "v86-reveal",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154436610,
+      "name": "build",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154442244,
+      "name": "v86-closing",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154445664,
+      "name": "v86-container-local",
+      "conclusion": "success"
+    },
+    {
+      "id": 153154460101,
+      "name": "v86-counters",
+      "conclusion": "success"
+    }
+  ],
+  "artifacts": [
+    {
+      "id": 16962831186,
+      "name": "v86-tablet",
+      "bytes": 2564399
+    },
+    {
+      "id": 16962758709,
+      "name": "v86-counters",
+      "bytes": 3561988
+    },
+    {
+      "id": 16962239485,
+      "name": "v86-integer",
+      "bytes": 699219
+    },
+    {
+      "id": 16961783845,
+      "name": "v86-container",
+      "bytes": 4463007
+    },
+    {
+      "id": 16961773013,
+      "name": "v86-reveal",
+      "bytes": 2688735
+    },
+    {
+      "id": 16961508793,
+      "name": "v86-container-local",
+      "bytes": 2688811
+    },
+    {
+      "id": 16961438241,
+      "name": "v86-closing",
+      "bytes": 4463704
+    },
+    {
+      "id": 16961198745,
+      "name": "v86-static",
+      "bytes": 4463264
+    }
+  ],
+  "unitTests": "89/89",
+  "acceptedStatic": "190/190",
+  "acceptedReveal": "155/155",
+  "acceptedOriginalClosing": "200/200",
+  "tablet": "160/160_5_IDENTICAL_FILES",
+  "containerLocal": "155/155",
+  "containerOriginal": "200/200",
+  "frameStep": "PASS_OBSERVED_101_ACTIVE_REVENUE_STEPS_EACH_10_NORMAL_CONTEXTS",
+  "frameAssociation": "12879_OF_12879_2998_CALLBACK_BEFORE_OBSERVER",
+  "wallClock": "PASS_OBSERVED_CALLBACK_CLOCK_NOT_WRITER_TIMESTAMP",
+  "integerTime": "HOLD_50_OF_505_SELECTED_LOOKUP_113_KNOWN_22_CONFLICT",
+  "crossTarget": "HOLD_3012_OF_3186_PAIRS_377_OF_465_JOINT",
+  "revenue": "HOLD_NO_EXACT_RUNTIME",
+  "rasterHistorical": "PASS_RECOUNT_580_DPR2_MISMATCHES_10_KIND_MASK_KEYS",
+  "rasterKnown": "PASS_SAMPLED_17460_OF_17460_KNOWN_22350_HOLDOUT_TOTAL",
+  "rasterDPR1": "PASS_KNOWN_4860_OF_4860_420_CONFLICT_1320_NEW_COLOR",
+  "rasterDPR2": "PASS_KNOWN_12600_OF_12600_3150_NEW_COLOR",
+  "novelPalette": "HOLD_4470_NO_PREDICTION",
+  "universalRaster": "HOLD_20_DPR1_CONFLICT_KEYS_AND_UNKNOWN_COLOR",
+  "counterCandidate": "NOT_IMPLEMENTED",
+  "entry": "HOLD_NORMAL_0_OF_10_FULL_REDUCED_5_OF_5_HEADER_14_OF_15_NO_PHASE0_ACCEPTANCE",
+  "mobile390": "HOLD_NO_PRODUCTION_CORRECTION",
   "desktop": "HOLD",
   "container": "NOT_PROMOTED",
   "default": "UNCHANGED",
-  "deployment": "NOT_RUN"
+  "deployment": "NOT_RUN",
+  "independent": "12_PHASE_12_FULL_8_LOCAL_4_CROSS_3_PREENTRY_44_RASTER_PNG_8046_PNG_COLOR_40230_REPORT_COLOR_8940_GEOMETRY_12879_GROUPING_15_OFFSETS",
+  "finalStatus": "LABORATORY_COMPLETE_DPR_AWARE_KNOWN_PALETTE_TRANSFER_ACCEPTED_SAMPLED_COUNTER_AND_GENERALIZATION_HOLD"
 }

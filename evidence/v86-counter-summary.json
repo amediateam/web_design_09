@@ -1,0 +1,45 @@
+{
+  "clockHypotheses": 20,
+  "selection": "maximum calibration LOO exact; ties by known then MAE; no holdout fit; key conflicts and unknowns not predicted",
+  "selected": {
+    "anchor": "scroll",
+    "clock": "timeline",
+    "key": "floorDifference",
+    "calibrationLOO": {
+      "n": 505,
+      "known": 249,
+      "exact": 211,
+      "conflict": 20,
+      "maeKnown": 18.40562248995984
+    },
+    "lockedKeys": 337,
+    "conflictingKeys": 24,
+    "holdout": {
+      "n": 505,
+      "known": 113,
+      "conflict": 22,
+      "exact": 50,
+      "maeKnown": 33.05309734513274
+    }
+  },
+  "repeatedRevenue": {
+    "uniqueCalibration": 202,
+    "uniqueHoldout": 309,
+    "sharedUnique": 184,
+    "holdoutOccurrencesInCalibration": 379
+  },
+  "crossTarget": {
+    "quantizer": "nearest locked V8.5",
+    "staggerMs": 100,
+    "timelineToleranceMs": 1,
+    "holdoutPairs": 3186,
+    "compatiblePairs": 3012,
+    "joint": 377,
+    "paired": 465,
+    "reverseFeasible": 398,
+    "reverseExact": 12,
+    "reverseMAE": 13.047738693467336,
+    "medianWidth": 34.666666666666664
+  },
+  "decision": "NOT_IMPLEMENTED"
+}

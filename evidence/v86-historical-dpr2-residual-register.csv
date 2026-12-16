@@ -1,0 +1,11 @@
+dpr,kind,mask,mismatches
+2,reference,120,75
+2,reference,231,40
+2,reference,72,15
+2,reference,183,120
+2,reference,84,75
+2,candidate,119,75
+2,candidate,85,30
+2,candidate,136,90
+2,candidate,184,40
+2,candidate,232,20
